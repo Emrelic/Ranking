@@ -1,46 +1,66 @@
-No,Bölge,İl,Ova,Sulayan Akarsu,Başlıca Ürünler,İklim,Tarım Tipi
-1,Akdeniz,Adana,Çukurova,Seyhan ve Ceyhan,Pamuk ve narenciye,Akdeniz iklimi,Sulu tarım
-2,İç Anadolu,Konya,Konya Ovası,Çarşamba Çayı,Buğday ve şekerpancarı,Karasal iklim,Sulu ve kuru tarım
-3,Güneydoğu Anadolu,Şanlıurfa,Harran Ovası,Fırat (GAP sulaması),Pamuk ve mısır,Karasal-kurak,Sulu tarım
-4,Karadeniz,Samsun,Bafra Ovası,Kızılırmak,Sebze ve çeltik,Karadeniz iklimi,Sulu tarım
-5,Karadeniz,Samsun,Çarşamba Ovası,Yeşilırmak,Fındık ve sebze,Karadeniz iklimi,Sulu tarım
-6,Ege,Manisa,Gediz Ovası,Gediz,Üzüm ve pamuk,Akdeniz iklimi,Sulu tarım
-7,Ege,Aydın,Büyük Menderes Ovası,Büyük Menderes,Pamuk ve incir,Akdeniz iklimi,Sulu tarım
-8,Ege,İzmir,Küçük Menderes Ovası,Küçük Menderes,Sebze ve meyve,Akdeniz iklimi,Sulu tarım
-9,Ege,İzmir,Bakırçay Ovası,Bakırçay,Tütün ve zeytin,Akdeniz iklimi,Kuru ve sulu tarım
-10,Akdeniz,Hatay,Amik Ovası,Asi,Pamuk ve buğday,Akdeniz iklimi,Sulu tarım
-11,Marmara,Tekirdağ,Ergene Ovası,Ergene,Ayçiçeği ve buğday,Karasal-geçiş,Kuru tarım
-12,Marmara,Bursa,Bursa Ovası,Nilüfer Çayı,Meyve ve sebze,Marmara geçiş,Sulu tarım
-13,Doğu Anadolu,Erzurum,Erzurum Ovası,Karasu,Tahıl ve yem bitkileri,Karasal-sert,Kuru tarım ve hayvancılık
-14,Doğu Anadolu,Muş,Muş Ovası,Murat,Şekerpancarı ve tahıl,Karasal iklim,Sulu ve kuru tarım
-15,Doğu Anadolu,Iğdır,Iğdır Ovası,Aras,Pamuk ve kayısı,Mikroklima-kurak,Sulu tarım
-16,Akdeniz,Antalya,Antalya Ovası,Aksu ve Düden,Örtü altı sebze ve narenciye,Akdeniz iklimi,Sera tarımı
-17,Ege,Aydın,Söke Ovası,Büyük Menderes,Pamuk ve zeytin,Akdeniz iklimi,Sulu tarım
-18,Akdeniz,Kahramanmaraş,Elbistan Ovası,Ceyhan,Şekerpancarı ve tahıl,Karasal iklim,Sulu tarım
-19,Akdeniz,Mersin,Silifke Ovası,Göksu,Muz ve çilek,Akdeniz iklimi,Sulu tarım
-20,Akdeniz,Mersin,Tarsus Ovası,Berdan (Tarsus Çayı),Narenciye ve sebze,Akdeniz iklimi,Sulu tarım
-21,Güneydoğu Anadolu,Diyarbakır,Diyarbakır Ovası,Dicle,Buğday ve mercimek,Karasal-kurak,Kuru ve sulu tarım
-22,Doğu Anadolu,Erzincan,Erzincan Ovası,Fırat (Karasu),Şekerpancarı ve meyve,Karasal iklim,Sulu tarım
-23,Doğu Anadolu,Malatya,Malatya Ovası,Tohma ve Fırat,Kayısı ve meyve,Karasal iklim,Sulu tarım
-24,Marmara,Sakarya,Adapazarı Ovası,Sakarya,Mısır ve sebze,Marmara geçiş,Sulu tarım
-25,Marmara,Balıkesir,Balıkesir Ovası,Susurluk (Simav),Tahıl ve sebze,Marmara geçiş,Sulu ve kuru tarım
-26,Ege,İzmir,Menemen Ovası,Gediz,Sebze ve pamuk,Akdeniz iklimi,Sulu tarım
-27,Doğu Anadolu,Erzurum,Pasinler Ovası,Aras,Şekerpancarı ve yem bitkileri,Karasal-sert,Sulu tarım
-28,Doğu Anadolu,Elazığ,Uluova,Fırat kolları,Şekerpancarı ve tahıl,Karasal iklim,Sulu tarım
-29,İç Anadolu,Kayseri,Develi Ovası,Zamantı ve kaynaklar,Şekerpancarı ve tahıl,Karasal iklim,Sulu tarım
-30,İç Anadolu,Eskişehir,Eskişehir Ovası,Porsuk,Şekerpancarı ve buğday,Karasal iklim,Sulu ve kuru tarım
-31,Karadeniz (geçiş),Sivas,Suşehri Ovası,Kelkit Çayı,"Sebze, meyve (elma), yem bitkileri",Karasal-Karadeniz geçiş iklimi,Sulu tarım
-32,Marmara,Bursa,İnegöl Ovası,Kocadere,"Buğday, mısır, armut, şeftali",Marmara geçiş iklimi,Sulu tarım
-33,Marmara,Bursa,Karacabey Ovası,"Kocaçay (Susurluk Nehri), Ulubat Gölü","Domates (salçalık), soğan, buğday",Marmara iklimi,Sulu tarım
-34,Marmara,Bursa,Yenişehir Ovası,Kocasu,"Buğday, ayçiçeği, şeker pancarı, mısır",Marmara geçiş iklimi,Sulu ve kuru tarım
-35,Ege (İç Batı Anadolu),Kütahya,Kütahya Ovası,Porsuk Çayı,"Buğday, arpa, şeker pancarı",Karasal-Ege geçiş iklimi,Sulu tarım
-36,Akdeniz (Göller Yöresi),Isparta,Eğirdir Ovası,Eğirdir Gölü,"Elma, gül, kayısı, domates",Karasal-Akdeniz geçiş iklimi,Sulu tarım (meyvecilik)
-37,Akdeniz (Göller Yöresi),Burdur,Burdur Ovası,Burdur Gölü çevresi,"Gül, buğday, arpa, ceviz",Karasal iklim,Sulu ve kuru tarım
-38,Akdeniz,Antalya,Elmalı Ovası,"Karagöl, Avlan Gölü","Elma ve diğer meyveler, tahıl",Karasal-Akdeniz geçiş iklimi,Meyvecilik ve tarla tarımı
-39,Akdeniz,Antalya,Finike Ovası,"Alakır Çayı, Başgöz Çayı","Portakal, sera sebzeciliği, zeytin, nar",Akdeniz iklimi,Sera ve sulu tarım
-40,Doğu Anadolu,Kars,Kars Ovası,"Kars Çayı, Arpaçay","Arpa, buğday, çavdar",Sert karasal iklim,Kuru tarım ve hayvancılık
-41,Doğu Anadolu,Bingöl,Bingöl Ovası,Göynük Çayı,"Tahıl, sebze",Karasal iklim,Sulu ve kuru tarım
-42,Doğu Anadolu,Van,Van Ovası (Erciş),Van Gölü akarsuları,"Buğday, arpa, şeker pancarı, elma",Karasal iklim,Sulu tarım
-43,Doğu Anadolu,Bitlis,Ahlat Ovası,Van Gölü kıyısı dereleri,"Buğday, arpa, şeker pancarı, ceviz, kayısı",Karasal iklim (mikroklima),Sulu tarım
-44,Doğu Anadolu,Ağrı,Patnos Ovası,"Bağdişan Deresi, Murat Nehri kolları","Tahıl, otlak/hayvancılık",Sert karasal iklim,Kuru tarım ve hayvancılık
-45,Karadeniz (Orta),Amasya,Amasya Ovası (Suluova),Yeşilırmak,"Soğan, elma, şeker pancarı, kiraz",Karadeniz-karasal geçiş iklimi,Sulu tarım
+No,Bölge,İl,Ova,Sulayan Akarsu,Başlıca Ürünler,İklim,Tarım Tipi,Yüzölçümü (km²)
+1,Akdeniz,Adana,Çukurova,Seyhan ve Ceyhan,Pamuk ve narenciye,Akdeniz iklimi,Sulu tarım,-
+2,İç Anadolu,Konya,Konya Ovası,Çarşamba Çayı,Buğday ve şekerpancarı,Karasal iklim,Sulu ve kuru tarım,-
+3,Güneydoğu Anadolu,Şanlıurfa,Harran Ovası,Fırat (GAP sulaması),Pamuk ve mısır,Karasal-kurak,Sulu tarım,-
+4,Karadeniz,Samsun,Bafra Ovası,Kızılırmak,Sebze ve çeltik,Karadeniz iklimi,Sulu tarım,-
+5,Karadeniz,Samsun,Çarşamba Ovası,Yeşilırmak,Fındık ve sebze,Karadeniz iklimi,Sulu tarım,-
+6,Ege,Manisa,Gediz Ovası,Gediz,Üzüm ve pamuk,Akdeniz iklimi,Sulu tarım,-
+7,Ege,Aydın,Büyük Menderes Ovası,Büyük Menderes,Pamuk ve incir,Akdeniz iklimi,Sulu tarım,-
+8,Ege,İzmir,Küçük Menderes Ovası,Küçük Menderes,Sebze ve meyve,Akdeniz iklimi,Sulu tarım,-
+9,Ege,İzmir,Bakırçay Ovası,Bakırçay,Tütün ve zeytin,Akdeniz iklimi,Kuru ve sulu tarım,-
+10,Akdeniz,Hatay,Amik Ovası,Asi,Pamuk ve buğday,Akdeniz iklimi,Sulu tarım,-
+11,Marmara,Tekirdağ,Ergene Ovası,Ergene,Ayçiçeği ve buğday,Karasal-geçiş,Kuru tarım,-
+12,Marmara,Bursa,Bursa Ovası,Nilüfer Çayı,Meyve ve sebze,Marmara geçiş,Sulu tarım,-
+13,Doğu Anadolu,Erzurum,Erzurum Ovası,Karasu,Tahıl ve yem bitkileri,Karasal-sert,Kuru tarım ve hayvancılık,-
+14,Doğu Anadolu,Muş,Muş Ovası,Murat,Şekerpancarı ve tahıl,Karasal iklim,Sulu ve kuru tarım,-
+15,Doğu Anadolu,Iğdır,Iğdır Ovası,Aras,Pamuk ve kayısı,Mikroklima-kurak,Sulu tarım,-
+16,Akdeniz,Antalya,Antalya Ovası,Aksu ve Düden,Örtü altı sebze ve narenciye,Akdeniz iklimi,Sera tarımı,-
+17,Ege,Aydın,Söke Ovası,Büyük Menderes,Pamuk ve zeytin,Akdeniz iklimi,Sulu tarım,-
+18,Akdeniz,Kahramanmaraş,Elbistan Ovası,Ceyhan,Şekerpancarı ve tahıl,Karasal iklim,Sulu tarım,-
+19,Akdeniz,Mersin,Silifke Ovası,Göksu,Muz ve çilek,Akdeniz iklimi,Sulu tarım,-
+20,Akdeniz,Mersin,Tarsus Ovası,Berdan (Tarsus Çayı),Narenciye ve sebze,Akdeniz iklimi,Sulu tarım,-
+21,Güneydoğu Anadolu,Diyarbakır,Diyarbakır Ovası,Dicle,Buğday ve mercimek,Karasal-kurak,Kuru ve sulu tarım,-
+22,Doğu Anadolu,Erzincan,Erzincan Ovası,Fırat (Karasu),Şekerpancarı ve meyve,Karasal iklim,Sulu tarım,-
+23,Doğu Anadolu,Malatya,Malatya Ovası,Tohma ve Fırat,Kayısı ve meyve,Karasal iklim,Sulu tarım,-
+24,Marmara,Sakarya,Adapazarı Ovası,Sakarya,Mısır ve sebze,Marmara geçiş,Sulu tarım,-
+25,Marmara,Balıkesir,Balıkesir Ovası,Susurluk (Simav),Tahıl ve sebze,Marmara geçiş,Sulu ve kuru tarım,-
+26,Ege,İzmir,Menemen Ovası,Gediz,Sebze ve pamuk,Akdeniz iklimi,Sulu tarım,-
+27,Doğu Anadolu,Erzurum,Pasinler Ovası,Aras,Şekerpancarı ve yem bitkileri,Karasal-sert,Sulu tarım,-
+28,Doğu Anadolu,Elazığ,Uluova,Fırat kolları,Şekerpancarı ve tahıl,Karasal iklim,Sulu tarım,-
+29,İç Anadolu,Kayseri,Develi Ovası,Zamantı ve kaynaklar,Şekerpancarı ve tahıl,Karasal iklim,Sulu tarım,-
+30,İç Anadolu,Eskişehir,Eskişehir Ovası,Porsuk,Şekerpancarı ve buğday,Karasal iklim,Sulu ve kuru tarım,-
+31,Karadeniz (geçiş),Sivas,Suşehri Ovası,Kelkit Çayı,"Sebze, meyve (elma), yem bitkileri",Karasal-Karadeniz geçiş iklimi,Sulu tarım,-
+32,Marmara,Bursa,İnegöl Ovası,Kocadere,"Buğday, mısır, armut, şeftali",Marmara geçiş iklimi,Sulu tarım,-
+33,Marmara,Bursa,Karacabey Ovası,"Kocaçay (Susurluk Nehri), Ulubat Gölü","Domates (salçalık), soğan, buğday",Marmara iklimi,Sulu tarım,-
+34,Marmara,Bursa,Yenişehir Ovası,Kocasu,"Buğday, ayçiçeği, şeker pancarı, mısır",Marmara geçiş iklimi,Sulu ve kuru tarım,-
+35,Ege (İç Batı Anadolu),Kütahya,Kütahya Ovası,Porsuk Çayı,"Buğday, arpa, şeker pancarı",Karasal-Ege geçiş iklimi,Sulu tarım,-
+36,Akdeniz (Göller Yöresi),Isparta,Eğirdir Ovası,Eğirdir Gölü,"Elma, gül, kayısı, domates",Karasal-Akdeniz geçiş iklimi,Sulu tarım (meyvecilik),-
+37,Akdeniz (Göller Yöresi),Burdur,Burdur Ovası,Burdur Gölü çevresi,"Gül, buğday, arpa, ceviz",Karasal iklim,Sulu ve kuru tarım,-
+38,Akdeniz,Antalya,Elmalı Ovası,"Karagöl, Avlan Gölü","Elma ve diğer meyveler, tahıl",Karasal-Akdeniz geçiş iklimi,Meyvecilik ve tarla tarımı,-
+39,Akdeniz,Antalya,Finike Ovası,"Alakır Çayı, Başgöz Çayı","Portakal, sera sebzeciliği, zeytin, nar",Akdeniz iklimi,Sera ve sulu tarım,-
+40,Doğu Anadolu,Kars,Kars Ovası,"Kars Çayı, Arpaçay","Arpa, buğday, çavdar",Sert karasal iklim,Kuru tarım ve hayvancılık,-
+41,Doğu Anadolu,Bingöl,Bingöl Ovası,Göynük Çayı,"Tahıl, sebze",Karasal iklim,Sulu ve kuru tarım,-
+42,Doğu Anadolu,Van,Van Ovası (Erciş),Van Gölü akarsuları,"Buğday, arpa, şeker pancarı, elma",Karasal iklim,Sulu tarım,-
+43,Doğu Anadolu,Bitlis,Ahlat Ovası,Van Gölü kıyısı dereleri,"Buğday, arpa, şeker pancarı, ceviz, kayısı",Karasal iklim (mikroklima),Sulu tarım,-
+44,Doğu Anadolu,Ağrı,Patnos Ovası,"Bağdişan Deresi, Murat Nehri kolları","Tahıl, otlak/hayvancılık",Sert karasal iklim,Kuru tarım ve hayvancılık,-
+45,Karadeniz (Orta),Amasya,Amasya Ovası (Suluova),Yeşilırmak,"Soğan, elma, şeker pancarı, kiraz",Karadeniz-karasal geçiş iklimi,Sulu tarım,-
+46,Güneydoğu Anadolu,Şanlıurfa,Suruç Ovası,GAP sulama kanalları (Fırat kaynaklı),Pamuk ve buğday,Karasal-kurak,Sulu tarım,-
+47,Güneydoğu Anadolu,Şanlıurfa,Viranşehir Ovası,Habur ve yeraltı suları,Buğday ve mercimek,Karasal-kurak,Kuru ve sulu tarım,-
+48,Güneydoğu Anadolu,Şanlıurfa,Ceylanpınar Ovası,Habur Çayı,Buğday ve pamuk,Karasal-kurak,Kuru ve sulu tarım,-
+49,Güneydoğu Anadolu,Diyarbakır,Silvan Ovası,Dicle kolları,Buğday ve mercimek,Karasal iklim,Kuru tarım,-
+50,Güneydoğu Anadolu,Diyarbakır,Bismil Ovası,Dicle,Pamuk ve buğday,Karasal-kurak,Sulu tarım,-
+51,Güneydoğu Anadolu,Diyarbakır,Ergani Ovası,Ambar Çayı,Buğday ve mercimek,Karasal iklim,Kuru tarım,-
+52,Karadeniz (İç),Tokat,Kazova,Yeşilırmak,Şeker pancarı ve tahıl,Karasal-Karadeniz geçiş iklimi,Sulu tarım,-
+53,Karadeniz (İç),Tokat,Erbaa Ovası,Kelkit Çayı,Tütün ve sebze,Karasal-Karadeniz geçiş iklimi,Sulu tarım,-
+54,Karadeniz (İç),Tokat,Niksar Ovası,Kelkit Çayı,Fındık ve tütün,Karasal-Karadeniz geçiş iklimi,Sulu tarım,-
+55,Karadeniz (İç),Amasya,Merzifon Ovası,Tersakan Çayı,Şeker pancarı ve tahıl,Karasal-Karadeniz geçiş iklimi,Sulu tarım,-
+56,Karadeniz,Samsun,Havza Ovası,Kızılırmak kolları,Şeker pancarı ve tütün,Karadeniz iklimi,Sulu tarım,-
+57,Karadeniz,Samsun,Vezirköprü Ovası,Kızılırmak,Tahıl ve şeker pancarı,Karadeniz iklimi,Sulu ve kuru tarım,-
+58,İç Anadolu,Kayseri,Kayseri Ovası,Kızılırmak kolları,Şeker pancarı ve tahıl,Karasal iklim,Sulu ve kuru tarım,-
+59,İç Anadolu (geçiş),Sivas,Gürün Ovası,Tohma Çayı,Tahıl ve meyve,Karasal iklim,Sulu ve kuru tarım,-
+60,İç Anadolu,Sivas,Şarkışla Ovası,Kızılırmak kolları,Tahıl,Karasal iklim,Kuru tarım,-
+61,Ege,Manisa,Alaşehir Ovası,Gediz,Üzüm ve tütün,Akdeniz iklimi,Sulu tarım,-
+62,Ege,Manisa,Turgutlu Ovası,Gediz,Üzüm ve pamuk,Akdeniz iklimi,Sulu tarım,-
+63,Ege,Manisa,Akhisar Ovası,Gediz kolları,Tütün ve zeytin,Akdeniz iklimi,Kuru ve sulu tarım,-
+64,Ege,İzmir,Bergama Ovası,Bakırçay,Pamuk ve tütün,Akdeniz iklimi,Sulu tarım,-
+65,Akdeniz,Muğla,Fethiye Ovası,Eşen Çayı,Turunçgil ve sebze,Akdeniz iklimi,Sera ve sulu tarım,-

@@ -231,8 +231,11 @@ class HazirListelerIcerikBekcisiTest {
         /**
          * Öğe adı salt sayı olan MEŞRU tekil kayıtlar (gerçek ad böyle).
          * Koordinatör kararı 2026-09-02: "24" gerçek bir dizi adıdır.
+         * Kütüphane kalite denetimi 2026-09-02 (SONNET 104.4): "300" (Zack Snyder,
+         * 2006), "1917" (Sam Mendes, 2019) ve "9" (Ümit Ünal, 2001, Türk sineması)
+         * gerçek film adlarıdır — doğrulandı (bkz. oturumlar/KUTUPHANE-KALITE-DENETIMI.md).
          */
-        val SALT_SAYI_ISIMLI_MESRU_ADLAR: Set<String> = setOf("24")
+        val SALT_SAYI_ISIMLI_MESRU_ADLAR: Set<String> = setOf("24", "300", "1917", "9")
 
         /** Dosya → o dosyada MEŞRU sayılan mükerrer öğe adları (HazirListelerSenkronTest ile aynı desen). */
         val BILINEN_MUKERRERLER: Map<String, Set<String>> = emptyMap()
@@ -252,7 +255,13 @@ class HazirListelerIcerikBekcisiTest {
             // Şarkı sözü listesi: kıyas ölçütü metindir, sayısal sütun anlamsız
             "32_sebnem_ferah_sozleriyle.csv",
             // Ova listesi: yüzölçümü sütunu YAPILACAKLAR'da (eklenince muafiyet kalkar)
-            "09_ovalar.csv"
+            "09_ovalar.csv",
+            // Şifalı bitkiler: kıyas ölçütü metindir (aile, kullanılan kısım,
+            // geleneksel kullanım, etken madde, hazırlanış) — sayısal sütun
+            // anlamsız, tıbbi tavsiye riski nedeniyle doz/miktar sütunu kasıtlı
+            // olarak eklenmedi (koordinatör talimatı, LOT B). Kalite denetimi
+            // 2026-09-02 (SONNET 104.4) — bkz. oturumlar/KUTUPHANE-KALITE-DENETIMI.md.
+            "98_sifali_bitkiler.csv"
         )
     }
 }

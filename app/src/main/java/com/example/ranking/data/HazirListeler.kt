@@ -28,17 +28,25 @@ object HazirListeler {
             listOf(
                 HazirListe("01_osmanli_padisahlari.csv", "Osmanlı Padişahları", 36, false, "Tahta çıkış ve saltanat süreleriyle 36 padişah"),
                 HazirListe("22_imparatorluklar.csv", "İmparatorluklar", 52, false, "Kuruluş, başkent ve sınırlarıyla imparatorluklar"),
+                HazirListe("23_savaslar.csv", "Savaşlar", 55, false, "Taraflar ve sonuçlarıyla önemli savaşlar"),
+                HazirListe("24_kumandanlar.csv", "Kumandanlar", 50, true, "Ünlü zaferleriyle askeri komutanlar"),
+                HazirListe("25_devlet_adamlari.csv", "Devlet Adamları", 50, true, "Görev ve icraatlarıyla devlet adamları"),
+                HazirListe("53_antik_uygarliklar.csv", "Antik Uygarlıklar", 40, false, "Merkez, yazı sistemi ve sona erişleriyle uygarlıklar")
+            )
+        ),
+        HazirListeKategorisi(
+            // Kalite denetimi 2026-09-02 (SONNET 104.4): 89-95 "Tarih" kategorisinden
+            // taşındı — padişah/imparatorluk/savaş gibi tarihsel anlatı listeleriyle
+            // aynı rafta durmuyorlardı, silah/araç KATALOĞU niteliğindeler.
+            "Askeri Sistemler",
+            listOf(
                 HazirListe("89_tabancalar.csv", "Tabancalar", 30, false, "Luger'den Canik'e; üretici, kalibre ve tarihsel önemiyle"),
                 HazirListe("90_tufekler.csv", "Tüfekler", 30, false, "Mauser'den MPT-76'ya piyade tüfekleri"),
                 HazirListe("91_tanklar.csv", "Tanklar ve Zırhlı Araçlar", 30, false, "Mark I'den Altay'a zırhlı araç tarihi"),
                 HazirListe("92_savas_ucaklari.csv", "Savaş ve Sivil Uçaklar", 50, false, "Spitfire'dan KAAN'a; avcı, bombardıman, nakliye ve İHA'lar"),
                 HazirListe("93_savas_gemileri.csv", "Savaş Gemileri", 30, false, "Dreadnought'tan TCG Anadolu'ya deniz platformları"),
                 HazirListe("94_helikopterler.csv", "Helikopterler", 30, false, "İlk seri helikopterden T129 ATAK'a"),
-                HazirListe("95_toplar.csv", "Toplar ve Topçu Sistemleri", 30, false, "Şahi Topu'ndan Fırtına'ya topçu tarihi"),
-                HazirListe("23_savaslar.csv", "Savaşlar", 55, false, "Taraflar ve sonuçlarıyla önemli savaşlar"),
-                HazirListe("24_kumandanlar.csv", "Kumandanlar", 50, true, "Ünlü zaferleriyle askeri komutanlar"),
-                HazirListe("25_devlet_adamlari.csv", "Devlet Adamları", 50, true, "Görev ve icraatlarıyla devlet adamları"),
-                HazirListe("53_antik_uygarliklar.csv", "Antik Uygarlıklar", 40, false, "Merkez, yazı sistemi ve sona erişleriyle uygarlıklar")
+                HazirListe("95_toplar.csv", "Toplar ve Topçu Sistemleri", 30, false, "Şahi Topu'ndan Fırtına'ya topçu tarihi")
             )
         ),
         HazirListeKategorisi(
@@ -50,7 +58,7 @@ object HazirListeler {
                 HazirListe("06_sehirler.csv", "Şehirler", 90, false, "Nüfus ve özellikleriyle dünya şehirleri"),
                 HazirListe("07_goller.csv", "Göller", 45, false, "Yüzölçümü ve derinlikleriyle göller"),
                 HazirListe("08_nehirler.csv", "Nehirler", 55, false, "Uzunluk ve güzergâhlarıyla nehirler"),
-                HazirListe("09_ovalar.csv", "Ovalar", 45, false, "Türkiye'nin önemli ovaları"),
+                HazirListe("09_ovalar.csv", "Ovalar", 65, false, "Türkiye'nin önemli ovaları"),
                 HazirListe("52_turkiye_illeri.csv", "Türkiye İlleri", 81, false, "Plaka, bölge, nüfus ve yüzölçümüyle 81 il")
             )
         ),
@@ -70,14 +78,7 @@ object HazirListeler {
             listOf(
                 HazirListe("10_bilim_insanlari.csv", "Bilim İnsanları", 65, false, "Alan ve katkılarıyla bilim insanları"),
                 HazirListe("13_elementler.csv", "Elementler", 118, false, "Periyodik tablonun 118 elementi"),
-                HazirListe("14_hayvanlar.csv", "Hayvanlar", 65, false, "Sınıf, takım ve yaşam alanlarıyla hayvanlar"),
-                HazirListe("18_kuslar.csv", "Kuşlar", 60, true, "Familya, kanat açıklığı ve beslenmeleriyle kuşlar"),
-                HazirListe("19_baliklar.csv", "Balıklar", 50, false, "Su tipi, boy ve beslenmeleriyle balıklar"),
-                HazirListe("20_bitkiler.csv", "Bitkiler", 55, true, "Familya, tip ve kullanımlarıyla bitkiler"),
-                HazirListe("96_cicekler.csv", "Çiçekler", 200, false, "Familya, renk ve anlamlarıyla 200 çiçek"),
-                HazirListe("97_agaclar.csv", "Ağaçlar", 100, false, "Familya, ömür ve kullanım alanlarıyla 100 ağaç"),
-                HazirListe("98_sifali_bitkiler.csv", "Şifalı Bitkiler", 100, false, "Geleneksel kullanım ve etken maddeleriyle 100 bitki"),
-                HazirListe("21_mikroplar_hastaliklar.csv", "Mikroplar ve Hastalıklar", 45, false, "Etken, bulaşma ve belirtileriyle hastalıklar"),
+                HazirListe("21_mikroplar_hastaliklar.csv", "Mikroplar ve Hastalıklar", 65, false, "Etken, bulaşma ve belirtileriyle hastalıklar"),
                 HazirListe("15_yiyecekler.csv", "Yiyecekler", 60, false, "Kalori, protein ve lif değerleriyle yiyecekler"),
                 HazirListe("108_turk_yemekleri.csv", "Türk Yemekleri (Tarifli)", 60, false, "15 kategori, 8 bölge; gramajlı malzeme ve adım adım yapılışıyla"),
                 HazirListe("37_gunes_sistemi.csv", "Güneş Sistemi", 50, true, "Çap, keşif yılı ve uzaklıklarıyla gök cisimleri"),
@@ -99,26 +100,49 @@ object HazirListeler {
             )
         ),
         HazirListeKategorisi(
+            // Kalite denetimi 2026-09-02 (SONNET 104.4): "Bilim ve Doğa"dan ayrıldı
+            // — kategori 24 listeye şişmişti (LOT B'nin 3 dev bitki listesi dahil);
+            // canlı doğa listeleri kendi rafına taşındı.
+            "Doğal Yaşam",
+            listOf(
+                HazirListe("14_hayvanlar.csv", "Hayvanlar", 65, false, "Sınıf, takım ve yaşam alanlarıyla hayvanlar"),
+                HazirListe("18_kuslar.csv", "Kuşlar", 60, true, "Familya, kanat açıklığı ve beslenmeleriyle kuşlar"),
+                HazirListe("19_baliklar.csv", "Balıklar", 50, false, "Su tipi, boy ve beslenmeleriyle balıklar"),
+                HazirListe("20_bitkiler.csv", "Bitkiler", 55, true, "Familya, tip ve kullanımlarıyla bitkiler"),
+                HazirListe("96_cicekler.csv", "Çiçekler", 200, false, "Familya, renk ve anlamlarıyla 200 çiçek"),
+                HazirListe("97_agaclar.csv", "Ağaçlar", 100, false, "Familya, ömür ve kullanım alanlarıyla 100 ağaç"),
+                HazirListe("98_sifali_bitkiler.csv", "Şifalı Bitkiler", 100, false, "Geleneksel kullanım ve etken maddeleriyle 100 bitki")
+            )
+        ),
+        HazirListeKategorisi(
             "Sanat ve Kültür",
             listOf(
                 HazirListe("11_ressamlar.csv", "Ressamlar", 56, false, "Akım ve eserleriyle ressamlar"),
                 HazirListe("12_filozoflar.csv", "Filozoflar", 56, false, "Akım ve eserleriyle filozoflar"),
+                HazirListe("27_resimler.csv", "Tablolar", 200, true, "Dünyaca ünlü tablolar"),
+                HazirListe("28_fotograflar.csv", "Fotoğraflar", 60, true, "Tarihe geçen fotoğraflar"),
+                HazirListe("29_heykeller.csv", "Heykeller", 60, true, "Ünlü heykeller ve anıtlar"),
+                HazirListe("30_yapilar.csv", "Yapılar", 70, true, "Mimari açıdan önemli yapılar"),
+                HazirListe("31_muzik_aletleri.csv", "Müzik Aletleri", 65, true, "Türk ve dünya müzik aletleri"),
+                HazirListe("02_sebnem_ferah_sarkilari.csv", "Şebnem Ferah Şarkıları", 85, false, "Albümleriyle Şebnem Ferah şarkıları"),
+                HazirListe("32_sebnem_ferah_sozleriyle.csv", "Şebnem Ferah — Sözleriyle", 80, false, "Şarkı sözleri okunabilir 80 şarkı"),
+                HazirListe("38_klasik_besteciler.csv", "Klasik Besteciler", 52, true, "Dönem, ülke ve ünlü eserleriyle besteciler"),
+                HazirListe("36_nobel_edebiyat_odulleri.csv", "Nobel Edebiyat Ödülleri", 51, true, "1975-2025 arası Nobel Edebiyat ödüllü yazarlar"),
+                HazirListe("57_en_iyi_klasik_muzik_eserleri.csv", "En İyi 305 Klasik Müzik Eseri", 305, false, "98 besteciden 305 başyapıt, YouTube Music arama bağlantılı")
+            )
+        ),
+        HazirListeKategorisi(
+            // Kalite denetimi 2026-09-02 (SONNET 104.4): "Sanat ve Kültür"den
+            // ayrıldı — 18 film/dizi listesiyle kategori aşırı şişmişti (30/101),
+            // sinema kendi rafını hak ediyor.
+            "Sinema",
+            listOf(
                 HazirListe("26_filmler.csv", "Filmler", 55, true, "Sinema tarihinin önemli filmleri"),
                 HazirListe("83_festival_filmleri.csv", "Festival ve Sanat Sineması", 50, false, "Cannes'dan Berlin'e ödüllü sanat filmleri"),
                 HazirListe("84_absurd_komedi_filmleri.csv", "Absürd ve Kara Komedi", 51, false, "Monty Python'dan Yeşilçam'a absürd mizah"),
                 HazirListe("85_belgeseller.csv", "Belgeseller", 50, false, "Nanook'tan Kedi'ye belgesel sinema tarihi"),
                 HazirListe("86_muzikal_filmler.csv", "Müzikal Filmler", 51, false, "Yağmur Altında'dan La La Land'e müzikaller"),
                 HazirListe("87_turk_sinemasi.csv", "Türk Sineması", 51, false, "Susuz Yaz'dan Kuru Otlar Üstüne'ye Türk sineması"),
-                HazirListe("27_resimler.csv", "Tablolar", 200, true, "Dünyaca ünlü tablolar"),
-                HazirListe("28_fotograflar.csv", "Fotoğraflar", 40, true, "Tarihe geçen fotoğraflar"),
-                HazirListe("29_heykeller.csv", "Heykeller", 40, true, "Ünlü heykeller ve anıtlar"),
-                HazirListe("30_yapilar.csv", "Yapılar", 70, true, "Mimari açıdan önemli yapılar"),
-                HazirListe("31_muzik_aletleri.csv", "Müzik Aletleri", 50, true, "Türk ve dünya müzik aletleri"),
-                HazirListe("02_sebnem_ferah_sarkilari.csv", "Şebnem Ferah Şarkıları", 85, false, "Albümleriyle Şebnem Ferah şarkıları"),
-                HazirListe("32_sebnem_ferah_sozleriyle.csv", "Şebnem Ferah — Sözleriyle", 80, false, "Şarkı sözleri okunabilir 80 şarkı"),
-                HazirListe("38_klasik_besteciler.csv", "Klasik Besteciler", 52, true, "Dönem, ülke ve ünlü eserleriyle besteciler"),
-                HazirListe("36_nobel_edebiyat_odulleri.csv", "Nobel Edebiyat Ödülleri", 51, true, "1975-2025 arası Nobel Edebiyat ödüllü yazarlar"),
-                HazirListe("57_en_iyi_klasik_muzik_eserleri.csv", "En İyi 305 Klasik Müzik Eseri", 305, false, "98 besteciden 305 başyapıt, YouTube Music arama bağlantılı"),
                 HazirListe("68_tv_dizileri.csv", "TV Dizileri", 64, false, "Ülke, yıl ve kanallarıyla dünya ve Türkiye dizileri"),
                 HazirListe("69_animasyon_filmleri.csv", "Animasyon Filmleri", 68, false, "Stüdyo, yönetmen ve tekniğiyle animasyon sineması"),
                 HazirListe("73_dram_filmleri.csv", "Dram Filmleri", 50, false, "Yönetmen, IMDb ve başrolleriyle 50 dram filmi"),

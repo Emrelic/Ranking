@@ -46,7 +46,7 @@ olarak tanır (`SayisalSutunSiralamaTest`).
 | 6 | 06_sehirler.csv | 90 | No, Ülke, Nüfus (milyon), **Şehir**, Kıta, Bilinen Özelliği, Ülkenin Başkenti mi, Öne Çıkan Sektör |
 | 7 | 07_goller.csv | 45 | No, Ülke/Bölge, Yüzölçümü (km²), **Göl**, Tür, Maks Derinlik (m), Yükseklik (m), Beslenme Kaynağı |
 | 8 | 08_nehirler.csv | 55 | No, Kıta, Uzunluk (km), **Nehir**, Döküldüğü Yer, Geçtiği Ülkeler, Kaynağı, Havza Alanı (bin km²) |
-| 9 | 09_ovalar.csv | 45 | No, Bölge, İl, **Ova**, Sulayan Akarsu, Başlıca Ürünler, İklim, Tarım Tipi |
+| 9 | 09_ovalar.csv | 65 | No, Bölge, İl, **Ova**, Sulayan Akarsu, Başlıca Ürünler, İklim, Tarım Tipi, Yüzölçümü (km²) |
 | 10 | 10_bilim_insanlari.csv | 65 | No, Alan, Yaşadığı Yıllar, **Bilim İnsanı**, Ülke, Önemli Katkısı, Önemli Ödül, Çalıştığı Kurum |
 | 11 | 11_ressamlar.csv | 56 | No, Akım, Yaşadığı Yıllar, **Ressam**, Ülke, Ünlü Eseri, Doğum Yeri, Tarz Özelliği |
 | 12 | 12_filozoflar.csv | 56 | No, Akım, Yaşadığı Yıllar, **Filozof**, Ülke/Şehir, Önemli Eseri, Dönem, Temel Kavram |
@@ -58,17 +58,17 @@ olarak tanır (`SayisalSutunSiralamaTest`).
 | 18 | 18_kuslar.csv | 60 | No, Takım, Yaşam Alanı, **Kuş**, Familya, Kanat Açıklığı (cm), Ağırlık (g), Beslenme, Göçmen mi, Anavatan, Bilimsel Adı, Yumurta Sayısı, Görsel 🖼 |
 | 19 | 19_baliklar.csv | 50 | No, Sınıf, Su Tipi, **Balık**, Familya, Ortalama Boy (cm), Ağırlık (kg), Beslenme, Yaşam Bölgesi, Bilimsel Adı, Ortalama Ömür (yıl), Ticari Değeri |
 | 20 | 20_bitkiler.csv | 55 | No, Familya, Tip, **Bitki**, Anavatan, Ortalama Boy, Çiçeklenme Mevsimi, Başlıca Kullanım, Ömür, Bilimsel Adı, Yetişme İklimi, Görsel 🖼 |
-| 21 | 21_mikroplar_hastaliklar.csv | 45 | No, Mikrop Tipi, Bulaşma Yolu, **Hastalık**, Etken Mikroorganizma, Etkilediği Sistem, Başlıca Belirtiler, Korunma/Tedavi, Keşif/İlk Tanım Yılı, Kuluçka Süresi, Aşı Var mı |
+| 21 | 21_mikroplar_hastaliklar.csv | 65 | No, Mikrop Tipi, Bulaşma Yolu, **Hastalık**, Etken Mikroorganizma, Etkilediği Sistem, Başlıca Belirtiler, Korunma/Tedavi, Keşif/İlk Tanım Yılı, Kuluçka Süresi, Aşı Var mı |
 | 22 | 22_imparatorluklar.csv | 52 | No, Kuruluş Yılı, Süre (yıl), **İmparatorluk**, Yıkılış Yılı, Başkent, En Geniş Sınır (milyon km²), Kurucu, Bölge, Hanedan/Yönetim, Din, En Ünlü Hükümdarı |
 | 23 | 23_savaslar.csv | 55 | No, Yıl, Taraflar, **Savaş**, Kazanan, Yer, Süre, Sonuç/Önemi, Savaş Türü, Komutanlar |
 | 24 | 24_kumandanlar.csv | 50 | No, Yaşadığı Yıllar, Ülke/Devlet, **Kumandan**, Ünlü Zaferi, Askeri Alanı, Önemli Özelliği, Rütbe/Ünvanı, Katıldığı Önemli Savaşlar, Görsel 🖼 |
 | 25 | 25_devlet_adamlari.csv | 50 | No, Yaşadığı Yıllar, Ülke, **Devlet Adamı**, Görevi, Dönem, Başlıca İcraatı, Bağlı Olduğu Yönetim/Partisi, En Bilinen İlkesi/Sözü, Görsel 🖼 |
 | 26 | 26_filmler.csv | 55 | No, Yıl, Yönetmen, **Film**, Ülke, Tür, Süre (dk), Önemi, IMDb, Başrol, Görsel 🖼 |
 | 27 | 27_resimler.csv | 200 | No, Ressam, Yıl, **Tablo**, Akım, Bulunduğu Müze, Teknik, Konusu, İlginç Bilgi, Görsel 🖼 |
-| 28 | 28_fotograflar.csv | 40 | No, Fotoğrafçı, Yıl, **Fotoğraf**, Konu/Olay, Önemi, Çekim Yeri, Renk, Görsel 🖼 |
-| 29 | 29_heykeller.csv | 40 | No, Heykeltıraş, Yıl, **Heykel**, Ülke/Şehir, Malzeme, Yükseklik (m), Dönem, İlginç Bilgi, Görsel 🖼 |
+| 28 | 28_fotograflar.csv | 60 | No, Fotoğrafçı, Yıl, **Fotoğraf**, Konu/Olay, Önemi, Çekim Yeri, Renk, Görsel 🖼 |
+| 29 | 29_heykeller.csv | 60 | No, Heykeltıraş, Yıl, **Heykel**, Ülke/Şehir, Malzeme, Yükseklik (m), Dönem, İlginç Bilgi, Görsel 🖼 |
 | 30 | 30_yapilar.csv | 70 | No, Yapım Yılı, Şehir, **Yapı**, Ülke, Mimar, Mimari Üslup, Kullanım Amacı, Yükseklik/Ölçü, UNESCO Mirası, İlginç Bilgi, Görsel 🖼 |
-| 31 | 31_muzik_aletleri.csv | 50 | No, Tür, Çalınış Şekli, **Müzik Aleti**, Anavatan/Kültür, Tel/Perde Sayısı, Malzeme, Kullanıldığı Müzik, Ünlü İcracı, Ses Karakteri, Görsel 🖼 |
+| 31 | 31_muzik_aletleri.csv | 65 | No, Tür, Çalınış Şekli, **Müzik Aleti**, Anavatan/Kültür, Tel/Perde Sayısı, Malzeme, Kullanıldığı Müzik, Ünlü İcracı, Ses Karakteri, Görsel 🖼 |
 | 32 | 32_sebnem_ferah_sozleriyle.csv | 80 | No, Sanatçı, Albüm, **Şarkı Adı**, Şarkı Sözleri |
 | 33 | 33_sayilar_1_100_test.csv | 100 | No, Grup, Beklenen Sıra, **Sayı**, Basamak — *sıralama sınavı için* |
 | 34 | 34_sayilar_1_200_test.csv | 200 | No, Grup, Beklenen Sıra, **Sayı**, Basamak — *İsviçre varyantı kıyası* |
@@ -140,7 +140,7 @@ olarak tanır (`SayisalSutunSiralamaTest`).
 | 86 | 86_muzikal_filmler.csv | 51 | No, Yönetmen, Yıl, **Film**, Ülke, Alt Tür, Süre (dk), IMDb, Başrol, Neden Önemli |
 | 87 | 87_turk_sinemasi.csv | 51 | No, Yönetmen, Yıl, **Film**, Ülke, Alt Tür, Süre (dk), IMDb, Başrol, Neden Önemli |
 
-Toplam **101 liste**, **6366 öğe** — bunların **1096 tanesi görselli** (🖼 işaretli listeler).
+Toplam **101 liste**, **6461 öğe** — bunların **1151 tanesi görselli** (🖼 işaretli listeler).
 
 ## Senkron Kuralı ve Bekçi Testi
 

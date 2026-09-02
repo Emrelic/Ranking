@@ -44,3 +44,23 @@ No,Mikrop Tipi,Bulaşma Yolu,Hastalık,Etken Mikroorganizma,Etkilediği Sistem,B
 43,Virüs,Virüs yeniden aktivasyonu,Zona,Varicella zoster virüsü,Sinir ve deri,Bantlı ağrılı döküntü,Aşı - antiviral ilaç,1900,Değişken,Var
 44,Bakteri,Solunum yolu,Kızıl,Streptococcus pyogenes,Boğaz ve deri,Kırmızı döküntü - boğaz ağrısı,Antibiyotik tedavisi,1924,1-4 gün,Yok
 45,Parazit,Kirli gıda ve toprak,Bağırsak Solucanı,Ascaris lumbricoides,Sindirim sistemi,Karın ağrısı - kilo kaybı,İlaç tedavisi - hijyen,1758,2-3 ay,Yok
+46,Virüs,Solunum yolu ve yakın temas,MERS (Orta Doğu Solunum Sendromu),MERS-CoV,Solunum sistemi,Ateş - öksürük - nefes darlığı,İzolasyon - destek tedavisi,2012,2-14 gün,Yok
+47,Virüs,Solunum yolu,SARS,SARS-CoV,Solunum sistemi,Ateş - öksürük - nefes darlığı,İzolasyon - destek tedavisi,2002,2-7 gün,Yok
+48,Virüs,Sivrisinek ısırığı,Zika,Zika virüsü,Sinir sistemi (bebekte),Hafif ateş - döküntü - eklem ağrısı,Sivrisinek kontrolü,1947,3-14 gün,Yok
+49,Parazit,Kedi dışkısı ve çiğ et,Toksoplazmoz,Toxoplasma gondii,Sinir sistemi ve göz,Grip benzeri belirtiler - hamilede risk,Hijyen - ilaç tedavisi,1908,5-23 gün,Yok
+50,Parazit,Kirli su,Giardiyaz,Giardia lamblia,Sindirim sistemi,İshal - karın krampı,Hijyen - antiparaziter ilaç,1681,1-3 hafta,Yok
+51,Parazit,Kirli su ve gıda,Amipli Dizanteri,Entamoeba histolytica,Kalın bağırsak,Kanlı ishal - karın ağrısı,Hijyen - antiparaziter ilaç,1875,2-4 hafta,Yok
+52,Virüs,Kene ısırığı,Kene Ensefaliti,TBE virüsü,Sinir sistemi,Ateş - baş ağrısı - ensefalit,Aşı - kene korunması,1931,7-14 gün,Var
+53,Virüs,Kene ısırığı,Kırım-Kongo Kanamalı Ateşi,CCHF virüsü,Kan dolaşımı,Ateş - kanama,Kene korunması - destek tedavisi,1944,1-13 gün,Yok
+54,Bakteri,Su buharı solunumu,Lejyoner Hastalığı,Legionella pneumophila,Solunum sistemi,Ateş - öksürük - zatürre,Antibiyotik,1976,2-10 gün,Yok
+55,Bakteri,Bozuk konserve gıda,Botulizm,Clostridium botulinum,Sinir sistemi,Kas felci - görme bozukluğu,Antitoksin,1897,12-36 saat,Yok
+56,Virüs,Cinsel yol ve temas,HPV Enfeksiyonu,İnsan Papillomavirüsü,Deri ve mukoza,Siğil - rahim ağzı kanseri riski,Aşı,-,Aylar-yıllar,Var
+57,Parazit,Cinsel yol,Trikomoniyaz,Trichomonas vaginalis,Üreme sistemi,Akıntı - kaşıntı,Antiparaziter ilaç,1836,5-28 gün,Yok
+58,Bakteri,Cinsel yol,Klamidya,Chlamydia trachomatis,Üreme sistemi,Çoğunlukla belirtisiz - akıntı,Antibiyotik,1907,1-3 hafta,Yok
+59,Parazit,Kene ısırığı,Babesiyoz,Babesia türleri,Kan hücreleri,Ateş - kansızlık,Antiparaziter ilaç,1888,1-9 hafta,Yok
+60,Parazit,Sivrisinek ısırığı,Filaryaz (Fil Hastalığı),Wuchereria bancrofti,Lenf sistemi,Uzuvlarda şişme,İlaç tedavisi - sivrisinek kontrolü,1876,Aylar-yıllar,Yok
+61,Bakteri,Göz teması,Trahom,Chlamydia trachomatis,Göz,Göz kızarıklığı - körlük riski,Antibiyotik - hijyen,1907,5-12 gün,Yok
+62,Bakteri,Solunum yolu,Yürüyen Zatürre,Mycoplasma pneumoniae,Solunum sistemi,Hafif ateş - kuru öksürük,Antibiyotik,1944,2-3 hafta,Yok
+63,Parazit,Kirli toprak teması,Kancalı Kurt Enfeksiyonu,Necator americanus,Sindirim sistemi ve kan,Kansızlık - karın ağrısı,Hijyen - antiparaziter ilaç,1902,Haftalar,Yok
+64,Virüs,Kan ve cinsel yol,HTLV-1 Enfeksiyonu,İnsan T-lenfotropik virüsü,Bağışıklık sistemi ve kan,Çoğunlukla belirtisiz - lösemi riski,Destek tedavisi,1980,Yıllar,Yok
+65,Mantar,Solunum yolu (toprak/kuş dışkısı),Histoplazmoz,Histoplasma capsulatum,Solunum sistemi,Ateş - öksürük - göğüs ağrısı,Antifungal ilaç,1906,3-17 gün,Yok

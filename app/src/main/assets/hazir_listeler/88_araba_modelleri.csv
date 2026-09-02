@@ -10,7 +10,7 @@ No,Marka,Üretim Yılları,Model,Ülke,Segment,Gövde Tipi,Motor Tipi,Toplam Sat
 9,Nissan,1957-,Sunny/Sentra,Japonya,C segment,Sedan,Benzin,16,Ekonomik sedan segmentinin klasiği
 10,Toyota,1951-,Land Cruiser,Japonya,SUV,SUV,Benzin/Dizel,11,Dünyanın en dayanıklı arazi aracı sayılır
 11,Volkswagen,1973-,Passat,Almanya,D segment,Sedan/Station,Benzin/Dizel,30,Avrupa aile sedanının ölçütü
-12,Chevrolet,1958-,Impala,ABD,Full-size,Sedan,Benzin,-,Amerikan otomobil kültürünün simgesi
+12,Chevrolet,1958-2020,Impala,ABD,Full-size,Sedan,Benzin,-,Amerikan otomobil kültürünün simgesi
 13,Mini,1959-2000,Mini Classic,İngiltere,A segment,Hatchback,Benzin,5.3,Enine motor yerleşimini yaygınlaştırdı
 14,Fiat,1957-1975,500 (Nuova),İtalya,A segment,Hatchback,Benzin,4,İtalya'yı motorlandıran şehir otomobili
 15,Fiat,2007-,Fiat 500,İtalya,A segment,Hatchback,Benzin/Elektrik,-,Klasik 500'ün modern yorumu
@@ -30,7 +30,7 @@ No,Marka,Üretim Yılları,Model,Ülke,Segment,Gövde Tipi,Motor Tipi,Toplam Sat
 29,BMW,1975-,3 Serisi,Almanya,D segment,Sedan,Benzin/Dizel,16,Sportif sedan segmentini tanımladı
 30,BMW,1972-,5 Serisi,Almanya,E segment,Sedan,Benzin/Dizel,10,İş dünyasının sportif sedanı
 31,Audi,1994-,A4,Almanya,D segment,Sedan,Benzin/Dizel,-,Quattro dört çeker teknolojisinin vitrini
-32,Audi,1980-,Quattro,Almanya,Spor,Coupe,Benzin,-,Rallide dört çeker devrimini başlattı
+32,Audi,1980-1991,Quattro,Almanya,Spor,Coupe,Benzin,-,Rallide dört çeker devrimini başlattı
 33,Volvo,1966-1974,Volvo 144,İsveç,D segment,Sedan,Benzin,1.2,Güvenlik odaklı tasarımın öncüsü
 34,Volvo,1974-1993,Volvo 240,İsveç,D segment,Sedan/Station,Benzin,2.8,Dayanıklılığın simgesi station wagon
 35,Saab,1978-1998,Saab 900,İsveç,C segment,Hatchback,Benzin,1,Turbo teknolojisini sivil otomobile taşıdı
@@ -43,10 +43,10 @@ No,Marka,Üretim Yılları,Model,Ülke,Segment,Gövde Tipi,Motor Tipi,Toplam Sat
 42,Renault,1996-,Megane,Fransa,C segment,Hatchback,Benzin/Dizel,-,Avrupa Yılın Otomobili ödüllü
 43,Opel,1982-,Corsa,Almanya,B segment,Hatchback,Benzin/Dizel,14,Avrupa küçük sınıfının uzun soluklusu
 44,Opel,1991-,Astra,Almanya,C segment,Hatchback,Benzin/Dizel,-,Golf'ün en yakın Avrupa rakibi
-45,Ford,1968-,Escort,ABD/İngiltere,C segment,Sedan/Hatchback,Benzin,20,Ralli tarihinin efsane modeli
-46,Ford,1993-,Mondeo,İngiltere,D segment,Sedan,Benzin/Dizel,-,Avrupa'da orta sınıfın simgesi
-47,Ford,1976-,Fiesta,Almanya,B segment,Hatchback,Benzin/Dizel,22,Avrupa'nın en çok satan küçük sınıflarından
-48,Ford,1962-,Cortina,İngiltere,D segment,Sedan,Benzin,-,İngiltere'nin 70'lerdeki en popüler otomobili
+45,Ford,1968-2003,Escort,ABD/İngiltere,C segment,Sedan/Hatchback,Benzin,20,Ralli tarihinin efsane modeli
+46,Ford,1993-2022,Mondeo,İngiltere,D segment,Sedan,Benzin/Dizel,-,Avrupa'da orta sınıfın simgesi
+47,Ford,1976-2023,Fiesta,Almanya,B segment,Hatchback,Benzin/Dizel,22,Avrupa'nın en çok satan küçük sınıflarından
+48,Ford,1962-1982,Cortina,İngiltere,D segment,Sedan,Benzin,-,İngiltere'nin 70'lerdeki en popüler otomobili
 49,Toyota,1968-,Hilux,Japonya,Pickup,Pickup,Dizel,18,Kırılmazlığıyla ün kazanan pickup
 50,Toyota,1994-,RAV4,Japonya,SUV,SUV,Benzin/Hibrit,10,Kompakt SUV sınıfını başlatan model
 51,Honda,1995-,CR-V,Japonya,SUV,SUV,Benzin/Hibrit,10,Kompakt SUV pazarının lideri
@@ -98,7 +98,7 @@ No,Marka,Üretim Yılları,Model,Ülke,Segment,Gövde Tipi,Motor Tipi,Toplam Sat
 97,Dacia,2010-,Duster,Romanya,SUV,SUV,Benzin/Dizel,2.2,Uygun fiyatlı SUV pazarını açtı
 98,Suzuki,1970-,Jimny,Japonya,Arazi,SUV,Benzin,3,Küçük gövdeli gerçek arazi aracı
 99,Suzuki,1983-,Swift,Japonya,B segment,Hatchback,Benzin,-,Hafif ve çevik şehir otomobili
-100,Daihatsu,1980-,Charade,Japonya,B segment,Hatchback,Benzin,-,Küçük sınıfın ekonomik temsilcisi
+100,Daihatsu,1980-2000,Charade,Japonya,B segment,Hatchback,Benzin,-,Küçük sınıfın ekonomik temsilcisi
 101,Alfa Romeo,1966-1994,Spider,İtalya,Spor,Roadster,Benzin,-,Mezuniyet filmiyle ünlenen roadster
 102,Alfa Romeo,2015-,Giulia,İtalya,D segment,Sedan,Benzin/Dizel,-,Alfa'nın sportif sedan dönüşü
 103,Lancia,1972-1974,Stratos,İtalya,Ralli,Coupe,Benzin,-,Ralli için tasarlanan ilk otomobil
@@ -115,7 +115,7 @@ No,Marka,Üretim Yılları,Model,Ülke,Segment,Gövde Tipi,Motor Tipi,Toplam Sat
 114,Holden,1948-2017,Commodore,Avustralya,E segment,Sedan,Benzin,-,Avustralya otomobil kültürünün simgesi
 115,BMW,1959-1965,BMW 700,Almanya,A segment,Coupe,Benzin,0.19,BMW'yi iflastan kurtaran model
 116,BMW,2013-,i3,Almanya,Elektrikli,Hatchback,Elektrik,0.25,Karbon gövdeli elektrikli öncü
-117,Nissan,1989-,Skyline GT-R R32,Japonya,Spor,Coupe,Benzin,-,Godzilla lakabını kazandıran nesil
+117,Nissan,1989-1994,Skyline GT-R R32,Japonya,Spor,Coupe,Benzin,-,Godzilla lakabını kazandıran nesil
 118,Volkswagen,1976-,Golf GTI,Almanya,Hot hatch,Hatchback,Benzin,2.3,Hot hatch türünün atası
 119,Renault,1980-1986,5 Turbo,Fransa,Ralli,Hatchback,Benzin,-,Orta motorlu ralli canavarı
 120,Audi,1997-,TT,Almanya,Spor,Coupe,Benzin,-,Bauhaus etkili tasarım ikonu
@@ -137,8 +137,8 @@ No,Marka,Üretim Yılları,Model,Ülke,Segment,Gövde Tipi,Motor Tipi,Toplam Sat
 136,Mercedes-Benz,1979-,G-Serisi,Almanya,Arazi,SUV,Benzin/Dizel,-,Askeri kökenli lüks arazi aracı
 137,Hummer,1992-2010,H1,ABD,Arazi,SUV,Dizel,-,Askeri Humvee'nin sivil sürümü
 138,Toyota,1955-,Crown,Japonya,E segment,Sedan,Benzin/Hibrit,-,Japonya'nın uzun soluklu lüks sedanı
-139,Lexus,1989-,LS 400,Japonya,F segment,Sedan,Benzin,-,Japon lüksünü dünyaya kabul ettirdi
-140,Infiniti,1989-,Q45,Japonya,F segment,Sedan,Benzin,-,Nissan'ın lüks markası atılımı
+139,Lexus,1989-2000,LS 400,Japonya,F segment,Sedan,Benzin,-,Japon lüksünü dünyaya kabul ettirdi
+140,Infiniti,1989-2006,Q45,Japonya,F segment,Sedan,Benzin,-,Nissan'ın lüks markası atılımı
 141,Acura,1990-,Integra,Japonya,C segment,Coupe,Benzin,-,Honda'nın sportif kompakt markası
 142,Genesis,2015-,G80,Güney Kore,E segment,Sedan,Benzin,-,Kore lüks markasının simge modeli
 143,Volvo,2002-,XC90,İsveç,Lüks SUV,SUV,Benzin/Hibrit,-,Güvenlik teknolojilerinin vitrini
