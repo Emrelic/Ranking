@@ -72,9 +72,9 @@ object EmreSiralamaSistemi {
             }
         }
 
-        fun kur(tamamlanan: List<Match>) {
-            // Kayıt sırası = oy sırası; determinizm için tur + id ile sıralanır
-            tamamlanan.sortedWith(compareBy({ it.round }, { it.id })).forEach { m ->
+        /** SIRALI maç listesini ağaca işler (çağıran (round, id) ile sıralar). */
+        fun kur(siraliMaclar: List<Match>) {
+            siraliMaclar.forEach { m ->
                 val a = idx[m.songId1] ?: return@forEach
                 val b = idx[m.songId2] ?: return@forEach
                 soruldu.add(anahtar(a, b))
@@ -138,6 +138,32 @@ object EmreSiralamaSistemi {
     }
 
     /**
+     * ARTIMLI AĞAÇ ÖNBELLEĞİ — davranışı DEĞİŞTİRMEZ, tekrarı önler.
+     *
+     * Ölçüldü (HibritDarbogazOlcumTest.emreSiralama_darbogazNerede): tur
+     * üretiminin süresi neredeyse tamamen AĞAÇ KURULUMUNDA geçiyor (n=350'de
+     * 681 ms'in 651'i), eşleştirme analizi yalnız 30 ms. Oysa ağaç artımlıdır:
+     * yeni maçlar öncekilerin ÜSTÜNE eklenir, baştan kurmak gerekmez.
+     *
+     * Anahtar: öğe kimlikleri aynı VE işlenmiş maç kimlikleri yeni listenin
+     * ÖN EKİ ise ağaç devam ettirilir; en küçük sapmada baştan kurulur
+     * (geri alma, sonuç değiştirme, başka turnuvaya geçiş bu yolla güvenli).
+     */
+    private class AgacOnbellek(
+        val ogeKimlikleri: List<Long>,
+        val macKimlikleri: List<Long>,
+        val agac: Agac
+    )
+
+    @Volatile
+    private var agacOnbellek: AgacOnbellek? = null
+
+    /** Test/teşhis için: önbelleği boşaltır. */
+    fun onbellegiTemizle() {
+        agacOnbellek = null
+    }
+
+    /**
      * Tamamlanmış maçları baştan oynatarak güncel durumu kurar.
      * completedMatches: bu listenin EMRE_SIRALAMA yöntemine ait TAMAMLANMIŞ maçları.
      */
@@ -146,8 +172,26 @@ object EmreSiralamaSistemi {
         if (songs.size == 1) return Durum(listOf(songs[0].id), emptyList(), 1, true)
 
         val tamamlanan = completedMatches.filter { it.isCompleted }
-        val agac = Agac(songs)
-        agac.kur(tamamlanan)
+        // Kayıt sırası = oy sırası; determinizm için tur + id ile sıralanır
+        val sirali = tamamlanan.sortedWith(compareBy({ it.round }, { it.id }))
+        val ogeKimlikleri = songs.map { it.id }
+        val macKimlikleri = sirali.map { it.id }
+
+        val onbellek = agacOnbellek
+        val devamEdilebilir = onbellek != null &&
+            onbellek.ogeKimlikleri == ogeKimlikleri &&
+            macKimlikleri.size >= onbellek.macKimlikleri.size &&
+            macKimlikleri.subList(0, onbellek.macKimlikleri.size) == onbellek.macKimlikleri
+
+        val agac: Agac
+        if (devamEdilebilir && onbellek != null) {
+            agac = onbellek.agac
+            agac.kur(sirali.subList(onbellek.macKimlikleri.size, sirali.size))
+        } else {
+            agac = Agac(songs)
+            agac.kur(sirali)
+        }
+        agacOnbellek = AgacOnbellek(ogeKimlikleri, macKimlikleri, agac)
 
         val siralama = agac.siralama().map { songs[it].id }
         val sonrakiTur = (tamamlanan.maxOfOrNull { it.round } ?: 0) + 1
@@ -184,7 +228,11 @@ object EmreSiralamaSistemi {
     fun kesinlikYuzdesi(songs: List<Song>, completedMatches: List<Match>): Int {
         if (songs.size < 2) return 100
         val agac = Agac(songs)
-        agac.kur(completedMatches.filter { it.isCompleted })
+        // kur() SIRALI liste bekler (bkz. kur sözleşmesi)
+        agac.kur(
+            completedMatches.filter { it.isCompleted }
+                .sortedWith(compareBy({ it.round }, { it.id }))
+        )
         val sira = agac.siralama()
         val kanitli = (0 until sira.size - 1).count { i ->
             agac.biliniyor(sira[i], sira[i + 1])
