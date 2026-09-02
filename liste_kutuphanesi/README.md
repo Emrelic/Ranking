@@ -94,7 +94,7 @@ olarak tanır (`SayisalSutunSiralamaTest`).
 | 54 | 54_dunya_dinleri.csv | 32 | No, Doğduğu Bölge, Doğuş Dönemi, **Din veya İnanç Sistemi**, Kurucusu ya da Öncüsü, Kutsal Metni, Tahmini İnanan Sayısı, İbadet Yeri, Rakam Kaynağı |
 | 55 | 55_ekonomi_kuramcilari.csv | 36 | No, Ülkesi, Yaşadığı Dönem, **İktisatçı**, Ekolü, Temel Eseri, Anahtar Katkısı, Nobel Yılı |
 | 56 | 56_unlu_psikoloji_deneyleri.csv | 34 | No, Araştırmacısı, Yılı, **Deney**, Yürütüldüğü Kurum, Temel Bulgusu, Etik Tartışma, Alanı |
-| 57 | 57_en_iyi_klasik_muzik_eserleri.csv | 200 | No, Besteci, Dönem, **Eser**, Yıl, Tür, Süre, Ünlü Kayıt/Orkestra, YouTube |
+| 57 | 57_en_iyi_klasik_muzik_eserleri.csv | 305 | No, Besteci, Dönem, **Eser**, Yıl, Tür, Süre, Ünlü Kayıt/Orkestra, YouTube, YouTube Music Arama |
 | 65 | 65_olimpik_spor_dallari.csv | 55 | No, Tür, Olimpiyata Giriş Yılı, **Spor Dalı**, Kategori, Katılım Biçimi, Kazanan Nasıl Belirlenir, Yarışma Ortamı |
 | 66 | 66_efsane_sporcular.csv | 55 | No, Branş, Zirve Dönemi, **Sporcu**, Ülke, Öne Çıkan Başarısı, Başlıca Ünvan Sayısı, Stil veya Mevki |
 | 67 | 67_bilgisayar_oyunlari.csv | 61 | No, Tür, Çıkış Yılı, **Oyun**, Geliştirici, İlk Platform, Geliştirici Ülkesi, Öne Çıkan Özelliği |
@@ -103,8 +103,9 @@ olarak tanır (`SayisalSutunSiralamaTest`).
 | 70 | 70_teknoloji_sirketleri.csv | 59 | No, Ülke, Kuruluş Yılı, **Şirket**, Kurucular, Ana Faaliyet Alanı, Merkez, Öne Çıkan Ürünü |
 | 71 | 71_icatlar_ve_mucitleri.csv | 58 | No, Alan, Yıl, **İcat**, Mucit, Ülke, Kullanım Alanı, Etkisi |
 | 72 | 72_uzay_gorevleri.csv | 58 | No, Ajans, Fırlatma Yılı, **Görev**, Ülke, Görev Tipi, Hedef, Öne Çıkan Başarısı |
+| 88 | 88_araba_modelleri.csv | 213 | No, Marka, Üretim Yılları, **Model**, Ülke, Segment, Gövde Tipi, Motor Tipi, Toplam Satış (milyon), Neden Ünlü |
 
-Toplam **65 liste**, **3876 öğe** — bunların **946 tanesi görselli** (🖼 işaretli listeler).
+Toplam **66 liste**, **4194 öğe** — bunların **946 tanesi görselli** (🖼 işaretli listeler).
 
 ## Senkron Kuralı ve Bekçi Testi
 

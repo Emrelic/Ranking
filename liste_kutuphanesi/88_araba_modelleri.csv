@@ -1,0 +1,214 @@
+No,Marka,Üretim Yılları,Model,Ülke,Segment,Gövde Tipi,Motor Tipi,Toplam Satış (milyon),Neden Ünlü
+1,Toyota,1966-,Corolla,Japonya,C segment,Sedan/Hatchback,Benzin/Hibrit,50,Dünyanın en çok satan otomobil modeli
+2,Ford,1948-,F-Serisi,ABD,Pickup,Pickup,Benzin/Dizel,41,ABD'nin onlarca yıldır en çok satan aracı
+3,Volkswagen,1974-,Golf,Almanya,C segment,Hatchback,Benzin/Dizel,35,Hot hatch türünü GTI ile yaygınlaştırdı
+4,Volkswagen,1938-2003,Beetle,Almanya,B segment,Coupe,Benzin,21.5,Tek gövdeyle en uzun üretilen otomobil
+5,Honda,1972-,Civic,Japonya,C segment,Sedan/Hatchback,Benzin/Hibrit,27,Güvenilirlik ve modifiye kültürünün simgesi
+6,Ford,1908-1927,Model T,ABD,Klasik,Sedan,Benzin,16.5,Seri üretim bandını otomobile getiren model
+7,Honda,1976-,Accord,Japonya,D segment,Sedan,Benzin/Hibrit,18,Orta sınıf sedan standardını belirledi
+8,Toyota,1982-,Camry,Japonya,D segment,Sedan,Benzin/Hibrit,19,ABD'de yılların en çok satan sedanı
+9,Nissan,1957-,Sunny/Sentra,Japonya,C segment,Sedan,Benzin,16,Ekonomik sedan segmentinin klasiği
+10,Toyota,1951-,Land Cruiser,Japonya,SUV,SUV,Benzin/Dizel,11,Dünyanın en dayanıklı arazi aracı sayılır
+11,Volkswagen,1973-,Passat,Almanya,D segment,Sedan/Station,Benzin/Dizel,30,Avrupa aile sedanının ölçütü
+12,Chevrolet,1958-,Impala,ABD,Full-size,Sedan,Benzin,-,Amerikan otomobil kültürünün simgesi
+13,Mini,1959-2000,Mini Classic,İngiltere,A segment,Hatchback,Benzin,5.3,Enine motor yerleşimini yaygınlaştırdı
+14,Fiat,1957-1975,500 (Nuova),İtalya,A segment,Hatchback,Benzin,4,İtalya'yı motorlandıran şehir otomobili
+15,Fiat,2007-,Fiat 500,İtalya,A segment,Hatchback,Benzin/Elektrik,-,Klasik 500'ün modern yorumu
+16,Renault,1969-1980,Renault 12,Fransa,C segment,Sedan,Benzin,4.5,Türkiye'de Toros adıyla efsaneleşti
+17,Tofaş,1976-2002,Şahin,Türkiye,C segment,Sedan,Benzin,-,Türkiye'nin en tanınan yerli üretim otomobili
+18,Tofaş,1976-2002,Doğan,Türkiye,C segment,Sedan,Benzin,-,Şahin'in üst donanımlı kardeşi
+19,Tofaş,1971-1986,Murat 124,Türkiye,C segment,Sedan,Benzin,-,Türkiye'de otomobil sahipliğini yaygınlaştırdı
+20,Anadol,1966-1984,Anadol A1,Türkiye,C segment,Coupe,Benzin,-,Türkiye'nin ilk seri üretim otomobili
+21,Porsche,1963-,Porsche 911,Almanya,Spor,Coupe,Benzin,1.2,Arka motorlu spor otomobilin simgesi
+22,Ford,1964-,Mustang,ABD,Pony car,Coupe,Benzin,10,Pony car sınıfını yaratan model
+23,Chevrolet,1953-,Corvette,ABD,Spor,Coupe,Benzin,1.8,Amerika'nın spor otomobili
+24,Ferrari,1962-1964,Ferrari 250 GTO,İtalya,Spor,Coupe,Benzin,-,Dünyanın en pahalı klasik otomobili
+25,Lamborghini,1966-1973,Miura,İtalya,Süper spor,Coupe,Benzin,-,İlk modern süper otomobil sayılır
+26,Lamborghini,1974-1990,Countach,İtalya,Süper spor,Coupe,Benzin,-,Makas kapı ve kama tasarımın simgesi
+27,Mercedes-Benz,1954-1963,Mercedes-Benz 300 SL,Almanya,Spor,Coupe,Benzin,-,Martı kanadı kapılarıyla efsane
+28,Mercedes-Benz,1972-,S-Serisi,Almanya,F segment,Sedan,Benzin/Dizel,4,Lüks sedan teknolojisinin öncüsü
+29,BMW,1975-,3 Serisi,Almanya,D segment,Sedan,Benzin/Dizel,16,Sportif sedan segmentini tanımladı
+30,BMW,1972-,5 Serisi,Almanya,E segment,Sedan,Benzin/Dizel,10,İş dünyasının sportif sedanı
+31,Audi,1994-,A4,Almanya,D segment,Sedan,Benzin/Dizel,-,Quattro dört çeker teknolojisinin vitrini
+32,Audi,1980-,Quattro,Almanya,Spor,Coupe,Benzin,-,Rallide dört çeker devrimini başlattı
+33,Volvo,1966-1974,Volvo 144,İsveç,D segment,Sedan,Benzin,1.2,Güvenlik odaklı tasarımın öncüsü
+34,Volvo,1974-1993,Volvo 240,İsveç,D segment,Sedan/Station,Benzin,2.8,Dayanıklılığın simgesi station wagon
+35,Saab,1978-1998,Saab 900,İsveç,C segment,Hatchback,Benzin,1,Turbo teknolojisini sivil otomobile taşıdı
+36,Citroen,1955-1975,DS,Fransa,E segment,Sedan,Benzin,1.45,Hidropnömatik süspansiyonuyla çağını aştı
+37,Citroen,1948-1990,Citroen 2CV,Fransa,A segment,Sedan,Benzin,3.87,Fransız kırsalını motorlandıran halk otomobili
+38,Peugeot,1983-1994,Peugeot 205,Fransa,B segment,Hatchback,Benzin,5.3,GTI versiyonu hot hatch klasiği
+39,Peugeot,1998-,Peugeot 206,Fransa,B segment,Hatchback,Benzin/Dizel,10,Peugeot'nun en çok satan modeli
+40,Renault,1972-1994,Renault 5,Fransa,B segment,Hatchback,Benzin,5.5,Modern şehir otomobilinin öncüsü
+41,Renault,1990-,Clio,Fransa,B segment,Hatchback,Benzin/Dizel,15,Avrupa'nın en çok satan küçük sınıfı
+42,Renault,1996-,Megane,Fransa,C segment,Hatchback,Benzin/Dizel,-,Avrupa Yılın Otomobili ödüllü
+43,Opel,1982-,Corsa,Almanya,B segment,Hatchback,Benzin/Dizel,14,Avrupa küçük sınıfının uzun soluklusu
+44,Opel,1991-,Astra,Almanya,C segment,Hatchback,Benzin/Dizel,-,Golf'ün en yakın Avrupa rakibi
+45,Ford,1968-,Escort,ABD/İngiltere,C segment,Sedan/Hatchback,Benzin,20,Ralli tarihinin efsane modeli
+46,Ford,1993-,Mondeo,İngiltere,D segment,Sedan,Benzin/Dizel,-,Avrupa'da orta sınıfın simgesi
+47,Ford,1976-,Fiesta,Almanya,B segment,Hatchback,Benzin/Dizel,22,Avrupa'nın en çok satan küçük sınıflarından
+48,Ford,1962-,Cortina,İngiltere,D segment,Sedan,Benzin,-,İngiltere'nin 70'lerdeki en popüler otomobili
+49,Toyota,1968-,Hilux,Japonya,Pickup,Pickup,Dizel,18,Kırılmazlığıyla ün kazanan pickup
+50,Toyota,1994-,RAV4,Japonya,SUV,SUV,Benzin/Hibrit,10,Kompakt SUV sınıfını başlatan model
+51,Honda,1995-,CR-V,Japonya,SUV,SUV,Benzin/Hibrit,10,Kompakt SUV pazarının lideri
+52,Nissan,2007-,Qashqai,Japonya,SUV,SUV,Benzin/Dizel,5,Crossover modasını Avrupa'da başlattı
+53,Nissan,2010-,Leaf,Japonya,Elektrikli,Hatchback,Elektrik,0.65,Seri üretim elektrikli otomobilin öncüsü
+54,Tesla,2017-,Model 3,ABD,D segment,Sedan,Elektrik,2.5,En çok satan elektrikli otomobil
+55,Tesla,2020-,Model Y,ABD,SUV,SUV,Elektrik,-,Dünyanın en çok satan aracı oldu (2023)
+56,Tesla,2012-,Model S,ABD,F segment,Sedan,Elektrik,-,Elektrikli otomobili prestij ürünü yaptı
+57,BYD,2020-,Han,Çin,E segment,Sedan,Elektrik,-,Çin elektrikli sedan atılımının simgesi
+58,BYD,2021-,Dolphin,Çin,B segment,Hatchback,Elektrik,-,Uygun fiyatlı elektrikli sınıfın örneği
+59,Togg,2022-,T10X,Türkiye,SUV,SUV,Elektrik,-,Türkiye'nin ilk seri üretim elektrikli otomobili
+60,Hyundai,1985-,Sonata,Güney Kore,D segment,Sedan,Benzin/Hibrit,-,Kore otomotivinin dünyaya açılışı
+61,Hyundai,1990-,Elantra,Güney Kore,C segment,Sedan,Benzin/Hibrit,14,Kore'nin en çok satan sedanı
+62,Hyundai,2002-,Getz/i20,Güney Kore,B segment,Hatchback,Benzin/Dizel,-,Avrupa'da Kore markalarını yaygınlaştırdı
+63,Kia,1993-,Sportage,Güney Kore,SUV,SUV,Benzin/Dizel,-,Kia'nın küresel SUV başarısı
+64,Kia,2000-,Rio,Güney Kore,B segment,Hatchback,Benzin,-,Uygun fiyatlı küçük sınıfın temsilcisi
+65,Mazda,1989-,MX-5 Miata,Japonya,Spor,Roadster,Benzin,1.2,Dünyanın en çok satan roadster'ı
+66,Mazda,2002-,Mazda6,Japonya,D segment,Sedan,Benzin,-,Sürüş dinamiğiyle öne çıkan orta sınıf
+67,Subaru,1992-,Impreza WRX,Japonya,Spor,Sedan,Benzin,-,Ralli dünyasının simge modeli
+68,Mitsubishi,1992-2016,Lancer Evolution,Japonya,Spor,Sedan,Benzin,-,WRX ile efsane rekabetin diğer yarısı
+69,Nissan,1969-,GT-R (Skyline),Japonya,Süper spor,Coupe,Benzin,-,Godzilla lakaplı teknoloji canavarı
+70,Toyota,1978-,Supra,Japonya,Spor,Coupe,Benzin,-,Modifiye kültürünün en sevilen modeli
+71,Mazda,1978-2002,RX-7,Japonya,Spor,Coupe,Wankel,0.8,Wankel motorun en başarılı uygulaması
+72,Honda,1990-2005,NSX,Japonya,Süper spor,Coupe,Benzin,-,Japon süper otomobil mühendisliğinin zirvesi
+73,Jeep,1941-1945,Willys MB,ABD,Arazi,Arazi,Benzin,0.65,Modern arazi aracının atası
+74,Jeep,1986-,Wrangler,ABD,Arazi,SUV,Benzin,-,Willys mirasını sürdüren arazi ikonu
+75,Land Rover,1948-2016,Defender,İngiltere,Arazi,SUV,Dizel,2,Dünyanın en tanınan arazi aracı
+76,Land Rover,1970-,Range Rover,İngiltere,Lüks SUV,SUV,Benzin/Dizel,-,Lüks SUV sınıfını yaratan model
+77,Chevrolet,1935-,Suburban,ABD,SUV,SUV,Benzin,-,En uzun süredir üretilen model adı
+78,Dodge,1966-,Charger,ABD,Muscle,Sedan/Coupe,Benzin,-,Amerikan muscle car klasiği
+79,Pontiac,1964-1974,GTO,ABD,Muscle,Coupe,Benzin,-,Muscle car akımını başlatan model
+80,Chevrolet,1967-,Camaro,ABD,Pony car,Coupe,Benzin,-,Mustang'in ezeli rakibi
+81,Cadillac,1975-,Seville/Escalade,ABD,Lüks,Sedan/SUV,Benzin,-,Amerikan lüksünün simgesi
+82,Rolls-Royce,1998-,Phantom,İngiltere,Ultra lüks,Sedan,Benzin,-,Lüks otomobilin ölçütü
+83,Bentley,2003-,Continental GT,İngiltere,Lüks spor,Coupe,Benzin,-,Bentley'i modern çağa taşıyan model
+84,Aston Martin,1963-,DB5,İngiltere,Lüks spor,Coupe,Benzin,-,James Bond ile özdeşleşen otomobil
+85,Jaguar,1961-1975,E-Type,İngiltere,Spor,Coupe,Benzin,0.07,Tasarımıyla en güzel otomobil sayılır
+86,Bugatti,2005-2015,Veyron,Fransa,Hiper spor,Coupe,Benzin,-,Hiper otomobil çağını başlattı
+87,McLaren,1992-1998,F1,İngiltere,Hiper spor,Coupe,Benzin,-,Uzun süre en hızlı seri üretim otomobil
+88,Porsche,2002-,Cayenne,Almanya,Lüks SUV,SUV,Benzin/Dizel,-,Porsche'yi kurtaran SUV hamlesi
+89,Volkswagen,1950-,Transporter,Almanya,Ticari,Van,Benzin/Dizel,12,Minibüs kültürünün simgesi
+90,Mercedes-Benz,1995-,Sprinter,Almanya,Ticari,Van,Dizel,-,Ticari van segmentinin ölçütü
+91,Fiat,1980-,Panda,İtalya,A segment,Hatchback,Benzin,7.8,İtalya'nın en çok satan otomobili
+92,Fiat,1966-1985,Fiat 124,İtalya,C segment,Sedan,Benzin,-,Lisanslı üretimiyle dünyaya yayıldı
+93,Lada,1970-2012,Lada 2101 (Jigulli),Rusya,C segment,Sedan,Benzin,-,Sovyet otomobilinin simgesi
+94,Skoda,1996-,Octavia,Çekya,C segment,Sedan/Station,Benzin/Dizel,7,Skoda'nın yeniden doğuşu
+95,Skoda,1999-,Fabia,Çekya,B segment,Hatchback,Benzin/Dizel,-,Uygun fiyatlı Avrupa küçük sınıfı
+96,Dacia,2004-,Logan,Romanya,C segment,Sedan,Benzin/Dizel,4,Ucuz otomobil kavramını yeniden tanımladı
+97,Dacia,2010-,Duster,Romanya,SUV,SUV,Benzin/Dizel,2.2,Uygun fiyatlı SUV pazarını açtı
+98,Suzuki,1970-,Jimny,Japonya,Arazi,SUV,Benzin,3,Küçük gövdeli gerçek arazi aracı
+99,Suzuki,1983-,Swift,Japonya,B segment,Hatchback,Benzin,-,Hafif ve çevik şehir otomobili
+100,Daihatsu,1980-,Charade,Japonya,B segment,Hatchback,Benzin,-,Küçük sınıfın ekonomik temsilcisi
+101,Alfa Romeo,1966-1994,Spider,İtalya,Spor,Roadster,Benzin,-,Mezuniyet filmiyle ünlenen roadster
+102,Alfa Romeo,2015-,Giulia,İtalya,D segment,Sedan,Benzin/Dizel,-,Alfa'nın sportif sedan dönüşü
+103,Lancia,1972-1974,Stratos,İtalya,Ralli,Coupe,Benzin,-,Ralli için tasarlanan ilk otomobil
+104,Lancia,1979-1994,Delta,İtalya,C segment,Hatchback,Benzin,-,Rallide altı üst üste şampiyonluk
+105,Trabant,1957-1991,Trabant 601,Doğu Almanya,A segment,Sedan,İki zamanlı,3,Doğu Bloku'nun simge otomobili
+106,Wartburg,1966-1988,Wartburg 353,Doğu Almanya,C segment,Sedan,İki zamanlı,-,Doğu Alman orta sınıf otomobili
+107,Zastava,1980-2008,Yugo,Yugoslavya,B segment,Hatchback,Benzin,0.79,Ucuzluğuyla tarihe geçen model
+108,Chery,2009-,Tiggo,Çin,SUV,SUV,Benzin,-,Çin SUV ihracatının öncülerinden
+109,Great Wall,2006-,Haval H6,Çin,SUV,SUV,Benzin,-,Çin'in en çok satan SUV modeli
+110,MG,2019-,MG ZS,Çin/İngiltere,SUV,SUV,Benzin/Elektrik,-,MG markasının Çin sermayeli dönüşü
+111,Tata,2008-2020,Nano,Hindistan,A segment,Hatchback,Benzin,0.3,Dünyanın en ucuz otomobili olarak tanıtıldı
+112,Maruti Suzuki,1983-,Maruti 800,Hindistan,A segment,Hatchback,Benzin,2.9,Hindistan'ı motorlandıran otomobil
+113,Proton,1985-,Saga,Malezya,C segment,Sedan,Benzin,-,Malezya'nın ilk yerli otomobili
+114,Holden,1948-2017,Commodore,Avustralya,E segment,Sedan,Benzin,-,Avustralya otomobil kültürünün simgesi
+115,BMW,1959-1965,BMW 700,Almanya,A segment,Coupe,Benzin,0.19,BMW'yi iflastan kurtaran model
+116,BMW,2013-,i3,Almanya,Elektrikli,Hatchback,Elektrik,0.25,Karbon gövdeli elektrikli öncü
+117,Nissan,1989-,Skyline GT-R R32,Japonya,Spor,Coupe,Benzin,-,Godzilla lakabını kazandıran nesil
+118,Volkswagen,1976-,Golf GTI,Almanya,Hot hatch,Hatchback,Benzin,2.3,Hot hatch türünün atası
+119,Renault,1980-1986,5 Turbo,Fransa,Ralli,Hatchback,Benzin,-,Orta motorlu ralli canavarı
+120,Audi,1997-,TT,Almanya,Spor,Coupe,Benzin,-,Bauhaus etkili tasarım ikonu
+121,Mercedes-Benz,1997-,A-Serisi,Almanya,B segment,Hatchback,Benzin/Dizel,-,Mercedes'in kompakt sınıfa girişi
+122,Smart,1998-,Fortwo,Almanya,A segment,Coupe,Benzin/Elektrik,2.4,İki kişilik şehir otomobili kavramı
+123,Toyota,1997-,Prius,Japonya,C segment,Hatchback,Hibrit,5,Seri üretim hibritin öncüsü
+124,Honda,1999-2006,Insight,Japonya,Hibrit,Hatchback,Hibrit,-,ABD'deki ilk hibrit otomobil
+125,Chevrolet,2010-2019,Volt,ABD,Hibrit,Hatchback,Plug-in hibrit,0.17,Menzil uzatıcılı hibrit kavramı
+126,Ford,2000-,Focus,Almanya,C segment,Hatchback,Benzin/Dizel,16,Sürüş dinamiğiyle sınıfını yükseltti
+127,Opel,1970-1988,Kadett,Almanya,C segment,Hatchback,Benzin,-,Avrupa'da yaygın orta sınıf
+128,Seat,1984-,Ibiza,İspanya,B segment,Hatchback,Benzin/Dizel,6,İspanya'nın en çok satan modeli
+129,Seat,1991-,Toledo/Leon,İspanya,C segment,Sedan/Hatchback,Benzin/Dizel,-,VW platformlu sportif kompakt
+130,Volkswagen,2011-,Up!,Almanya,A segment,Hatchback,Benzin,-,Modern şehir otomobili yorumu
+131,Citroen,1974-1989,CX,Fransa,E segment,Sedan,Benzin/Dizel,1.17,Hidropnömatiğin son büyük temsilcisi
+132,Peugeot,1987-1993,Peugeot 405,Fransa,D segment,Sedan,Benzin/Dizel,2.5,"Avrupa Yılın Otomobili, Türkiye'de sevildi"
+133,Renault,1984-1996,Espace,Fransa,MPV,MPV,Benzin/Dizel,-,Avrupa'da MPV sınıfını başlattı
+134,Chrysler,1983-,Voyager,ABD,MPV,Minivan,Benzin,-,Minivan sınıfını yaratan model
+135,Toyota,1966-,Hiace,Japonya,Ticari,Van,Dizel,-,Dünya genelinde yaygın ticari van
+136,Mercedes-Benz,1979-,G-Serisi,Almanya,Arazi,SUV,Benzin/Dizel,-,Askeri kökenli lüks arazi aracı
+137,Hummer,1992-2010,H1,ABD,Arazi,SUV,Dizel,-,Askeri Humvee'nin sivil sürümü
+138,Toyota,1955-,Crown,Japonya,E segment,Sedan,Benzin/Hibrit,-,Japonya'nın uzun soluklu lüks sedanı
+139,Lexus,1989-,LS 400,Japonya,F segment,Sedan,Benzin,-,Japon lüksünü dünyaya kabul ettirdi
+140,Infiniti,1989-,Q45,Japonya,F segment,Sedan,Benzin,-,Nissan'ın lüks markası atılımı
+141,Acura,1990-,Integra,Japonya,C segment,Coupe,Benzin,-,Honda'nın sportif kompakt markası
+142,Genesis,2015-,G80,Güney Kore,E segment,Sedan,Benzin,-,Kore lüks markasının simge modeli
+143,Volvo,2002-,XC90,İsveç,Lüks SUV,SUV,Benzin/Hibrit,-,Güvenlik teknolojilerinin vitrini
+144,Polestar,2020-,Polestar 2,İsveç,D segment,Fastback,Elektrik,-,İsveç'in elektrikli performans markası
+145,Rivian,2021-,R1T,ABD,Pickup,Pickup,Elektrik,-,İlk seri üretim elektrikli pickup
+146,Lucid,2021-,Air,ABD,F segment,Sedan,Elektrik,-,Menzil rekorlarıyla öne çıkan elektrikli
+147,Nio,2018-,ES8,Çin,SUV,SUV,Elektrik,-,Batarya değiştirme istasyonu modeli
+148,Xpeng,2020-,P7,Çin,D segment,Sedan,Elektrik,-,Çin'in otonom sürüş odaklı sedanı
+149,Ford,2021-,F-150 Lightning,ABD,Pickup,Pickup,Elektrik,-,En çok satan pickup'ın elektrikli sürümü
+150,Ferrari,1984-1987,Testarossa,İtalya,Süper spor,Coupe,Benzin,-,80'lerin popüler kültür ikonu
+151,Ferrari,1987-1992,F40,İtalya,Süper spor,Coupe,Benzin,-,Enzo Ferrari'nin onayladığı son model
+152,Porsche,1986-1993,Porsche 959,Almanya,Süper spor,Coupe,Benzin,-,Teknoloji gösterisi olarak üretildi
+153,Lamborghini,1990-2001,Diablo,İtalya,Süper spor,Coupe,Benzin,-,90'ların poster otomobili
+154,Lamborghini,2011-2022,Aventador,İtalya,Süper spor,Coupe,Benzin,-,V12 motorlu modern amiral gemisi
+155,Koenigsegg,2015-,Regera,İsveç,Hiper spor,Coupe,Hibrit,-,Şanzımansız aktarma organı tasarımı
+156,Pagani,1999-2011,Zonda,İtalya,Hiper spor,Coupe,Benzin,-,El işçiliği hiper otomobil örneği
+157,Toyota,2012-,GT86 / GR86,Japonya,Spor,Coupe,Benzin,-,Uygun fiyatlı arkadan itişli spor
+158,Mazda,2019-,MX-30,Japonya,SUV,SUV,Elektrik,-,Wankel menzil uzatıcılı elektrikli
+159,Citroen,2020-,Ami,Fransa,Mikro,Quadricycle,Elektrik,-,Ehliyetsiz kullanılabilen mikro elektrikli
+160,Nissan,1959-,Bluebird,Japonya,D segment,Sedan,Benzin,-,Japonya'nın erken ihracat başarısı
+161,Datsun,1969-1978,Datsun 240Z,Japonya,Spor,Coupe,Benzin,0.55,Japon spor otomobilini dünyaya tanıttı
+162,Volkswagen,1961-1973,Type 3,Almanya,C segment,Sedan,Benzin,2.5,Beetle'ın üst sınıf kardeşi
+163,Volkswagen,2002-,Touareg,Almanya,Lüks SUV,SUV,Benzin/Dizel,-,VW'nin lüks SUV segmentine girişi
+164,Audi,2005-,Q7,Almanya,Lüks SUV,SUV,Benzin/Dizel,-,Audi'nin büyük SUV atılımı
+165,BMW,1999-,X5,Almanya,Lüks SUV,SUV,Benzin/Dizel,-,Sportif SUV kavramını başlattı
+166,Mercedes-Benz,1997-,M-Serisi/GLE,Almanya,Lüks SUV,SUV,Benzin/Dizel,-,Alman lüks SUV rekabetinin başlangıcı
+167,Jeep,1963-1991,Wagoneer,ABD,SUV,SUV,Benzin,-,İlk lüks SUV sayılır
+168,Chevrolet,1936-,Silverado/C-K,ABD,Pickup,Pickup,Benzin/Dizel,-,F-Serisi'nin ezeli rakibi
+169,Ram,1981-,Ram 1500,ABD,Pickup,Pickup,Benzin/Dizel,-,Konfor odaklı Amerikan pickup
+170,Toyota,1999-,Tundra,Japonya,Pickup,Pickup,Benzin,-,Japon markasının tam boy pickup denemesi
+171,Isuzu,2002-,D-Max,Japonya,Pickup,Pickup,Dizel,-,Ticari dayanıklılığıyla bilinen pickup
+172,Mitsubishi,1978-,Pajero,Japonya,SUV,SUV,Dizel,-,Dakar Rallisi'nin en başarılı aracı
+173,Nissan,1951-,Patrol,Japonya,SUV,SUV,Dizel,-,Land Cruiser'ın uzun soluklu rakibi
+174,Suzuki,1988-,Vitara,Japonya,SUV,SUV,Benzin,-,Kompakt SUV'un erken örneklerinden
+175,Fiat,1988-1995,Tipo,İtalya,C segment,Hatchback,Benzin,2,Avrupa Yılın Otomobili ödüllü
+176,Fiat,2015-,Egea,Türkiye/İtalya,C segment,Sedan,Benzin/Dizel,-,Bursa'da üretilen Türkiye'nin çok satanı
+177,Renault,2016-,Talisman,Fransa,D segment,Sedan,Benzin/Dizel,-,Renault'nun üst sınıf sedanı
+178,Honda,1999-,Jazz/Fit,Japonya,B segment,Hatchback,Benzin/Hibrit,-,Esnek iç mekân tasarımıyla öne çıktı
+179,Toyota,1999-,Yaris,Japonya,B segment,Hatchback,Benzin/Hibrit,-,Avrupa Yılın Otomobili ödüllü küçük sınıf
+180,Toyota,2001-,Corolla Verso/Touring,Japonya,MPV,MPV,Benzin,-,Aile odaklı Corolla türevi
+181,Volkswagen,2003-,Touran,Almanya,MPV,MPV,Benzin/Dizel,-,Kompakt MPV sınıfının temsilcisi
+182,Ford,2002-,Transit Connect,İngiltere,Ticari,Van,Dizel,-,Küçük ticari van sınıfı
+183,Ford,1965-,Transit,İngiltere,Ticari,Van,Dizel,10,Avrupa'da ticari vanın simgesi
+184,Mercedes-Benz,1996-,Vito,Almanya,Ticari,Van,Dizel,-,Orta sınıf ticari van
+185,Iveco,1978-,Daily,İtalya,Ticari,Van,Dizel,-,Ağır ticari van segmentinin klasiği
+186,Karsan,2013-,Jest,Türkiye,Ticari,Minibüs,Dizel/Elektrik,-,Türkiye üretimi şehir içi minibüs
+187,BMC,1966-,BMC Levend,Türkiye,Ticari,Kamyonet,Dizel,-,Türkiye'nin köklü ticari araç üreticisi
+188,Otokar,1963-,Otokar Sultan,Türkiye,Ticari,Otobüs,Dizel,-,Türkiye'nin otobüs ihracat başarısı
+189,Temsa,1968-,Safir,Türkiye,Ticari,Otobüs,Dizel,-,Türk otobüs tasarımının simgesi
+190,Ford,1975-1980,Escort RS1800,İngiltere,Ralli,Sedan,Benzin,-,Ralli tarihinin en başarılı modellerinden
+191,Audi,1983-1986,Sport Quattro S1,Almanya,Ralli,Coupe,Benzin,-,Group B döneminin efsanesi
+192,Peugeot,1984-1986,205 T16,Fransa,Ralli,Hatchback,Benzin,-,Group B şampiyonu
+193,Toyota,1993-1999,Celica GT-Four,Japonya,Ralli,Coupe,Benzin,-,WRC şampiyonluğu kazanan model
+194,Subaru,1997-2000,Impreza WRC,Japonya,Ralli,Sedan,Benzin,-,Colin McRae ile özdeşleşti
+195,Citroen,2004-2011,C4 WRC,Fransa,Ralli,Hatchback,Benzin,-,Sebastien Loeb dönemi hâkimiyeti
+196,Volkswagen,1998-2010,New Beetle,Almanya,B segment,Hatchback,Benzin,1.16,Retro tasarım akımının öncüsü
+197,Mini,2001-,Mini (BMW),İngiltere,B segment,Hatchback,Benzin,-,Klasik Mini'nin modern yorumu
+198,Fiat,2016-,124 Spider,İtalya,Spor,Roadster,Benzin,-,MX-5 platformlu İtalyan roadster
+199,Alpine,2017-,A110,Fransa,Spor,Coupe,Benzin,-,Hafiflik odaklı Fransız spor otomobili
+200,Lotus,1996-2021,Elise,İngiltere,Spor,Roadster,Benzin,0.035,Hafiflik felsefesinin simgesi
+201,Caterham,1973-,Seven,İngiltere,Spor,Roadster,Benzin,-,Lotus Seven'ın sürdürülen üretimi
+202,Morgan,1936-,4/4,İngiltere,Spor,Roadster,Benzin,-,Ahşap şasili el yapımı gelenek
+203,DeLorean,1981-1983,DMC-12,ABD/İrlanda,Spor,Coupe,Benzin,0.009,Geleceğe Dönüş filmiyle ünlendi
+204,AMC,1970-1978,Gremlin,ABD,B segment,Hatchback,Benzin,-,Amerikan küçük sınıf denemesi
+205,Studebaker,1953-1964,Avanti,ABD,Spor,Coupe,Benzin,-,Tasarımıyla öne çıkan Amerikan coupe
+206,Tucker,1948-1948,Tucker 48,ABD,Klasik,Sedan,Benzin,-,51 adet üretilen efsanevi model
+207,Citroen,1934-1957,Traction Avant,Fransa,D segment,Sedan,Benzin,0.76,Seri üretimde önden çekişin öncüsü
+208,Mercedes-Benz,1951-1962,W187/W180 Ponton,Almanya,E segment,Sedan,Benzin,-,Savaş sonrası Mercedes'in dönüşü
+209,Rolls-Royce,1965-1980,Silver Shadow,İngiltere,Ultra lüks,Sedan,Benzin,0.03,Rolls-Royce'un en çok satan modeli
+210,Maserati,1963-1969,Quattroporte,İtalya,Lüks,Sedan,Benzin,-,Spor lüks sedan kavramının öncüsü
+211,Ferrari,2013-2016,LaFerrari,İtalya,Hiper spor,Coupe,Hibrit,-,Ferrari'nin hibrit amiral gemisi
+212,Porsche,2013-2015,918 Spyder,Almanya,Hiper spor,Roadster,Hibrit,-,Hibrit hiper otomobil üçlüsünden
+213,McLaren,2013-2015,P1,İngiltere,Hiper spor,Coupe,Hibrit,-,Hibrit hiper otomobil üçlüsünden

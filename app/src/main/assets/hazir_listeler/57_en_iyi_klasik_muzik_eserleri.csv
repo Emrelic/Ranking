@@ -1,201 +1,306 @@
-No,Besteci,Dönem,Eser,Yıl,Tür,Süre,Ünlü Kayıt/Orkestra,YouTube
-1,Giovanni Pierluigi da Palestrina,Rönesans,Papa Marcellus Missası,1562,Missa,~50 dk,Tallis Scholars,BRfF7W4El60
-2,Thomas Tallis,Rönesans,Spem in alium,1570,Koro (40 ses),~10 dk,Tallis Scholars,BuP37WelWBs
-3,Gregorio Allegri,Rönesans,Miserere mei Deus,1638,Koro,~12 dk,King's College Choir,IX1zicNRLmY
-4,Claudio Monteverdi,Erken Barok,Orfeo,1607,Opera,~110 dk,John Eliot Gardiner,S3MsbVlVvHs
-5,Henry Purcell,Barok,Dido ve Aeneas,1689,Opera,~60 dk,William Christie,Bswdg1WGYwI
-6,Johann Pachelbel,Barok,Re Majör Kanon,1680,Oda müziği,~5 dk,Academy of St Martin in the Fields,_A8FTXGW2dY
-7,Tomaso Albinoni,Barok,Sol minör Adagio,1708,Yaylılar,~9 dk,Herbert von Karajan,vGULBQtGwQw
-8,Antonio Vivaldi,Barok,Dört Mevsim,1725,Keman konçertosu,~40 dk,Nigel Kennedy,g1hEszuZ4lo
-9,Antonio Vivaldi,Barok,Gloria RV 589,1715,Dini koro,~30 dk,John Eliot Gardiner,4GwdSF32PaQ
-10,Johann Sebastian Bach,Barok,Brandenburg Konçertoları,1721,Concerto grosso,~100 dk,Trevor Pinnock,HTm2kEAfo8o
-11,Johann Sebastian Bach,Barok,Matta Passiyonu,1727,Oratoryo,~170 dk,Karl Richter,P21qlB0K-Bs
-12,Johann Sebastian Bach,Barok,Yuhanna Passiyonu,1724,Oratoryo,~120 dk,John Eliot Gardiner,48mZeySKsVE
-13,Johann Sebastian Bach,Barok,Si minör Missa,1749,Missa,~110 dk,John Eliot Gardiner,So704KMhspk
-14,Johann Sebastian Bach,Barok,Goldberg Varyasyonları,1741,Klavye,~50 dk,Glenn Gould,p4yAB37wG5s
-15,Johann Sebastian Bach,Barok,İyi Düzenlenmiş Klavye 1. Kitap,1722,Klavye,~110 dk,Sviatoslav Richter,HlXDJhLeShg
-16,Johann Sebastian Bach,Barok,Çello Süitleri,1720,Solo çello,~140 dk,Pablo Casals,woYzaD6wnA4
-17,Johann Sebastian Bach,Barok,Solo Keman için Chaconne,1720,Solo keman,~14 dk,Nathan Milstein,AwT4Zlvrm4A
-18,Johann Sebastian Bach,Barok,Toccata ve Füg re minör,1708,Org,~9 dk,Helmut Walcha,Nnuq9PXbywA
-19,Johann Sebastian Bach,Barok,Füg Sanatı,1750,Klavye,~80 dk,Musica Antiqua Köln,OMtjlaDEMdI
-20,Georg Friedrich Händel,Barok,Mesih,1741,Oratoryo,~140 dk,Christopher Hogwood,v_mZ6GYh2ls
-21,Georg Friedrich Händel,Barok,Su Müziği,1717,Süit,~55 dk,Trevor Pinnock,Ttdh5RAaBtw
-22,Georg Friedrich Händel,Barok,Kraliyet Havai Fişek Müziği,1749,Süit,~20 dk,John Eliot Gardiner,XiTIfH0TpTg
-23,Georg Friedrich Händel,Barok,Zadok the Priest,1727,Dini koro,~6 dk,Academy of Ancient Music,rNlE9rueKYY
-24,Georg Friedrich Händel,Barok,Xerxes (Ombra mai fu),1738,Opera aryası,~4 dk,Cecilia Bartoli,8rjMS13CgT4
-25,Domenico Scarlatti,Barok,Klavsen Sonatları,1738,Klavye,~60 dk,Vladimir Horowitz,9aKrTPeQbw8
-26,Christoph Willibald Gluck,Klasik,Orfeo ed Euridice,1762,Opera,~110 dk,John Eliot Gardiner,jc4z7k6psI8
-27,Joseph Haydn,Klasik,Sürpriz Senfonisi (No. 94),1791,Senfoni,~25 dk,Leonard Bernstein,gbf1LVE4UKM
-28,Joseph Haydn,Klasik,Yaratılış,1798,Oratoryo,~105 dk,Herbert von Karajan,EuIs7R2BpvQ
-29,Joseph Haydn,Klasik,Trompet Konçertosu,1796,Konçerto,~15 dk,Wynton Marsalis,elhUUPt0UfY
-30,Wolfgang Amadeus Mozart,Klasik,Requiem (Mozart),1791,Requiem,~55 dk,Karl Böhm,tNHGV90riGM
-31,Wolfgang Amadeus Mozart,Klasik,Sihirli Flüt,1791,Opera,~160 dk,Otto Klemperer,84_3WV-4p5o
-32,Wolfgang Amadeus Mozart,Klasik,Figaro'nun Düğünü,1786,Opera,~180 dk,Carlo Maria Giulini,Xg6F26Q21b4
-33,Wolfgang Amadeus Mozart,Klasik,Don Giovanni,1787,Opera,~175 dk,Carlo Maria Giulini,DIvTXv65hyo
-34,Wolfgang Amadeus Mozart,Klasik,40. Senfoni sol minör,1788,Senfoni,~30 dk,Karl Böhm,JTc1mDieQI8
-35,Wolfgang Amadeus Mozart,Klasik,41. Senfoni (Jüpiter),1788,Senfoni,~35 dk,Nikolaus Harnoncourt,bnK3kh8ZEgA
-36,Wolfgang Amadeus Mozart,Klasik,Eine kleine Nachtmusik,1787,Serenat,~18 dk,Academy of St Martin in the Fields,93AR3tzze1s
-37,Wolfgang Amadeus Mozart,Klasik,21. Piyano Konçertosu,1785,Konçerto,~30 dk,Murray Perahia,Bs-H7SwPfJo
-38,Wolfgang Amadeus Mozart,Klasik,20. Piyano Konçertosu re minör,1785,Konçerto,~32 dk,Alfred Brendel,OtyYI2qNXRI
-39,Wolfgang Amadeus Mozart,Klasik,23. Piyano Konçertosu la majör,1786,Konçerto,~27 dk,Mitsuko Uchida,BMYjGkgzinU
-40,Wolfgang Amadeus Mozart,Klasik,Klarnet Konçertosu,1791,Konçerto,~28 dk,Sabine Meyer,2oNnugi3yLU
-41,Wolfgang Amadeus Mozart,Klasik,Klarnet Beşlisi,1789,Oda müziği,~30 dk,Alfred Prinz,_mKUYMQsFwM
-42,Wolfgang Amadeus Mozart,Klasik,Türk Marşı (Rondo alla Turca),1783,Piyano,~4 dk,Mitsuko Uchida,n2Tru4Qa3pc
-43,Wolfgang Amadeus Mozart,Klasik,Ave verum corpus,1791,Dini koro,~4 dk,John Eliot Gardiner,Oub5NjO6u4c
-44,Wolfgang Amadeus Mozart,Klasik,Cosi fan tutte,1790,Opera,~180 dk,Karl Böhm,MXCEuYL1pBU
-45,Ludwig van Beethoven,Klasik-Romantik,5. Senfoni (Kader),1808,Senfoni,~33 dk,Carlos Kleiber,PNpyRBVTavQ
-46,Ludwig van Beethoven,Klasik-Romantik,9. Senfoni (Koral),1824,Senfoni,~70 dk,Wilhelm Furtwängler,b67EWtEXnUk
-47,Ludwig van Beethoven,Klasik-Romantik,3. Senfoni (Eroica),1804,Senfoni,~50 dk,Otto Klemperer,1JS-sC1h2MI
-48,Ludwig van Beethoven,Klasik-Romantik,6. Senfoni (Pastoral),1808,Senfoni,~40 dk,Bruno Walter,dbfa86bTD34
-49,Ludwig van Beethoven,Klasik-Romantik,7. Senfoni,1812,Senfoni,~40 dk,Carlos Kleiber,GdmFfGHpgj8
-50,Ludwig van Beethoven,Klasik-Romantik,Ay Işığı Sonatı,1801,Piyano,~15 dk,Wilhelm Kempff,-2wnemYHFK0
-51,Ludwig van Beethoven,Klasik-Romantik,Patetik Sonat,1798,Piyano,~19 dk,Emil Gilels,DdAl9gbRFbM
-52,Ludwig van Beethoven,Klasik-Romantik,Appassionata Sonatı,1805,Piyano,~23 dk,Sviatoslav Richter,eVEcqPHjprk
-53,Ludwig van Beethoven,Klasik-Romantik,Für Elise,1810,Piyano,~3 dk,Lang Lang,wfF0zHeU3Zs
-54,Ludwig van Beethoven,Klasik-Romantik,5. Piyano Konçertosu (İmparator),1809,Konçerto,~40 dk,Krystian Zimerman,nBZIhai74U4
-55,Ludwig van Beethoven,Klasik-Romantik,4. Piyano Konçertosu,1806,Konçerto,~34 dk,Arthur Rubinstein,2360gtWBFeA
-56,Ludwig van Beethoven,Klasik-Romantik,Keman Konçertosu,1806,Konçerto,~43 dk,Jascha Heifetz,W8hQSMxa7gk
-57,Ludwig van Beethoven,Klasik-Romantik,Fidelio,1805,Opera,~130 dk,Leonard Bernstein,qx0jKVzCw74
-58,Ludwig van Beethoven,Klasik-Romantik,Missa Solemnis,1823,Missa,~80 dk,Otto Klemperer,r01elSujWfY
-59,Ludwig van Beethoven,Klasik-Romantik,Kreutzer Sonatı,1803,Oda müziği,~40 dk,David Oistrakh,COGcCBJAC6I
-60,Ludwig van Beethoven,Klasik-Romantik,14. Yaylı Dörtlü Op. 131,1826,Oda müziği,~40 dk,Alban Berg Quartett,ZMDlqG7_TSc
-61,Ludwig van Beethoven,Klasik-Romantik,Egmont Uvertürü,1810,Uvertür,~9 dk,Herbert von Karajan,pkxXFLRmqvw
-62,Ludwig van Beethoven,Klasik-Romantik,Diabelli Varyasyonları,1823,Piyano,~55 dk,Alfred Brendel,hTmQU4jEgJw
-63,Gioachino Rossini,Romantik,Sevil Berberi Uvertürü,1816,Uvertür,~8 dk,Claudio Abbado,K02p8DLscPw
-64,Gioachino Rossini,Romantik,Wilhelm Tell Uvertürü,1829,Uvertür,~12 dk,Riccardo Chailly,xoBE69wdSkQ
-65,Franz Schubert,Romantik,Bitmemiş Senfoni (No. 8),1822,Senfoni,~25 dk,Carlos Kleiber,7FCDboHgw_M
-66,Franz Schubert,Romantik,Büyük Do Majör Senfoni (No. 9),1826,Senfoni,~55 dk,Wilhelm Furtwängler,Vi85_BDRFXo
-67,Franz Schubert,Romantik,Alabalık Beşlisi,1819,Oda müziği,~40 dk,Alfred Brendel,J_nKAXM9CY8
-68,Franz Schubert,Romantik,Ölüm ve Genç Kız,1824,Oda müziği,~40 dk,Alban Berg Quartett,-80qMzT4u74
-69,Franz Schubert,Romantik,Kış Yolculuğu (Winterreise),1827,Lied,~70 dk,Dietrich Fischer-Dieskau,l0Rry-ahcHM
-70,Franz Schubert,Romantik,Ave Maria,1825,Lied,~5 dk,Barbara Bonney,trlYS3XdTgI
-71,Franz Schubert,Romantik,Erlkönig,1815,Lied,~4 dk,Dietrich Fischer-Dieskau,a2J9Yn2YjjE
-72,Franz Schubert,Romantik,Doğaçlamalar (Impromptus) D899,1827,Piyano,~30 dk,Krystian Zimerman,24DugWBRkYg
-73,Franz Schubert,Romantik,Si bemol Majör Piyano Sonatı D960,1828,Piyano,~40 dk,Sviatoslav Richter,lncNcNtGkJY
-74,Hector Berlioz,Romantik,Fantastik Senfoni,1830,Senfoni,~50 dk,Colin Davis,D-QHwi0f3cI
-75,Felix Mendelssohn,Romantik,Keman Konçertosu mi minör,1844,Konçerto,~27 dk,Jascha Heifetz,Um1jtHI0Hrw
-76,Felix Mendelssohn,Romantik,Bir Yaz Gecesi Rüyası,1842,Sahne müziği,~60 dk,Otto Klemperer,p1R9pF-iHAA
-77,Felix Mendelssohn,Romantik,İtalyan Senfonisi (No. 4),1833,Senfoni,~28 dk,Claudio Abbado,XMLyJNgd6LA
-78,Felix Mendelssohn,Romantik,Fingal Mağarası Uvertürü,1830,Uvertür,~10 dk,Claudio Abbado,zcogD-hHEYs
-79,Frederic Chopin,Romantik,1. Balad sol minör,1835,Piyano,~9 dk,Krystian Zimerman,BSFNl4roGlI
-80,Frederic Chopin,Romantik,Yağmur Damlası Prelüdü,1839,Piyano,~6 dk,Martha Argerich,HVau-JRGirg
-81,Frederic Chopin,Romantik,Cenaze Marşı Sonatı (No. 2),1839,Piyano,~25 dk,Vladimir Horowitz,Gu-8TA2AyvY
-82,Frederic Chopin,Romantik,Devrim Etüdü,1831,Piyano,~3 dk,Maurizio Pollini,g1uLrHq9TDg
-83,Frederic Chopin,Romantik,Mi bemol Majör Noktürn Op. 9 No. 2,1832,Piyano,~5 dk,Arthur Rubinstein,Nu48Z45ibxQ
-84,Frederic Chopin,Romantik,Kahraman Polonezi,1842,Piyano,~7 dk,Maurizio Pollini,VEl9zn8JPW8
-85,Frederic Chopin,Romantik,Fantezi-Doğaçlama,1834,Piyano,~5 dk,Vladimir Ashkenazy,75x6DncZDgI
-86,Frederic Chopin,Romantik,1. Piyano Konçertosu mi minör,1830,Konçerto,~40 dk,Krystian Zimerman,dr0I8FvoIhc
-87,Frederic Chopin,Romantik,24 Prelüd Op. 28,1839,Piyano,~40 dk,Martha Argerich,G3blftg9TMA
-88,Robert Schumann,Romantik,Çocuk Sahneleri (Kinderszenen),1838,Piyano,~18 dk,Martha Argerich,NdqBfMb3pX0
-89,Robert Schumann,Romantik,Piyano Konçertosu la minör (Schumann),1845,Konçerto,~31 dk,Clara Haskil,Ynky7qoPnUU
-90,Robert Schumann,Romantik,Dichterliebe,1840,Lied,~28 dk,Dietrich Fischer-Dieskau,Ka5x167wNt8
-91,Franz Liszt,Romantik,2. Macar Rapsodisi,1847,Piyano,~10 dk,Georges Cziffra,fnChH3cFPnY
-92,Franz Liszt,Romantik,Aşk Rüyaları No. 3,1850,Piyano,~5 dk,Lang Lang,MBOa-2b4uQQ
-93,Franz Liszt,Romantik,Si minör Piyano Sonatı,1853,Piyano,~30 dk,Martha Argerich,n04GkRTC_Lo
-94,Franz Liszt,Romantik,La Campanella,1851,Piyano,~5 dk,Evgeny Kissin,mShl7KDYPzs
-95,Richard Wagner,Romantik,Nibelungen Yüzüğü,1876,Opera,~900 dk,Georg Solti,
-96,Richard Wagner,Romantik,Valkürlerin Uçuşu,1856,Opera sahnesi,~5 dk,Georg Solti,d1ruAc3fm_k
-97,Richard Wagner,Romantik,Tristan ve Isolde — Prelüd ve Liebestod,1865,Opera,~18 dk,Wilhelm Furtwängler,n4bqRlNSQQE
-98,Richard Wagner,Romantik,Nürnberg'in Usta Şarkıcıları Uvertürü,1868,Uvertür,~10 dk,Herbert von Karajan,mc5CIGs4MIQ
-99,Richard Wagner,Romantik,Lohengrin — 3. Perde Prelüdü ve Düğün Korosu,1850,Opera,~9 dk,Rudolf Kempe,J2lX86w-pT4
-100,Giuseppe Verdi,Romantik,Requiem (Verdi),1874,Requiem,~90 dk,Carlo Maria Giulini,VC5Fsau2yak
-101,Giuseppe Verdi,Romantik,La Traviata,1853,Opera,~135 dk,Carlos Kleiber,Y7aGgDy_KaE
-102,Giuseppe Verdi,Romantik,Aida,1871,Opera,~150 dk,Herbert von Karajan,PrcaGOTqL4A
-103,Giuseppe Verdi,Romantik,Rigoletto,1851,Opera,~120 dk,Richard Bonynge,PklOpfYfP38
-104,Giuseppe Verdi,Romantik,Nabucco (Esirler Korosu),1842,Opera,~130 dk,Riccardo Muti,n-xeBYRh6P8
-105,Georges Bizet,Romantik,Carmen,1875,Opera,~160 dk,Herbert von Karajan,u_VkfIthWHo
-106,Cesar Franck,Romantik,Re minör Senfoni,1888,Senfoni,~40 dk,Pierre Monteux,0nF6TobCyV4
-107,Camille Saint-Saens,Romantik,Hayvanlar Karnavalı,1886,Süit,~25 dk,Charles Dutoit,k2RPKMJmSp0
-108,Camille Saint-Saens,Romantik,3. Senfoni (Org),1886,Senfoni,~37 dk,Charles Munch,nDxGQ5t4lvI
-109,Camille Saint-Saens,Romantik,Danse macabre,1874,Senfonik şiir,~7 dk,Charles Dutoit,ZnTXH3gcfuY
-110,Gabriel Faure,Romantik,Requiem (Faure),1888,Requiem,~35 dk,John Rutter,nYC2uyxSC60
-111,Johannes Brahms,Romantik,1. Senfoni do minör,1876,Senfoni,~45 dk,Carlo Maria Giulini,W_xjkPKi_eI
-112,Johannes Brahms,Romantik,4. Senfoni mi minör,1885,Senfoni,~40 dk,Carlos Kleiber,NlxlGd5QfRU
-113,Johannes Brahms,Romantik,Alman Requiemi,1868,Requiem,~70 dk,Otto Klemperer,8VF1UsVDSQc
-114,Johannes Brahms,Romantik,Keman Konçertosu re majör (Brahms),1878,Konçerto,~40 dk,Jascha Heifetz,uyr2pBVyqvU
-115,Johannes Brahms,Romantik,2. Piyano Konçertosu,1881,Konçerto,~50 dk,Emil Gilels,EtbdSX6G_BM
-116,Johannes Brahms,Romantik,Macar Dansları,1869,Orkestra,~50 dk,Claudio Abbado,vFO0p1AaltY
-117,Bedrich Smetana,Milliyetçi Romantik,Vltava (Ma vlast),1874,Senfonik şiir,~12 dk,Rafael Kubelik,0-vZIoAGpqU
-118,Modest Mussorgsky,Milliyetçi Romantik,Bir Sergiden Tablolar,1874,Piyano ve orkestra,~33 dk,Sviatoslav Richter,O31KPk5xnBg
-119,Modest Mussorgsky,Milliyetçi Romantik,Keldağı'nda Bir Gece,1867,Senfonik şiir,~11 dk,Claudio Abbado,LYuqdas-0PM
-120,Aleksandr Borodin,Milliyetçi Romantik,Poloveç Dansları,1890,Opera sahnesi,~13 dk,Georg Solti,AYEyRd0tBOI
-121,Nikolay Rimski-Korsakov,Milliyetçi Romantik,Şehrazat,1888,Senfonik süit,~45 dk,Kirill Kondrashin,f_E2R-eD0Ao
-122,Nikolay Rimski-Korsakov,Milliyetçi Romantik,Yaban Arısının Uçuşu,1900,Orkestra,~1 dk,Valery Gergiev,7pt8JpOzGv4
-123,Piyotr İlyiç Çaykovski,Romantik,Kuğu Gölü,1876,Bale,~150 dk,Valery Gergiev,Rj5p2Tw-JXU
-124,Piyotr İlyiç Çaykovski,Romantik,Fındıkkıran,1892,Bale,~85 dk,Valery Gergiev,GjfLpm6jUgs
-125,Piyotr İlyiç Çaykovski,Romantik,1812 Uvertürü,1880,Uvertür,~15 dk,Antal Dorati,qPlsru5luwQ
-126,Piyotr İlyiç Çaykovski,Romantik,1. Piyano Konçertosu,1875,Konçerto,~35 dk,Martha Argerich,ItSJ_woWnmk
-127,Piyotr İlyiç Çaykovski,Romantik,Keman Konçertosu re majör (Çaykovski),1878,Konçerto,~35 dk,Jascha Heifetz,1aWwCbF1II4
-128,Piyotr İlyiç Çaykovski,Romantik,6. Senfoni (Pathetique),1893,Senfoni,~45 dk,Yevgeny Mravinsky,kSOgrz2jYQI
-129,Piyotr İlyiç Çaykovski,Romantik,5. Senfoni mi minör,1888,Senfoni,~48 dk,Yevgeny Mravinsky,_X-agnluvaI
-130,Piyotr İlyiç Çaykovski,Romantik,Romeo ve Juliet Uvertürü,1880,Uvertür,~20 dk,Claudio Abbado,_Od7gx3Dc-U
-131,Antonin Dvorak,Milliyetçi Romantik,9. Senfoni (Yeni Dünyadan),1893,Senfoni,~42 dk,Istvan Kertesz,hvPlV56VtFs
-132,Antonin Dvorak,Milliyetçi Romantik,Çello Konçertosu si minör,1895,Konçerto,~40 dk,Mstislav Rostropovich,XNZqy3FxvhQ
-133,Antonin Dvorak,Milliyetçi Romantik,Slav Dansları,1878,Orkestra,~40 dk,George Szell,0vttDCXmfIE
-134,Edvard Grieg,Milliyetçi Romantik,Peer Gynt Süiti,1875,Süit,~35 dk,Herbert von Karajan,xaj_RHZ-_hU
-135,Edvard Grieg,Milliyetçi Romantik,Piyano Konçertosu la minör (Grieg),1868,Konçerto,~30 dk,Leif Ove Andsnes,fKfGDqXEFkE
-136,Anton Bruckner,Geç Romantik,7. Senfoni mi majör,1883,Senfoni,~65 dk,Herbert von Karajan,4JBmDJfBWhU
-137,Anton Bruckner,Geç Romantik,8. Senfoni do minör,1887,Senfoni,~80 dk,Günter Wand,tw9HnXIV_V8
-138,Anton Bruckner,Geç Romantik,4. Senfoni (Romantik),1874,Senfoni,~68 dk,Karl Böhm,JCxdHIEHELE
-139,Gustav Mahler,Geç Romantik,5. Senfoni (Adagietto),1902,Senfoni,~70 dk,Leonard Bernstein,9KSESLJ0LWA
-140,Gustav Mahler,Geç Romantik,2. Senfoni (Diriliş),1894,Senfoni,~85 dk,Otto Klemperer,V52AzWzie3Q
-141,Gustav Mahler,Geç Romantik,1. Senfoni (Titan),1888,Senfoni,~55 dk,Leonard Bernstein,_MjEp_SAfS0
-142,Gustav Mahler,Geç Romantik,Yeryüzü Şarkısı,1909,Senfonik lied,~65 dk,Bruno Walter,XU_vuKSP2Z0
-143,Gustav Mahler,Geç Romantik,9. Senfoni,1909,Senfoni,~85 dk,Herbert von Karajan,jKK9N0BPqdo
-144,Giacomo Puccini,Geç Romantik,La Boheme,1896,Opera,~110 dk,Herbert von Karajan,P-zWV6B-C54
-145,Giacomo Puccini,Geç Romantik,Tosca,1900,Opera,~120 dk,Victor de Sabata,mxbOvTrBqTo
-146,Giacomo Puccini,Geç Romantik,Madama Butterfly,1904,Opera,~145 dk,Herbert von Karajan,IYrbdiee9SU
-147,Giacomo Puccini,Geç Romantik,Turandot (Nessun dorma),1926,Opera,~120 dk,Zubin Mehta,cWc7vYjgnTs
-148,Giacomo Puccini,Geç Romantik,Gianni Schicchi (O mio babbino caro),1918,Opera,~55 dk,Lorin Maazel,0Wlcr2bIKmk
-149,Richard Strauss,Geç Romantik,Böyle Buyurdu Zerdüşt,1896,Senfonik şiir,~33 dk,Herbert von Karajan,1PvmiUDYOmg
-150,Richard Strauss,Geç Romantik,Dört Son Şarkı,1948,Lied,~22 dk,Jessye Norman,GyyCPhH7Jqc
-151,Richard Strauss,Geç Romantik,Der Rosenkavalier,1911,Opera,~190 dk,Herbert von Karajan,I8X64WJq6qc
-152,Jean Sibelius,Geç Romantik,Finlandia,1899,Senfonik şiir,~9 dk,Herbert von Karajan,wBfhJ6-OeBo
-153,Jean Sibelius,Geç Romantik,Keman Konçertosu re minör,1904,Konçerto,~32 dk,Jascha Heifetz,QpPYat2aRB4
-154,Jean Sibelius,Geç Romantik,2. Senfoni re majör,1902,Senfoni,~45 dk,Leonard Bernstein,r07sxMET5pQ
-155,Jean Sibelius,Geç Romantik,Tuonela Kuğusu,1895,Senfonik şiir,~9 dk,Herbert von Karajan,2xKc1qx1bDw
-156,Edward Elgar,Geç Romantik,Enigma Varyasyonları,1899,Orkestra,~30 dk,Adrian Boult,1QiKkl1BykY
-157,Edward Elgar,Geç Romantik,Çello Konçertosu mi minör,1919,Konçerto,~30 dk,Jacqueline du Pre,B5ZufViB8j4
-158,Edward Elgar,Geç Romantik,Pomp and Circumstance Marşı No. 1,1901,Marş,~7 dk,Adrian Boult,moL4MkJ-aLk
-159,Ralph Vaughan Williams,Modern,Tallis Temasi Uzerine Fantezi,1910,Yaylılar,~16 dk,Neville Marriner,e6pEIHtffqQ
-160,Ralph Vaughan Williams,Modern,Yükselen Tarlakuşu,1914,Keman ve orkestra,~15 dk,Hilary Hahn,-mHgucSz1hs
-161,Johann Strauss II,Romantik,Mavi Tuna,1866,Vals,~10 dk,Willi Boskovsky,fFwAQiAqP1U
-162,Pietro Mascagni,Geç Romantik,Cavalleria Rusticana Intermezzo,1890,Opera ara müziği,~4 dk,Herbert von Karajan,uUD0C3F43yc
-163,Ruggero Leoncavallo,Geç Romantik,Pagliacci (Vesti la giubba),1892,Opera aryası,~4 dk,Luciano Pavarotti,fVXsE-vrEGk
-164,Isaac Albeniz,Milliyetçi Romantik,Asturias (Leyenda),1892,Gitar,~6 dk,Andres Segovia,nJBISAiWLXU
-165,Erik Satie,Modern,Gymnopedie No. 1,1888,Piyano,~4 dk,Aldo Ciccolini,_8GWv6mx1XM
-166,Claude Debussy,İzlenimci,Ay Işığı (Clair de lune),1905,Piyano,~5 dk,Claudio Arrau,-Bxpm0EmOMU
-167,Claude Debussy,İzlenimci,Bir Faunun Öğleden Sonrasına Prelüd,1894,Senfonik şiir,~10 dk,Pierre Boulez,jlLoXvamfZw
-168,Claude Debussy,İzlenimci,La Mer,1905,Orkestra,~24 dk,Charles Munch,C-CNNPdaGNs
-169,Maurice Ravel,İzlenimci,Bolero,1928,Orkestra,~15 dk,Charles Dutoit,x1OBDeOFqC4
-170,Maurice Ravel,İzlenimci,Ölmüş Bir Prenses için Pavane,1899,Piyano ve orkestra,~7 dk,Charles Dutoit,2_c8JRCKq1A
-171,Maurice Ravel,İzlenimci,Daphnis ve Chloe,1912,Bale,~55 dk,Pierre Monteux,axN_b7gPdus
-172,Maurice Ravel,İzlenimci,Sol Majör Piyano Konçertosu,1931,Konçerto,~22 dk,Martha Argerich,rViAdtH6tkg
-173,Sergey Rahmaninov,Geç Romantik,2. Piyano Konçertosu do minör,1901,Konçerto,~35 dk,Sviatoslav Richter,YSYKwWD1DVU
-174,Sergey Rahmaninov,Geç Romantik,3. Piyano Konçertosu re minör,1909,Konçerto,~40 dk,Vladimir Horowitz,U0SiXqoZNzM
-175,Sergey Rahmaninov,Geç Romantik,Paganini Teması Üzerine Rapsodi,1934,Konçerto,~24 dk,Arthur Rubinstein,0k6R3g_51bY
-176,Igor Stravinski,Modern,Ateş Kuşu,1910,Bale,~45 dk,Pierre Boulez,Fsv-RP8EbxA
-177,Igor Stravinski,Modern,Petruşka,1911,Bale,~35 dk,Pierre Monteux,ROA4jMBeo-o
-178,Igor Stravinski,Modern,Bahar Ayini,1913,Bale,~33 dk,Pierre Boulez,oVjftpDZTf8
-179,Gustav Holst,Modern,Gezegenler,1916,Süit,~50 dk,Adrian Boult,NlSzJfxwIfg
-180,Sergey Prokofyev,Modern,1. Senfoni (Klasik),1917,Senfoni,~15 dk,Claudio Abbado,WLT55kPIFCo
-181,Sergey Prokofyev,Modern,Romeo ve Juliet,1936,Bale,~150 dk,Valery Gergiev,rrt7pqB5Ecw
-182,Sergey Prokofyev,Modern,Peter ve Kurt,1936,Anlatıcılı orkestra,~27 dk,Claudio Abbado,28JTQJvsaZw
-183,George Gershwin,Modern,Mavi Rapsodi,1924,Piyano ve orkestra,~17 dk,Leonard Bernstein,cH2PH0auTUU
-184,George Gershwin,Modern,Bir Amerikalı Paris'te,1928,Orkestra,~18 dk,Leonard Bernstein,TV9GSpE9ibE
-185,Carl Orff,Modern,Carmina Burana,1936,Kantat,~60 dk,Eugen Jochum,9V--qKKcUAg
-186,Samuel Barber,Modern,Yaylılar için Adagio,1936,Yaylılar,~9 dk,Leonard Bernstein,0EpHfs9H10I
-187,Bela Bartok,Modern,Yaylılar Vurmalılar ve Çelesta için Müzik,1936,Orkestra,~30 dk,Fritz Reiner,Djy1SMCxMwA
-188,Bela Bartok,Modern,Orkestra için Konçerto,1943,Orkestra,~38 dk,Fritz Reiner,clzcGIdMaN0
-189,Dmitri Şostakoviç,Modern,5. Senfoni re minör,1937,Senfoni,~48 dk,Yevgeny Mravinsky,dDil02N31uI
-190,Dmitri Şostakoviç,Modern,7. Senfoni (Leningrad),1941,Senfoni,~75 dk,Leonard Bernstein,GB3zR_X25UU
-191,Dmitri Şostakoviç,Modern,İkinci Vals (Caz Süiti),1938,Vals,~4 dk,Riccardo Chailly,-tOLyiLGNTw
-192,Heitor Villa-Lobos,Modern,Bachianas Brasileiras No. 5,1938,Soprano ve çellolar,~11 dk,Bidu Sayao,1vqpRjHzjWw
-193,Joaquin Rodrigo,Modern,Aranjuez Konçertosu,1939,Gitar konçertosu,~22 dk,Narciso Yepes,tIHeP9mQY4E
-194,Aram Haçaturyan,Modern,Kılıç Dansı,1942,Bale,~3 dk,Aram Haçaturyan,mUQHGpxrz-8
-195,Aaron Copland,Modern,Fanfare for the Common Man,1942,Fanfar,~3 dk,Leonard Bernstein,7V2hju9QYNM
-196,Aaron Copland,Modern,Appalachian Spring,1944,Bale,~25 dk,Leonard Bernstein,Hxfjl_SYn5s
-197,Benjamin Britten,Modern,Genç Kişinin Orkestra Rehberi,1945,Orkestra,~17 dk,Benjamin Britten,waP1N446Zb0
-198,Benjamin Britten,Modern,Savaş Requiemi,1962,Requiem,~85 dk,Benjamin Britten,UxQxDsxC8mY
-199,Henryk Gorecki,Çağdaş,3. Senfoni (Kederli Şarkılar),1976,Senfoni,~54 dk,David Zinman,6_ClMrE6AgE
-200,Arvo Pärt,Çağdaş,Spiegel im Spiegel,1978,Oda müziği,~10 dk,Tasmin Little,l1_iQbMLIdA
+No,Besteci,Dönem,Eser,Yıl,Tür,Süre,Ünlü Kayıt/Orkestra,YouTube,YouTube Music Arama
+1,Giovanni Pierluigi da Palestrina,Rönesans,Papa Marcellus Missası,1562,Missa,~50 dk,Tallis Scholars,BRfF7W4El60,https://music.youtube.com/search?q=Giovanni+Pierluigi+da+Palestrina+Papa+Marcellus+Missas%C4%B1
+2,Thomas Tallis,Rönesans,Spem in alium,1570,Koro (40 ses),~10 dk,Tallis Scholars,BuP37WelWBs,https://music.youtube.com/search?q=Thomas+Tallis+Spem+in+alium
+3,Gregorio Allegri,Rönesans,Miserere mei Deus,1638,Koro,~12 dk,King's College Choir,IX1zicNRLmY,https://music.youtube.com/search?q=Gregorio+Allegri+Miserere+mei+Deus
+4,Claudio Monteverdi,Erken Barok,Orfeo,1607,Opera,~110 dk,John Eliot Gardiner,S3MsbVlVvHs,https://music.youtube.com/search?q=Claudio+Monteverdi+Orfeo
+5,Henry Purcell,Barok,Dido ve Aeneas,1689,Opera,~60 dk,William Christie,Bswdg1WGYwI,https://music.youtube.com/search?q=Henry+Purcell+Dido+ve+Aeneas
+6,Johann Pachelbel,Barok,Re Majör Kanon,1680,Oda müziği,~5 dk,Academy of St Martin in the Fields,_A8FTXGW2dY,https://music.youtube.com/search?q=Johann+Pachelbel+Re+Maj%C3%B6r+Kanon
+7,Tomaso Albinoni,Barok,Sol minör Adagio,1708,Yaylılar,~9 dk,Herbert von Karajan,vGULBQtGwQw,https://music.youtube.com/search?q=Tomaso+Albinoni+Sol+min%C3%B6r+Adagio
+8,Antonio Vivaldi,Barok,Dört Mevsim,1725,Keman konçertosu,~40 dk,Nigel Kennedy,g1hEszuZ4lo,https://music.youtube.com/search?q=Antonio+Vivaldi+D%C3%B6rt+Mevsim
+9,Antonio Vivaldi,Barok,Gloria RV 589,1715,Dini koro,~30 dk,John Eliot Gardiner,4GwdSF32PaQ,https://music.youtube.com/search?q=Antonio+Vivaldi+Gloria+RV+589
+10,Johann Sebastian Bach,Barok,Brandenburg Konçertoları,1721,Concerto grosso,~100 dk,Trevor Pinnock,HTm2kEAfo8o,https://music.youtube.com/search?q=Johann+Sebastian+Bach+Brandenburg+Kon%C3%A7ertolar%C4%B1
+11,Johann Sebastian Bach,Barok,Matta Passiyonu,1727,Oratoryo,~170 dk,Karl Richter,P21qlB0K-Bs,https://music.youtube.com/search?q=Johann+Sebastian+Bach+Matta+Passiyonu
+12,Johann Sebastian Bach,Barok,Yuhanna Passiyonu,1724,Oratoryo,~120 dk,John Eliot Gardiner,48mZeySKsVE,https://music.youtube.com/search?q=Johann+Sebastian+Bach+Yuhanna+Passiyonu
+13,Johann Sebastian Bach,Barok,Si minör Missa,1749,Missa,~110 dk,John Eliot Gardiner,So704KMhspk,https://music.youtube.com/search?q=Johann+Sebastian+Bach+Si+min%C3%B6r+Missa
+14,Johann Sebastian Bach,Barok,Goldberg Varyasyonları,1741,Klavye,~50 dk,Glenn Gould,p4yAB37wG5s,https://music.youtube.com/search?q=Johann+Sebastian+Bach+Goldberg+Varyasyonlar%C4%B1
+15,Johann Sebastian Bach,Barok,İyi Düzenlenmiş Klavye 1. Kitap,1722,Klavye,~110 dk,Sviatoslav Richter,HlXDJhLeShg,https://music.youtube.com/search?q=Johann+Sebastian+Bach+%C4%B0yi+D%C3%BCzenlenmi%C5%9F+Klavye+1.+Kitap
+16,Johann Sebastian Bach,Barok,Çello Süitleri,1720,Solo çello,~140 dk,Pablo Casals,woYzaD6wnA4,https://music.youtube.com/search?q=Johann+Sebastian+Bach+%C3%87ello+S%C3%BCitleri
+17,Johann Sebastian Bach,Barok,Solo Keman için Chaconne,1720,Solo keman,~14 dk,Nathan Milstein,AwT4Zlvrm4A,https://music.youtube.com/search?q=Johann+Sebastian+Bach+Solo+Keman+i%C3%A7in+Chaconne
+18,Johann Sebastian Bach,Barok,Toccata ve Füg re minör,1708,Org,~9 dk,Helmut Walcha,Nnuq9PXbywA,https://music.youtube.com/search?q=Johann+Sebastian+Bach+Toccata+ve+F%C3%BCg+re+min%C3%B6r
+19,Johann Sebastian Bach,Barok,Füg Sanatı,1750,Klavye,~80 dk,Musica Antiqua Köln,OMtjlaDEMdI,https://music.youtube.com/search?q=Johann+Sebastian+Bach+F%C3%BCg+Sanat%C4%B1
+20,Georg Friedrich Händel,Barok,Mesih,1741,Oratoryo,~140 dk,Christopher Hogwood,v_mZ6GYh2ls,https://music.youtube.com/search?q=Georg+Friedrich+H%C3%A4ndel+Mesih
+21,Georg Friedrich Händel,Barok,Su Müziği,1717,Süit,~55 dk,Trevor Pinnock,Ttdh5RAaBtw,https://music.youtube.com/search?q=Georg+Friedrich+H%C3%A4ndel+Su+M%C3%BCzi%C4%9Fi
+22,Georg Friedrich Händel,Barok,Kraliyet Havai Fişek Müziği,1749,Süit,~20 dk,John Eliot Gardiner,XiTIfH0TpTg,https://music.youtube.com/search?q=Georg+Friedrich+H%C3%A4ndel+Kraliyet+Havai+Fi%C5%9Fek+M%C3%BCzi%C4%9Fi
+23,Georg Friedrich Händel,Barok,Zadok the Priest,1727,Dini koro,~6 dk,Academy of Ancient Music,rNlE9rueKYY,https://music.youtube.com/search?q=Georg+Friedrich+H%C3%A4ndel+Zadok+the+Priest
+24,Georg Friedrich Händel,Barok,Xerxes (Ombra mai fu),1738,Opera aryası,~4 dk,Cecilia Bartoli,8rjMS13CgT4,https://music.youtube.com/search?q=Georg+Friedrich+H%C3%A4ndel+Xerxes+Ombra+mai+fu
+25,Domenico Scarlatti,Barok,Klavsen Sonatları,1738,Klavye,~60 dk,Vladimir Horowitz,9aKrTPeQbw8,https://music.youtube.com/search?q=Domenico+Scarlatti+Klavsen+Sonatlar%C4%B1
+26,Christoph Willibald Gluck,Klasik,Orfeo ed Euridice,1762,Opera,~110 dk,John Eliot Gardiner,jc4z7k6psI8,https://music.youtube.com/search?q=Christoph+Willibald+Gluck+Orfeo+ed+Euridice
+27,Joseph Haydn,Klasik,Sürpriz Senfonisi (No. 94),1791,Senfoni,~25 dk,Leonard Bernstein,gbf1LVE4UKM,https://music.youtube.com/search?q=Joseph+Haydn+S%C3%BCrpriz+Senfonisi+No.+94
+28,Joseph Haydn,Klasik,Yaratılış,1798,Oratoryo,~105 dk,Herbert von Karajan,EuIs7R2BpvQ,https://music.youtube.com/search?q=Joseph+Haydn+Yarat%C4%B1l%C4%B1%C5%9F
+29,Joseph Haydn,Klasik,Trompet Konçertosu,1796,Konçerto,~15 dk,Wynton Marsalis,elhUUPt0UfY,https://music.youtube.com/search?q=Joseph+Haydn+Trompet+Kon%C3%A7ertosu
+30,Wolfgang Amadeus Mozart,Klasik,Requiem (Mozart),1791,Requiem,~55 dk,Karl Böhm,tNHGV90riGM,https://music.youtube.com/search?q=Wolfgang+Amadeus+Mozart+Requiem+Mozart
+31,Wolfgang Amadeus Mozart,Klasik,Sihirli Flüt,1791,Opera,~160 dk,Otto Klemperer,84_3WV-4p5o,https://music.youtube.com/search?q=Wolfgang+Amadeus+Mozart+Sihirli+Fl%C3%BCt
+32,Wolfgang Amadeus Mozart,Klasik,Figaro'nun Düğünü,1786,Opera,~180 dk,Carlo Maria Giulini,Xg6F26Q21b4,https://music.youtube.com/search?q=Wolfgang+Amadeus+Mozart+Figaro%27nun+D%C3%BC%C4%9F%C3%BCn%C3%BC
+33,Wolfgang Amadeus Mozart,Klasik,Don Giovanni,1787,Opera,~175 dk,Carlo Maria Giulini,DIvTXv65hyo,https://music.youtube.com/search?q=Wolfgang+Amadeus+Mozart+Don+Giovanni
+34,Wolfgang Amadeus Mozart,Klasik,40. Senfoni sol minör,1788,Senfoni,~30 dk,Karl Böhm,JTc1mDieQI8,https://music.youtube.com/search?q=Wolfgang+Amadeus+Mozart+40.+Senfoni+sol+min%C3%B6r
+35,Wolfgang Amadeus Mozart,Klasik,41. Senfoni (Jüpiter),1788,Senfoni,~35 dk,Nikolaus Harnoncourt,bnK3kh8ZEgA,https://music.youtube.com/search?q=Wolfgang+Amadeus+Mozart+41.+Senfoni+J%C3%BCpiter
+36,Wolfgang Amadeus Mozart,Klasik,Eine kleine Nachtmusik,1787,Serenat,~18 dk,Academy of St Martin in the Fields,93AR3tzze1s,https://music.youtube.com/search?q=Wolfgang+Amadeus+Mozart+Eine+kleine+Nachtmusik
+37,Wolfgang Amadeus Mozart,Klasik,21. Piyano Konçertosu,1785,Konçerto,~30 dk,Murray Perahia,Bs-H7SwPfJo,https://music.youtube.com/search?q=Wolfgang+Amadeus+Mozart+21.+Piyano+Kon%C3%A7ertosu
+38,Wolfgang Amadeus Mozart,Klasik,20. Piyano Konçertosu re minör,1785,Konçerto,~32 dk,Alfred Brendel,OtyYI2qNXRI,https://music.youtube.com/search?q=Wolfgang+Amadeus+Mozart+20.+Piyano+Kon%C3%A7ertosu+re+min%C3%B6r
+39,Wolfgang Amadeus Mozart,Klasik,23. Piyano Konçertosu la majör,1786,Konçerto,~27 dk,Mitsuko Uchida,BMYjGkgzinU,https://music.youtube.com/search?q=Wolfgang+Amadeus+Mozart+23.+Piyano+Kon%C3%A7ertosu+la+maj%C3%B6r
+40,Wolfgang Amadeus Mozart,Klasik,Klarnet Konçertosu,1791,Konçerto,~28 dk,Sabine Meyer,2oNnugi3yLU,https://music.youtube.com/search?q=Wolfgang+Amadeus+Mozart+Klarnet+Kon%C3%A7ertosu
+41,Wolfgang Amadeus Mozart,Klasik,Klarnet Beşlisi,1789,Oda müziği,~30 dk,Alfred Prinz,_mKUYMQsFwM,https://music.youtube.com/search?q=Wolfgang+Amadeus+Mozart+Klarnet+Be%C5%9Flisi
+42,Wolfgang Amadeus Mozart,Klasik,Türk Marşı (Rondo alla Turca),1783,Piyano,~4 dk,Mitsuko Uchida,n2Tru4Qa3pc,https://music.youtube.com/search?q=Wolfgang+Amadeus+Mozart+T%C3%BCrk+Mar%C5%9F%C4%B1+Rondo+alla+Turca
+43,Wolfgang Amadeus Mozart,Klasik,Ave verum corpus,1791,Dini koro,~4 dk,John Eliot Gardiner,Oub5NjO6u4c,https://music.youtube.com/search?q=Wolfgang+Amadeus+Mozart+Ave+verum+corpus
+44,Wolfgang Amadeus Mozart,Klasik,Cosi fan tutte,1790,Opera,~180 dk,Karl Böhm,MXCEuYL1pBU,https://music.youtube.com/search?q=Wolfgang+Amadeus+Mozart+Cosi+fan+tutte
+45,Ludwig van Beethoven,Klasik-Romantik,5. Senfoni (Kader),1808,Senfoni,~33 dk,Carlos Kleiber,PNpyRBVTavQ,https://music.youtube.com/search?q=Ludwig+van+Beethoven+5.+Senfoni+Kader
+46,Ludwig van Beethoven,Klasik-Romantik,9. Senfoni (Koral),1824,Senfoni,~70 dk,Wilhelm Furtwängler,b67EWtEXnUk,https://music.youtube.com/search?q=Ludwig+van+Beethoven+9.+Senfoni+Koral
+47,Ludwig van Beethoven,Klasik-Romantik,3. Senfoni (Eroica),1804,Senfoni,~50 dk,Otto Klemperer,1JS-sC1h2MI,https://music.youtube.com/search?q=Ludwig+van+Beethoven+3.+Senfoni+Eroica
+48,Ludwig van Beethoven,Klasik-Romantik,6. Senfoni (Pastoral),1808,Senfoni,~40 dk,Bruno Walter,dbfa86bTD34,https://music.youtube.com/search?q=Ludwig+van+Beethoven+6.+Senfoni+Pastoral
+49,Ludwig van Beethoven,Klasik-Romantik,7. Senfoni,1812,Senfoni,~40 dk,Carlos Kleiber,GdmFfGHpgj8,https://music.youtube.com/search?q=Ludwig+van+Beethoven+7.+Senfoni
+50,Ludwig van Beethoven,Klasik-Romantik,Ay Işığı Sonatı,1801,Piyano,~15 dk,Wilhelm Kempff,-2wnemYHFK0,https://music.youtube.com/search?q=Ludwig+van+Beethoven+Ay+I%C5%9F%C4%B1%C4%9F%C4%B1+Sonat%C4%B1
+51,Ludwig van Beethoven,Klasik-Romantik,Patetik Sonat,1798,Piyano,~19 dk,Emil Gilels,DdAl9gbRFbM,https://music.youtube.com/search?q=Ludwig+van+Beethoven+Patetik+Sonat
+52,Ludwig van Beethoven,Klasik-Romantik,Appassionata Sonatı,1805,Piyano,~23 dk,Sviatoslav Richter,eVEcqPHjprk,https://music.youtube.com/search?q=Ludwig+van+Beethoven+Appassionata+Sonat%C4%B1
+53,Ludwig van Beethoven,Klasik-Romantik,Für Elise,1810,Piyano,~3 dk,Lang Lang,wfF0zHeU3Zs,https://music.youtube.com/search?q=Ludwig+van+Beethoven+F%C3%BCr+Elise
+54,Ludwig van Beethoven,Klasik-Romantik,5. Piyano Konçertosu (İmparator),1809,Konçerto,~40 dk,Krystian Zimerman,nBZIhai74U4,https://music.youtube.com/search?q=Ludwig+van+Beethoven+5.+Piyano+Kon%C3%A7ertosu+%C4%B0mparator
+55,Ludwig van Beethoven,Klasik-Romantik,4. Piyano Konçertosu,1806,Konçerto,~34 dk,Arthur Rubinstein,2360gtWBFeA,https://music.youtube.com/search?q=Ludwig+van+Beethoven+4.+Piyano+Kon%C3%A7ertosu
+56,Ludwig van Beethoven,Klasik-Romantik,Keman Konçertosu,1806,Konçerto,~43 dk,Jascha Heifetz,W8hQSMxa7gk,https://music.youtube.com/search?q=Ludwig+van+Beethoven+Keman+Kon%C3%A7ertosu
+57,Ludwig van Beethoven,Klasik-Romantik,Fidelio,1805,Opera,~130 dk,Leonard Bernstein,qx0jKVzCw74,https://music.youtube.com/search?q=Ludwig+van+Beethoven+Fidelio
+58,Ludwig van Beethoven,Klasik-Romantik,Missa Solemnis,1823,Missa,~80 dk,Otto Klemperer,r01elSujWfY,https://music.youtube.com/search?q=Ludwig+van+Beethoven+Missa+Solemnis
+59,Ludwig van Beethoven,Klasik-Romantik,Kreutzer Sonatı,1803,Oda müziği,~40 dk,David Oistrakh,COGcCBJAC6I,https://music.youtube.com/search?q=Ludwig+van+Beethoven+Kreutzer+Sonat%C4%B1
+60,Ludwig van Beethoven,Klasik-Romantik,14. Yaylı Dörtlü Op. 131,1826,Oda müziği,~40 dk,Alban Berg Quartett,ZMDlqG7_TSc,https://music.youtube.com/search?q=Ludwig+van+Beethoven+14.+Yayl%C4%B1+D%C3%B6rtl%C3%BC+Op.+131
+61,Ludwig van Beethoven,Klasik-Romantik,Egmont Uvertürü,1810,Uvertür,~9 dk,Herbert von Karajan,pkxXFLRmqvw,https://music.youtube.com/search?q=Ludwig+van+Beethoven+Egmont+Uvert%C3%BCr%C3%BC
+62,Ludwig van Beethoven,Klasik-Romantik,Diabelli Varyasyonları,1823,Piyano,~55 dk,Alfred Brendel,hTmQU4jEgJw,https://music.youtube.com/search?q=Ludwig+van+Beethoven+Diabelli+Varyasyonlar%C4%B1
+63,Gioachino Rossini,Romantik,Sevil Berberi Uvertürü,1816,Uvertür,~8 dk,Claudio Abbado,K02p8DLscPw,https://music.youtube.com/search?q=Gioachino+Rossini+Sevil+Berberi+Uvert%C3%BCr%C3%BC
+64,Gioachino Rossini,Romantik,Wilhelm Tell Uvertürü,1829,Uvertür,~12 dk,Riccardo Chailly,xoBE69wdSkQ,https://music.youtube.com/search?q=Gioachino+Rossini+Wilhelm+Tell+Uvert%C3%BCr%C3%BC
+65,Franz Schubert,Romantik,Bitmemiş Senfoni (No. 8),1822,Senfoni,~25 dk,Carlos Kleiber,7FCDboHgw_M,https://music.youtube.com/search?q=Franz+Schubert+Bitmemi%C5%9F+Senfoni+No.+8
+66,Franz Schubert,Romantik,Büyük Do Majör Senfoni (No. 9),1826,Senfoni,~55 dk,Wilhelm Furtwängler,Vi85_BDRFXo,https://music.youtube.com/search?q=Franz+Schubert+B%C3%BCy%C3%BCk+Do+Maj%C3%B6r+Senfoni+No.+9
+67,Franz Schubert,Romantik,Alabalık Beşlisi,1819,Oda müziği,~40 dk,Alfred Brendel,J_nKAXM9CY8,https://music.youtube.com/search?q=Franz+Schubert+Alabal%C4%B1k+Be%C5%9Flisi
+68,Franz Schubert,Romantik,Ölüm ve Genç Kız,1824,Oda müziği,~40 dk,Alban Berg Quartett,-80qMzT4u74,https://music.youtube.com/search?q=Franz+Schubert+%C3%96l%C3%BCm+ve+Gen%C3%A7+K%C4%B1z
+69,Franz Schubert,Romantik,Kış Yolculuğu (Winterreise),1827,Lied,~70 dk,Dietrich Fischer-Dieskau,l0Rry-ahcHM,https://music.youtube.com/search?q=Franz+Schubert+K%C4%B1%C5%9F+Yolculu%C4%9Fu+Winterreise
+70,Franz Schubert,Romantik,Ave Maria,1825,Lied,~5 dk,Barbara Bonney,trlYS3XdTgI,https://music.youtube.com/search?q=Franz+Schubert+Ave+Maria
+71,Franz Schubert,Romantik,Erlkönig,1815,Lied,~4 dk,Dietrich Fischer-Dieskau,a2J9Yn2YjjE,https://music.youtube.com/search?q=Franz+Schubert+Erlk%C3%B6nig
+72,Franz Schubert,Romantik,Doğaçlamalar (Impromptus) D899,1827,Piyano,~30 dk,Krystian Zimerman,24DugWBRkYg,https://music.youtube.com/search?q=Franz+Schubert+Do%C4%9Fa%C3%A7lamalar+Impromptus+D899
+73,Franz Schubert,Romantik,Si bemol Majör Piyano Sonatı D960,1828,Piyano,~40 dk,Sviatoslav Richter,lncNcNtGkJY,https://music.youtube.com/search?q=Franz+Schubert+Si+bemol+Maj%C3%B6r+Piyano+Sonat%C4%B1+D960
+74,Hector Berlioz,Romantik,Fantastik Senfoni,1830,Senfoni,~50 dk,Colin Davis,D-QHwi0f3cI,https://music.youtube.com/search?q=Hector+Berlioz+Fantastik+Senfoni
+75,Felix Mendelssohn,Romantik,Keman Konçertosu mi minör,1844,Konçerto,~27 dk,Jascha Heifetz,Um1jtHI0Hrw,https://music.youtube.com/search?q=Felix+Mendelssohn+Keman+Kon%C3%A7ertosu+mi+min%C3%B6r
+76,Felix Mendelssohn,Romantik,Bir Yaz Gecesi Rüyası,1842,Sahne müziği,~60 dk,Otto Klemperer,p1R9pF-iHAA,https://music.youtube.com/search?q=Felix+Mendelssohn+Bir+Yaz+Gecesi+R%C3%BCyas%C4%B1
+77,Felix Mendelssohn,Romantik,İtalyan Senfonisi (No. 4),1833,Senfoni,~28 dk,Claudio Abbado,XMLyJNgd6LA,https://music.youtube.com/search?q=Felix+Mendelssohn+%C4%B0talyan+Senfonisi+No.+4
+78,Felix Mendelssohn,Romantik,Fingal Mağarası Uvertürü,1830,Uvertür,~10 dk,Claudio Abbado,zcogD-hHEYs,https://music.youtube.com/search?q=Felix+Mendelssohn+Fingal+Ma%C4%9Faras%C4%B1+Uvert%C3%BCr%C3%BC
+79,Frederic Chopin,Romantik,1. Balad sol minör,1835,Piyano,~9 dk,Krystian Zimerman,BSFNl4roGlI,https://music.youtube.com/search?q=Frederic+Chopin+1.+Balad+sol+min%C3%B6r
+80,Frederic Chopin,Romantik,Yağmur Damlası Prelüdü,1839,Piyano,~6 dk,Martha Argerich,HVau-JRGirg,https://music.youtube.com/search?q=Frederic+Chopin+Ya%C4%9Fmur+Damlas%C4%B1+Prel%C3%BCd%C3%BC
+81,Frederic Chopin,Romantik,Cenaze Marşı Sonatı (No. 2),1839,Piyano,~25 dk,Vladimir Horowitz,Gu-8TA2AyvY,https://music.youtube.com/search?q=Frederic+Chopin+Cenaze+Mar%C5%9F%C4%B1+Sonat%C4%B1+No.+2
+82,Frederic Chopin,Romantik,Devrim Etüdü,1831,Piyano,~3 dk,Maurizio Pollini,g1uLrHq9TDg,https://music.youtube.com/search?q=Frederic+Chopin+Devrim+Et%C3%BCd%C3%BC
+83,Frederic Chopin,Romantik,Mi bemol Majör Noktürn Op. 9 No. 2,1832,Piyano,~5 dk,Arthur Rubinstein,Nu48Z45ibxQ,https://music.youtube.com/search?q=Frederic+Chopin+Mi+bemol+Maj%C3%B6r+Nokt%C3%BCrn+Op.+9+No.+2
+84,Frederic Chopin,Romantik,Kahraman Polonezi,1842,Piyano,~7 dk,Maurizio Pollini,VEl9zn8JPW8,https://music.youtube.com/search?q=Frederic+Chopin+Kahraman+Polonezi
+85,Frederic Chopin,Romantik,Fantezi-Doğaçlama,1834,Piyano,~5 dk,Vladimir Ashkenazy,75x6DncZDgI,https://music.youtube.com/search?q=Frederic+Chopin+Fantezi-Do%C4%9Fa%C3%A7lama
+86,Frederic Chopin,Romantik,1. Piyano Konçertosu mi minör,1830,Konçerto,~40 dk,Krystian Zimerman,dr0I8FvoIhc,https://music.youtube.com/search?q=Frederic+Chopin+1.+Piyano+Kon%C3%A7ertosu+mi+min%C3%B6r
+87,Frederic Chopin,Romantik,24 Prelüd Op. 28,1839,Piyano,~40 dk,Martha Argerich,G3blftg9TMA,https://music.youtube.com/search?q=Frederic+Chopin+24+Prel%C3%BCd+Op.+28
+88,Robert Schumann,Romantik,Çocuk Sahneleri (Kinderszenen),1838,Piyano,~18 dk,Martha Argerich,NdqBfMb3pX0,https://music.youtube.com/search?q=Robert+Schumann+%C3%87ocuk+Sahneleri+Kinderszenen
+89,Robert Schumann,Romantik,Piyano Konçertosu la minör (Schumann),1845,Konçerto,~31 dk,Clara Haskil,Ynky7qoPnUU,https://music.youtube.com/search?q=Robert+Schumann+Piyano+Kon%C3%A7ertosu+la+min%C3%B6r+Schumann
+90,Robert Schumann,Romantik,Dichterliebe,1840,Lied,~28 dk,Dietrich Fischer-Dieskau,Ka5x167wNt8,https://music.youtube.com/search?q=Robert+Schumann+Dichterliebe
+91,Franz Liszt,Romantik,2. Macar Rapsodisi,1847,Piyano,~10 dk,Georges Cziffra,fnChH3cFPnY,https://music.youtube.com/search?q=Franz+Liszt+2.+Macar+Rapsodisi
+92,Franz Liszt,Romantik,Aşk Rüyaları No. 3,1850,Piyano,~5 dk,Lang Lang,MBOa-2b4uQQ,https://music.youtube.com/search?q=Franz+Liszt+A%C5%9Fk+R%C3%BCyalar%C4%B1+No.+3
+93,Franz Liszt,Romantik,Si minör Piyano Sonatı,1853,Piyano,~30 dk,Martha Argerich,n04GkRTC_Lo,https://music.youtube.com/search?q=Franz+Liszt+Si+min%C3%B6r+Piyano+Sonat%C4%B1
+94,Franz Liszt,Romantik,La Campanella,1851,Piyano,~5 dk,Evgeny Kissin,mShl7KDYPzs,https://music.youtube.com/search?q=Franz+Liszt+La+Campanella
+95,Richard Wagner,Romantik,Nibelungen Yüzüğü,1876,Opera,~900 dk,Georg Solti,,https://music.youtube.com/search?q=Richard+Wagner+Nibelungen+Y%C3%BCz%C3%BC%C4%9F%C3%BC
+96,Richard Wagner,Romantik,Valkürlerin Uçuşu,1856,Opera sahnesi,~5 dk,Georg Solti,d1ruAc3fm_k,https://music.youtube.com/search?q=Richard+Wagner+Valk%C3%BCrlerin+U%C3%A7u%C5%9Fu
+97,Richard Wagner,Romantik,Tristan ve Isolde — Prelüd ve Liebestod,1865,Opera,~18 dk,Wilhelm Furtwängler,n4bqRlNSQQE,https://music.youtube.com/search?q=Richard+Wagner+Tristan+ve+Isolde+%E2%80%94+Prel%C3%BCd+ve+Liebestod
+98,Richard Wagner,Romantik,Nürnberg'in Usta Şarkıcıları Uvertürü,1868,Uvertür,~10 dk,Herbert von Karajan,mc5CIGs4MIQ,https://music.youtube.com/search?q=Richard+Wagner+N%C3%BCrnberg%27in+Usta+%C5%9Eark%C4%B1c%C4%B1lar%C4%B1+Uvert%C3%BCr%C3%BC
+99,Richard Wagner,Romantik,Lohengrin — 3. Perde Prelüdü ve Düğün Korosu,1850,Opera,~9 dk,Rudolf Kempe,J2lX86w-pT4,https://music.youtube.com/search?q=Richard+Wagner+Lohengrin+%E2%80%94+3.+Perde+Prel%C3%BCd%C3%BC+ve+D%C3%BC%C4%9F%C3%BCn+Korosu
+100,Giuseppe Verdi,Romantik,Requiem (Verdi),1874,Requiem,~90 dk,Carlo Maria Giulini,VC5Fsau2yak,https://music.youtube.com/search?q=Giuseppe+Verdi+Requiem+Verdi
+101,Giuseppe Verdi,Romantik,La Traviata,1853,Opera,~135 dk,Carlos Kleiber,Y7aGgDy_KaE,https://music.youtube.com/search?q=Giuseppe+Verdi+La+Traviata
+102,Giuseppe Verdi,Romantik,Aida,1871,Opera,~150 dk,Herbert von Karajan,PrcaGOTqL4A,https://music.youtube.com/search?q=Giuseppe+Verdi+Aida
+103,Giuseppe Verdi,Romantik,Rigoletto,1851,Opera,~120 dk,Richard Bonynge,PklOpfYfP38,https://music.youtube.com/search?q=Giuseppe+Verdi+Rigoletto
+104,Giuseppe Verdi,Romantik,Nabucco (Esirler Korosu),1842,Opera,~130 dk,Riccardo Muti,n-xeBYRh6P8,https://music.youtube.com/search?q=Giuseppe+Verdi+Nabucco+Esirler+Korosu
+105,Georges Bizet,Romantik,Carmen,1875,Opera,~160 dk,Herbert von Karajan,u_VkfIthWHo,https://music.youtube.com/search?q=Georges+Bizet+Carmen
+106,Cesar Franck,Romantik,Re minör Senfoni,1888,Senfoni,~40 dk,Pierre Monteux,0nF6TobCyV4,https://music.youtube.com/search?q=Cesar+Franck+Re+min%C3%B6r+Senfoni
+107,Camille Saint-Saens,Romantik,Hayvanlar Karnavalı,1886,Süit,~25 dk,Charles Dutoit,k2RPKMJmSp0,https://music.youtube.com/search?q=Camille+Saint-Saens+Hayvanlar+Karnaval%C4%B1
+108,Camille Saint-Saens,Romantik,3. Senfoni (Org),1886,Senfoni,~37 dk,Charles Munch,nDxGQ5t4lvI,https://music.youtube.com/search?q=Camille+Saint-Saens+3.+Senfoni+Org
+109,Camille Saint-Saens,Romantik,Danse macabre,1874,Senfonik şiir,~7 dk,Charles Dutoit,ZnTXH3gcfuY,https://music.youtube.com/search?q=Camille+Saint-Saens+Danse+macabre
+110,Gabriel Faure,Romantik,Requiem (Faure),1888,Requiem,~35 dk,John Rutter,nYC2uyxSC60,https://music.youtube.com/search?q=Gabriel+Faure+Requiem+Faure
+111,Johannes Brahms,Romantik,1. Senfoni do minör,1876,Senfoni,~45 dk,Carlo Maria Giulini,W_xjkPKi_eI,https://music.youtube.com/search?q=Johannes+Brahms+1.+Senfoni+do+min%C3%B6r
+112,Johannes Brahms,Romantik,4. Senfoni mi minör,1885,Senfoni,~40 dk,Carlos Kleiber,NlxlGd5QfRU,https://music.youtube.com/search?q=Johannes+Brahms+4.+Senfoni+mi+min%C3%B6r
+113,Johannes Brahms,Romantik,Alman Requiemi,1868,Requiem,~70 dk,Otto Klemperer,8VF1UsVDSQc,https://music.youtube.com/search?q=Johannes+Brahms+Alman+Requiemi
+114,Johannes Brahms,Romantik,Keman Konçertosu re majör (Brahms),1878,Konçerto,~40 dk,Jascha Heifetz,uyr2pBVyqvU,https://music.youtube.com/search?q=Johannes+Brahms+Keman+Kon%C3%A7ertosu+re+maj%C3%B6r+Brahms
+115,Johannes Brahms,Romantik,2. Piyano Konçertosu,1881,Konçerto,~50 dk,Emil Gilels,EtbdSX6G_BM,https://music.youtube.com/search?q=Johannes+Brahms+2.+Piyano+Kon%C3%A7ertosu
+116,Johannes Brahms,Romantik,Macar Dansları,1869,Orkestra,~50 dk,Claudio Abbado,vFO0p1AaltY,https://music.youtube.com/search?q=Johannes+Brahms+Macar+Danslar%C4%B1
+117,Bedrich Smetana,Milliyetçi Romantik,Vltava (Ma vlast),1874,Senfonik şiir,~12 dk,Rafael Kubelik,0-vZIoAGpqU,https://music.youtube.com/search?q=Bedrich+Smetana+Vltava+Ma+vlast
+118,Modest Mussorgsky,Milliyetçi Romantik,Bir Sergiden Tablolar,1874,Piyano ve orkestra,~33 dk,Sviatoslav Richter,O31KPk5xnBg,https://music.youtube.com/search?q=Modest+Mussorgsky+Bir+Sergiden+Tablolar
+119,Modest Mussorgsky,Milliyetçi Romantik,Keldağı'nda Bir Gece,1867,Senfonik şiir,~11 dk,Claudio Abbado,LYuqdas-0PM,https://music.youtube.com/search?q=Modest+Mussorgsky+Kelda%C4%9F%C4%B1%27nda+Bir+Gece
+120,Aleksandr Borodin,Milliyetçi Romantik,Poloveç Dansları,1890,Opera sahnesi,~13 dk,Georg Solti,AYEyRd0tBOI,https://music.youtube.com/search?q=Aleksandr+Borodin+Polove%C3%A7+Danslar%C4%B1
+121,Nikolay Rimski-Korsakov,Milliyetçi Romantik,Şehrazat,1888,Senfonik süit,~45 dk,Kirill Kondrashin,f_E2R-eD0Ao,https://music.youtube.com/search?q=Nikolay+Rimski-Korsakov+%C5%9Eehrazat
+122,Nikolay Rimski-Korsakov,Milliyetçi Romantik,Yaban Arısının Uçuşu,1900,Orkestra,~1 dk,Valery Gergiev,7pt8JpOzGv4,https://music.youtube.com/search?q=Nikolay+Rimski-Korsakov+Yaban+Ar%C4%B1s%C4%B1n%C4%B1n+U%C3%A7u%C5%9Fu
+123,Piyotr İlyiç Çaykovski,Romantik,Kuğu Gölü,1876,Bale,~150 dk,Valery Gergiev,Rj5p2Tw-JXU,https://music.youtube.com/search?q=Piyotr+%C4%B0lyi%C3%A7+%C3%87aykovski+Ku%C4%9Fu+G%C3%B6l%C3%BC
+124,Piyotr İlyiç Çaykovski,Romantik,Fındıkkıran,1892,Bale,~85 dk,Valery Gergiev,GjfLpm6jUgs,https://music.youtube.com/search?q=Piyotr+%C4%B0lyi%C3%A7+%C3%87aykovski+F%C4%B1nd%C4%B1kk%C4%B1ran
+125,Piyotr İlyiç Çaykovski,Romantik,1812 Uvertürü,1880,Uvertür,~15 dk,Antal Dorati,qPlsru5luwQ,https://music.youtube.com/search?q=Piyotr+%C4%B0lyi%C3%A7+%C3%87aykovski+1812+Uvert%C3%BCr%C3%BC
+126,Piyotr İlyiç Çaykovski,Romantik,1. Piyano Konçertosu,1875,Konçerto,~35 dk,Martha Argerich,ItSJ_woWnmk,https://music.youtube.com/search?q=Piyotr+%C4%B0lyi%C3%A7+%C3%87aykovski+1.+Piyano+Kon%C3%A7ertosu
+127,Piyotr İlyiç Çaykovski,Romantik,Keman Konçertosu re majör (Çaykovski),1878,Konçerto,~35 dk,Jascha Heifetz,1aWwCbF1II4,https://music.youtube.com/search?q=Piyotr+%C4%B0lyi%C3%A7+%C3%87aykovski+Keman+Kon%C3%A7ertosu+re+maj%C3%B6r+%C3%87aykovski
+128,Piyotr İlyiç Çaykovski,Romantik,6. Senfoni (Pathetique),1893,Senfoni,~45 dk,Yevgeny Mravinsky,kSOgrz2jYQI,https://music.youtube.com/search?q=Piyotr+%C4%B0lyi%C3%A7+%C3%87aykovski+6.+Senfoni+Pathetique
+129,Piyotr İlyiç Çaykovski,Romantik,5. Senfoni mi minör,1888,Senfoni,~48 dk,Yevgeny Mravinsky,_X-agnluvaI,https://music.youtube.com/search?q=Piyotr+%C4%B0lyi%C3%A7+%C3%87aykovski+5.+Senfoni+mi+min%C3%B6r
+130,Piyotr İlyiç Çaykovski,Romantik,Romeo ve Juliet Uvertürü,1880,Uvertür,~20 dk,Claudio Abbado,_Od7gx3Dc-U,https://music.youtube.com/search?q=Piyotr+%C4%B0lyi%C3%A7+%C3%87aykovski+Romeo+ve+Juliet+Uvert%C3%BCr%C3%BC
+131,Antonin Dvorak,Milliyetçi Romantik,9. Senfoni (Yeni Dünyadan),1893,Senfoni,~42 dk,Istvan Kertesz,hvPlV56VtFs,https://music.youtube.com/search?q=Antonin+Dvorak+9.+Senfoni+Yeni+D%C3%BCnyadan
+132,Antonin Dvorak,Milliyetçi Romantik,Çello Konçertosu si minör,1895,Konçerto,~40 dk,Mstislav Rostropovich,XNZqy3FxvhQ,https://music.youtube.com/search?q=Antonin+Dvorak+%C3%87ello+Kon%C3%A7ertosu+si+min%C3%B6r
+133,Antonin Dvorak,Milliyetçi Romantik,Slav Dansları,1878,Orkestra,~40 dk,George Szell,0vttDCXmfIE,https://music.youtube.com/search?q=Antonin+Dvorak+Slav+Danslar%C4%B1
+134,Edvard Grieg,Milliyetçi Romantik,Peer Gynt Süiti,1875,Süit,~35 dk,Herbert von Karajan,xaj_RHZ-_hU,https://music.youtube.com/search?q=Edvard+Grieg+Peer+Gynt+S%C3%BCiti
+135,Edvard Grieg,Milliyetçi Romantik,Piyano Konçertosu la minör (Grieg),1868,Konçerto,~30 dk,Leif Ove Andsnes,fKfGDqXEFkE,https://music.youtube.com/search?q=Edvard+Grieg+Piyano+Kon%C3%A7ertosu+la+min%C3%B6r+Grieg
+136,Anton Bruckner,Geç Romantik,7. Senfoni mi majör,1883,Senfoni,~65 dk,Herbert von Karajan,4JBmDJfBWhU,https://music.youtube.com/search?q=Anton+Bruckner+7.+Senfoni+mi+maj%C3%B6r
+137,Anton Bruckner,Geç Romantik,8. Senfoni do minör,1887,Senfoni,~80 dk,Günter Wand,tw9HnXIV_V8,https://music.youtube.com/search?q=Anton+Bruckner+8.+Senfoni+do+min%C3%B6r
+138,Anton Bruckner,Geç Romantik,4. Senfoni (Romantik),1874,Senfoni,~68 dk,Karl Böhm,JCxdHIEHELE,https://music.youtube.com/search?q=Anton+Bruckner+4.+Senfoni+Romantik
+139,Gustav Mahler,Geç Romantik,5. Senfoni (Adagietto),1902,Senfoni,~70 dk,Leonard Bernstein,9KSESLJ0LWA,https://music.youtube.com/search?q=Gustav+Mahler+5.+Senfoni+Adagietto
+140,Gustav Mahler,Geç Romantik,2. Senfoni (Diriliş),1894,Senfoni,~85 dk,Otto Klemperer,V52AzWzie3Q,https://music.youtube.com/search?q=Gustav+Mahler+2.+Senfoni+Dirili%C5%9F
+141,Gustav Mahler,Geç Romantik,1. Senfoni (Titan),1888,Senfoni,~55 dk,Leonard Bernstein,_MjEp_SAfS0,https://music.youtube.com/search?q=Gustav+Mahler+1.+Senfoni+Titan
+142,Gustav Mahler,Geç Romantik,Yeryüzü Şarkısı,1909,Senfonik lied,~65 dk,Bruno Walter,XU_vuKSP2Z0,https://music.youtube.com/search?q=Gustav+Mahler+Yery%C3%BCz%C3%BC+%C5%9Eark%C4%B1s%C4%B1
+143,Gustav Mahler,Geç Romantik,9. Senfoni,1909,Senfoni,~85 dk,Herbert von Karajan,jKK9N0BPqdo,https://music.youtube.com/search?q=Gustav+Mahler+9.+Senfoni
+144,Giacomo Puccini,Geç Romantik,La Boheme,1896,Opera,~110 dk,Herbert von Karajan,P-zWV6B-C54,https://music.youtube.com/search?q=Giacomo+Puccini+La+Boheme
+145,Giacomo Puccini,Geç Romantik,Tosca,1900,Opera,~120 dk,Victor de Sabata,mxbOvTrBqTo,https://music.youtube.com/search?q=Giacomo+Puccini+Tosca
+146,Giacomo Puccini,Geç Romantik,Madama Butterfly,1904,Opera,~145 dk,Herbert von Karajan,IYrbdiee9SU,https://music.youtube.com/search?q=Giacomo+Puccini+Madama+Butterfly
+147,Giacomo Puccini,Geç Romantik,Turandot (Nessun dorma),1926,Opera,~120 dk,Zubin Mehta,cWc7vYjgnTs,https://music.youtube.com/search?q=Giacomo+Puccini+Turandot+Nessun+dorma
+148,Giacomo Puccini,Geç Romantik,Gianni Schicchi (O mio babbino caro),1918,Opera,~55 dk,Lorin Maazel,0Wlcr2bIKmk,https://music.youtube.com/search?q=Giacomo+Puccini+Gianni+Schicchi+O+mio+babbino+caro
+149,Richard Strauss,Geç Romantik,Böyle Buyurdu Zerdüşt,1896,Senfonik şiir,~33 dk,Herbert von Karajan,1PvmiUDYOmg,https://music.youtube.com/search?q=Richard+Strauss+B%C3%B6yle+Buyurdu+Zerd%C3%BC%C5%9Ft
+150,Richard Strauss,Geç Romantik,Dört Son Şarkı,1948,Lied,~22 dk,Jessye Norman,GyyCPhH7Jqc,https://music.youtube.com/search?q=Richard+Strauss+D%C3%B6rt+Son+%C5%9Eark%C4%B1
+151,Richard Strauss,Geç Romantik,Der Rosenkavalier,1911,Opera,~190 dk,Herbert von Karajan,I8X64WJq6qc,https://music.youtube.com/search?q=Richard+Strauss+Der+Rosenkavalier
+152,Jean Sibelius,Geç Romantik,Finlandia,1899,Senfonik şiir,~9 dk,Herbert von Karajan,wBfhJ6-OeBo,https://music.youtube.com/search?q=Jean+Sibelius+Finlandia
+153,Jean Sibelius,Geç Romantik,Keman Konçertosu re minör,1904,Konçerto,~32 dk,Jascha Heifetz,QpPYat2aRB4,https://music.youtube.com/search?q=Jean+Sibelius+Keman+Kon%C3%A7ertosu+re+min%C3%B6r
+154,Jean Sibelius,Geç Romantik,2. Senfoni re majör,1902,Senfoni,~45 dk,Leonard Bernstein,r07sxMET5pQ,https://music.youtube.com/search?q=Jean+Sibelius+2.+Senfoni+re+maj%C3%B6r
+155,Jean Sibelius,Geç Romantik,Tuonela Kuğusu,1895,Senfonik şiir,~9 dk,Herbert von Karajan,2xKc1qx1bDw,https://music.youtube.com/search?q=Jean+Sibelius+Tuonela+Ku%C4%9Fusu
+156,Edward Elgar,Geç Romantik,Enigma Varyasyonları,1899,Orkestra,~30 dk,Adrian Boult,1QiKkl1BykY,https://music.youtube.com/search?q=Edward+Elgar+Enigma+Varyasyonlar%C4%B1
+157,Edward Elgar,Geç Romantik,Çello Konçertosu mi minör,1919,Konçerto,~30 dk,Jacqueline du Pre,B5ZufViB8j4,https://music.youtube.com/search?q=Edward+Elgar+%C3%87ello+Kon%C3%A7ertosu+mi+min%C3%B6r
+158,Edward Elgar,Geç Romantik,Pomp and Circumstance Marşı No. 1,1901,Marş,~7 dk,Adrian Boult,moL4MkJ-aLk,https://music.youtube.com/search?q=Edward+Elgar+Pomp+and+Circumstance+Mar%C5%9F%C4%B1+No.+1
+159,Ralph Vaughan Williams,Modern,Tallis Temasi Uzerine Fantezi,1910,Yaylılar,~16 dk,Neville Marriner,e6pEIHtffqQ,https://music.youtube.com/search?q=Ralph+Vaughan+Williams+Tallis+Temasi+Uzerine+Fantezi
+160,Ralph Vaughan Williams,Modern,Yükselen Tarlakuşu,1914,Keman ve orkestra,~15 dk,Hilary Hahn,-mHgucSz1hs,https://music.youtube.com/search?q=Ralph+Vaughan+Williams+Y%C3%BCkselen+Tarlaku%C5%9Fu
+161,Johann Strauss II,Romantik,Mavi Tuna,1866,Vals,~10 dk,Willi Boskovsky,fFwAQiAqP1U,https://music.youtube.com/search?q=Johann+Strauss+II+Mavi+Tuna
+162,Pietro Mascagni,Geç Romantik,Cavalleria Rusticana Intermezzo,1890,Opera ara müziği,~4 dk,Herbert von Karajan,uUD0C3F43yc,https://music.youtube.com/search?q=Pietro+Mascagni+Cavalleria+Rusticana+Intermezzo
+163,Ruggero Leoncavallo,Geç Romantik,Pagliacci (Vesti la giubba),1892,Opera aryası,~4 dk,Luciano Pavarotti,fVXsE-vrEGk,https://music.youtube.com/search?q=Ruggero+Leoncavallo+Pagliacci+Vesti+la+giubba
+164,Isaac Albeniz,Milliyetçi Romantik,Asturias (Leyenda),1892,Gitar,~6 dk,Andres Segovia,nJBISAiWLXU,https://music.youtube.com/search?q=Isaac+Albeniz+Asturias+Leyenda
+165,Erik Satie,Modern,Gymnopedie No. 1,1888,Piyano,~4 dk,Aldo Ciccolini,_8GWv6mx1XM,https://music.youtube.com/search?q=Erik+Satie+Gymnopedie+No.+1
+166,Claude Debussy,İzlenimci,Ay Işığı (Clair de lune),1905,Piyano,~5 dk,Claudio Arrau,-Bxpm0EmOMU,https://music.youtube.com/search?q=Claude+Debussy+Ay+I%C5%9F%C4%B1%C4%9F%C4%B1+Clair+de+lune
+167,Claude Debussy,İzlenimci,Bir Faunun Öğleden Sonrasına Prelüd,1894,Senfonik şiir,~10 dk,Pierre Boulez,jlLoXvamfZw,https://music.youtube.com/search?q=Claude+Debussy+Bir+Faunun+%C3%96%C4%9Fleden+Sonras%C4%B1na+Prel%C3%BCd
+168,Claude Debussy,İzlenimci,La Mer,1905,Orkestra,~24 dk,Charles Munch,C-CNNPdaGNs,https://music.youtube.com/search?q=Claude+Debussy+La+Mer
+169,Maurice Ravel,İzlenimci,Bolero,1928,Orkestra,~15 dk,Charles Dutoit,x1OBDeOFqC4,https://music.youtube.com/search?q=Maurice+Ravel+Bolero
+170,Maurice Ravel,İzlenimci,Ölmüş Bir Prenses için Pavane,1899,Piyano ve orkestra,~7 dk,Charles Dutoit,2_c8JRCKq1A,https://music.youtube.com/search?q=Maurice+Ravel+%C3%96lm%C3%BC%C5%9F+Bir+Prenses+i%C3%A7in+Pavane
+171,Maurice Ravel,İzlenimci,Daphnis ve Chloe,1912,Bale,~55 dk,Pierre Monteux,axN_b7gPdus,https://music.youtube.com/search?q=Maurice+Ravel+Daphnis+ve+Chloe
+172,Maurice Ravel,İzlenimci,Sol Majör Piyano Konçertosu,1931,Konçerto,~22 dk,Martha Argerich,rViAdtH6tkg,https://music.youtube.com/search?q=Maurice+Ravel+Sol+Maj%C3%B6r+Piyano+Kon%C3%A7ertosu
+173,Sergey Rahmaninov,Geç Romantik,2. Piyano Konçertosu do minör,1901,Konçerto,~35 dk,Sviatoslav Richter,YSYKwWD1DVU,https://music.youtube.com/search?q=Sergey+Rahmaninov+2.+Piyano+Kon%C3%A7ertosu+do+min%C3%B6r
+174,Sergey Rahmaninov,Geç Romantik,3. Piyano Konçertosu re minör,1909,Konçerto,~40 dk,Vladimir Horowitz,U0SiXqoZNzM,https://music.youtube.com/search?q=Sergey+Rahmaninov+3.+Piyano+Kon%C3%A7ertosu+re+min%C3%B6r
+175,Sergey Rahmaninov,Geç Romantik,Paganini Teması Üzerine Rapsodi,1934,Konçerto,~24 dk,Arthur Rubinstein,0k6R3g_51bY,https://music.youtube.com/search?q=Sergey+Rahmaninov+Paganini+Temas%C4%B1+%C3%9Czerine+Rapsodi
+176,Igor Stravinski,Modern,Ateş Kuşu,1910,Bale,~45 dk,Pierre Boulez,Fsv-RP8EbxA,https://music.youtube.com/search?q=Igor+Stravinski+Ate%C5%9F+Ku%C5%9Fu
+177,Igor Stravinski,Modern,Petruşka,1911,Bale,~35 dk,Pierre Monteux,ROA4jMBeo-o,https://music.youtube.com/search?q=Igor+Stravinski+Petru%C5%9Fka
+178,Igor Stravinski,Modern,Bahar Ayini,1913,Bale,~33 dk,Pierre Boulez,oVjftpDZTf8,https://music.youtube.com/search?q=Igor+Stravinski+Bahar+Ayini
+179,Gustav Holst,Modern,Gezegenler,1916,Süit,~50 dk,Adrian Boult,NlSzJfxwIfg,https://music.youtube.com/search?q=Gustav+Holst+Gezegenler
+180,Sergey Prokofyev,Modern,1. Senfoni (Klasik),1917,Senfoni,~15 dk,Claudio Abbado,WLT55kPIFCo,https://music.youtube.com/search?q=Sergey+Prokofyev+1.+Senfoni+Klasik
+181,Sergey Prokofyev,Modern,Romeo ve Juliet,1936,Bale,~150 dk,Valery Gergiev,rrt7pqB5Ecw,https://music.youtube.com/search?q=Sergey+Prokofyev+Romeo+ve+Juliet
+182,Sergey Prokofyev,Modern,Peter ve Kurt,1936,Anlatıcılı orkestra,~27 dk,Claudio Abbado,28JTQJvsaZw,https://music.youtube.com/search?q=Sergey+Prokofyev+Peter+ve+Kurt
+183,George Gershwin,Modern,Mavi Rapsodi,1924,Piyano ve orkestra,~17 dk,Leonard Bernstein,cH2PH0auTUU,https://music.youtube.com/search?q=George+Gershwin+Mavi+Rapsodi
+184,George Gershwin,Modern,Bir Amerikalı Paris'te,1928,Orkestra,~18 dk,Leonard Bernstein,TV9GSpE9ibE,https://music.youtube.com/search?q=George+Gershwin+Bir+Amerikal%C4%B1+Paris%27te
+185,Carl Orff,Modern,Carmina Burana,1936,Kantat,~60 dk,Eugen Jochum,9V--qKKcUAg,https://music.youtube.com/search?q=Carl+Orff+Carmina+Burana
+186,Samuel Barber,Modern,Yaylılar için Adagio,1936,Yaylılar,~9 dk,Leonard Bernstein,0EpHfs9H10I,https://music.youtube.com/search?q=Samuel+Barber+Yayl%C4%B1lar+i%C3%A7in+Adagio
+187,Bela Bartok,Modern,Yaylılar Vurmalılar ve Çelesta için Müzik,1936,Orkestra,~30 dk,Fritz Reiner,Djy1SMCxMwA,https://music.youtube.com/search?q=Bela+Bartok+Yayl%C4%B1lar+Vurmal%C4%B1lar+ve+%C3%87elesta+i%C3%A7in+M%C3%BCzik
+188,Bela Bartok,Modern,Orkestra için Konçerto,1943,Orkestra,~38 dk,Fritz Reiner,clzcGIdMaN0,https://music.youtube.com/search?q=Bela+Bartok+Orkestra+i%C3%A7in+Kon%C3%A7erto
+189,Dmitri Şostakoviç,Modern,5. Senfoni re minör,1937,Senfoni,~48 dk,Yevgeny Mravinsky,dDil02N31uI,https://music.youtube.com/search?q=Dmitri+%C5%9Eostakovi%C3%A7+5.+Senfoni+re+min%C3%B6r
+190,Dmitri Şostakoviç,Modern,7. Senfoni (Leningrad),1941,Senfoni,~75 dk,Leonard Bernstein,GB3zR_X25UU,https://music.youtube.com/search?q=Dmitri+%C5%9Eostakovi%C3%A7+7.+Senfoni+Leningrad
+191,Dmitri Şostakoviç,Modern,İkinci Vals (Caz Süiti),1938,Vals,~4 dk,Riccardo Chailly,-tOLyiLGNTw,https://music.youtube.com/search?q=Dmitri+%C5%9Eostakovi%C3%A7+%C4%B0kinci+Vals+Caz+S%C3%BCiti
+192,Heitor Villa-Lobos,Modern,Bachianas Brasileiras No. 5,1938,Soprano ve çellolar,~11 dk,Bidu Sayao,1vqpRjHzjWw,https://music.youtube.com/search?q=Heitor+Villa-Lobos+Bachianas+Brasileiras+No.+5
+193,Joaquin Rodrigo,Modern,Aranjuez Konçertosu,1939,Gitar konçertosu,~22 dk,Narciso Yepes,tIHeP9mQY4E,https://music.youtube.com/search?q=Joaquin+Rodrigo+Aranjuez+Kon%C3%A7ertosu
+194,Aram Haçaturyan,Modern,Kılıç Dansı,1942,Bale,~3 dk,Aram Haçaturyan,mUQHGpxrz-8,https://music.youtube.com/search?q=Aram+Ha%C3%A7aturyan+K%C4%B1l%C4%B1%C3%A7+Dans%C4%B1
+195,Aaron Copland,Modern,Fanfare for the Common Man,1942,Fanfar,~3 dk,Leonard Bernstein,7V2hju9QYNM,https://music.youtube.com/search?q=Aaron+Copland+Fanfare+for+the+Common+Man
+196,Aaron Copland,Modern,Appalachian Spring,1944,Bale,~25 dk,Leonard Bernstein,Hxfjl_SYn5s,https://music.youtube.com/search?q=Aaron+Copland+Appalachian+Spring
+197,Benjamin Britten,Modern,Genç Kişinin Orkestra Rehberi,1945,Orkestra,~17 dk,Benjamin Britten,waP1N446Zb0,https://music.youtube.com/search?q=Benjamin+Britten+Gen%C3%A7+Ki%C5%9Finin+Orkestra+Rehberi
+198,Benjamin Britten,Modern,Savaş Requiemi,1962,Requiem,~85 dk,Benjamin Britten,UxQxDsxC8mY,https://music.youtube.com/search?q=Benjamin+Britten+Sava%C5%9F+Requiemi
+199,Henryk Gorecki,Çağdaş,3. Senfoni (Kederli Şarkılar),1976,Senfoni,~54 dk,David Zinman,6_ClMrE6AgE,https://music.youtube.com/search?q=Henryk+Gorecki+3.+Senfoni+Kederli+%C5%9Eark%C4%B1lar
+200,Arvo Pärt,Çağdaş,Spiegel im Spiegel,1978,Oda müziği,~10 dk,Tasmin Little,l1_iQbMLIdA,https://music.youtube.com/search?q=Arvo+P%C3%A4rt+Spiegel+im+Spiegel
+201,Hildegard von Bingen,Ortaçağ,Ordo Virtutum,1151,Litürjik dram,~80 dk,Sequentia,,https://music.youtube.com/search?q=Hildegard+von+Bingen+Ordo+Virtutum
+202,Guillaume de Machaut,Ortaçağ,Messe de Nostre Dame,1365,Missa,~28 dk,Hilliard Ensemble,,https://music.youtube.com/search?q=Guillaume+de+Machaut+Messe+de+Nostre+Dame
+203,Josquin des Prez,Rönesans,Missa Pange Lingua,1515,Missa,~35 dk,Tallis Scholars,,https://music.youtube.com/search?q=Josquin+des+Prez+Missa+Pange+Lingua
+204,Thomas Tallis,Rönesans,Spem in alium (Tallis),1570,Motet,~10 dk,Tallis Scholars,,https://music.youtube.com/search?q=Thomas+Tallis+Spem+in+alium
+205,William Byrd,Rönesans,Mass for Four Voices,1593,Missa,~25 dk,The Cardinalls Musick,,https://music.youtube.com/search?q=William+Byrd+Mass+for+Four+Voices
+206,Carlo Gesualdo,Rönesans,Tenebrae Responsoria,1611,Motet,~90 dk,Taverner Consort,,https://music.youtube.com/search?q=Carlo+Gesualdo+Tenebrae+Responsoria
+207,Claudio Monteverdi,Barok,Vespro della Beata Vergine,1610,Vesper,~95 dk,John Eliot Gardiner,,https://music.youtube.com/search?q=Claudio+Monteverdi+Vespro+della+Beata+Vergine
+208,Claudio Monteverdi,Barok,L'Orfeo,1607,Opera,~110 dk,Jordi Savall,,https://music.youtube.com/search?q=Claudio+Monteverdi+L%27Orfeo
+209,Heinrich Schütz,Barok,Musikalische Exequien,1636,Cenaze müziği,~35 dk,Vox Luminis,,https://music.youtube.com/search?q=Heinrich+Sch%C3%BCtz+Musikalische+Exequien
+210,Jean-Baptiste Lully,Barok,Armide,1686,Opera,~150 dk,Les Talens Lyriques,,https://music.youtube.com/search?q=Jean-Baptiste+Lully+Armide
+211,Marc-Antoine Charpentier,Barok,Te Deum,1692,Te Deum,~25 dk,Les Arts Florissants,,https://music.youtube.com/search?q=Marc-Antoine+Charpentier+Te+Deum
+212,Arcangelo Corelli,Barok,Concerti Grossi Op. 6,1714,Concerto grosso,~130 dk,Academy of Ancient Music,,https://music.youtube.com/search?q=Arcangelo+Corelli+Concerti+Grossi+Op.+6
+213,Henry Purcell,Barok,Dido and Aeneas,1689,Opera,~60 dk,Emmanuelle Haim,,https://music.youtube.com/search?q=Henry+Purcell+Dido+and+Aeneas
+214,Jean-Philippe Rameau,Barok,Les Indes galantes,1735,Opera-bale,~180 dk,William Christie,,https://music.youtube.com/search?q=Jean-Philippe+Rameau+Les+Indes+galantes
+215,Domenico Scarlatti,Barok,Klavye Sonatları K. 141 ve 466,1750,Sonat,~10 dk,Scott Ross,,https://music.youtube.com/search?q=Domenico+Scarlatti+Klavye+Sonatlar%C4%B1+K.+141+ve+466
+216,Georg Philipp Telemann,Barok,Tafelmusik,1733,Suit,~240 dk,Musica Antiqua Köln,,https://music.youtube.com/search?q=Georg+Philipp+Telemann+Tafelmusik
+217,Tomaso Albinoni,Barok,Obua Konçertosu Op. 9 No. 2,1722,Konçerto,~11 dk,I Musici,,https://music.youtube.com/search?q=Tomaso+Albinoni+Obua+Kon%C3%A7ertosu+Op.+9+No.+2
+218,Christoph Willibald Gluck,Klasik,Orfeo ed Euridice (Gluck),1762,Opera,~110 dk,John Eliot Gardiner,,https://music.youtube.com/search?q=Christoph+Willibald+Gluck+Orfeo+ed+Euridice
+219,Joseph Haydn,Klasik,Trompet Konçertosu Mi bemol majör,1796,Konçerto,~15 dk,Wynton Marsalis,,https://music.youtube.com/search?q=Joseph+Haydn+Trompet+Kon%C3%A7ertosu+Mi+bemol+maj%C3%B6r
+220,Joseph Haydn,Klasik,Yaratılış (Haydn),1798,Oratoryo,~105 dk,Herbert von Karajan,,https://music.youtube.com/search?q=Joseph+Haydn+Yarat%C4%B1l%C4%B1%C5%9F
+221,Luigi Boccherini,Klasik,Fandango Kentet,1798,Oda müziği,~20 dk,Jordi Savall,,https://music.youtube.com/search?q=Luigi+Boccherini+Fandango+Kentet
+222,Wolfgang Amadeus Mozart,Klasik,Sihirli Flüt (Mozart),1791,Opera,~165 dk,Otto Klemperer,,https://music.youtube.com/search?q=Wolfgang+Amadeus+Mozart+Sihirli+Fl%C3%BCt
+223,Wolfgang Amadeus Mozart,Klasik,Klarnet Kenteti La majör,1789,Oda müziği,~35 dk,Sabine Meyer,,https://music.youtube.com/search?q=Wolfgang+Amadeus+Mozart+Klarnet+Kenteti+La+maj%C3%B6r
+224,Ludwig van Beethoven,Klasik,Yaylı Kuartet No. 14 Op. 131,1826,Yaylı kuartet,~40 dk,Alban Berg Quartett,,https://music.youtube.com/search?q=Ludwig+van+Beethoven+Yayl%C4%B1+Kuartet+No.+14+Op.+131
+225,Ludwig van Beethoven,Klasik,Missa Solemnis (Beethoven),1823,Missa,~80 dk,Otto Klemperer,,https://music.youtube.com/search?q=Ludwig+van+Beethoven+Missa+Solemnis
+226,Franz Schubert,Romantik,Yaylı Kentet Do majör D. 956,1828,Oda müziği,~55 dk,Emerson Quartet,,https://music.youtube.com/search?q=Franz+Schubert+Yayl%C4%B1+Kentet+Do+maj%C3%B6r+D.+956
+227,Franz Schubert,Romantik,Kış Yolculuğu,1828,Lied çevrimi,~70 dk,Dietrich Fischer-Dieskau,,https://music.youtube.com/search?q=Franz+Schubert+K%C4%B1%C5%9F+Yolculu%C4%9Fu
+228,Hector Berlioz,Romantik,Les Troyens,1858,Opera,~240 dk,Colin Davis,,https://music.youtube.com/search?q=Hector+Berlioz+Les+Troyens
+229,Felix Mendelssohn,Romantik,Bir Yaz Gecesi Rüyası (Mendelssohn),1842,Sahne müziği,~45 dk,Otto Klemperer,,https://music.youtube.com/search?q=Felix+Mendelssohn+Bir+Yaz+Gecesi+R%C3%BCyas%C4%B1
+230,Fanny Mendelssohn,Romantik,Piyano Triosu Re minör,1847,Oda müziği,~26 dk,Trio Wanderer,,https://music.youtube.com/search?q=Fanny+Mendelssohn+Piyano+Triosu+Re+min%C3%B6r
+231,Clara Schumann,Romantik,Piyano Konçertosu La minör,1836,Konçerto,~22 dk,Ragna Schirmer,,https://music.youtube.com/search?q=Clara+Schumann+Piyano+Kon%C3%A7ertosu+La+min%C3%B6r
+232,Robert Schumann,Romantik,Kreisleriana,1838,Piyano,~33 dk,Vladimir Horowitz,,https://music.youtube.com/search?q=Robert+Schumann+Kreisleriana
+233,Frederic Chopin,Romantik,24 Prelüd Op. 28 (Chopin),1839,Piyano,~40 dk,Martha Argerich,,https://music.youtube.com/search?q=Frederic+Chopin+24+Prel%C3%BCd+Op.+28
+234,Frederic Chopin,Romantik,Balad No. 1 Sol minör,1835,Piyano,~9 dk,Krystian Zimerman,,https://music.youtube.com/search?q=Frederic+Chopin+Balad+No.+1+Sol+min%C3%B6r
+235,Franz Liszt,Romantik,Piyano Sonatı Si minör,1853,Sonat,~30 dk,Krystian Zimerman,,https://music.youtube.com/search?q=Franz+Liszt+Piyano+Sonat%C4%B1+Si+min%C3%B6r
+236,Franz Liszt,Romantik,Macar Rapsodisi No. 2,1847,Piyano,~10 dk,Georges Cziffra,,https://music.youtube.com/search?q=Franz+Liszt+Macar+Rapsodisi+No.+2
+237,Richard Wagner,Romantik,Valkür,1870,Opera,~230 dk,Georg Solti,,https://music.youtube.com/search?q=Richard+Wagner+Valk%C3%BCr
+238,Richard Wagner,Romantik,Parsifal,1882,Opera,~250 dk,Herbert von Karajan,,https://music.youtube.com/search?q=Richard+Wagner+Parsifal
+239,Giuseppe Verdi,Romantik,Aida (Verdi),1871,Opera,~150 dk,Herbert von Karajan,,https://music.youtube.com/search?q=Giuseppe+Verdi+Aida
+240,Giuseppe Verdi,Romantik,Otello,1887,Opera,~140 dk,Carlos Kleiber,,https://music.youtube.com/search?q=Giuseppe+Verdi+Otello
+241,Giuseppe Verdi,Romantik,Rigoletto (Verdi),1851,Opera,~120 dk,Carlo Maria Giulini,,https://music.youtube.com/search?q=Giuseppe+Verdi+Rigoletto
+242,Anton Bruckner,Romantik,Senfoni No. 7 Mi majör,1883,Senfoni,~65 dk,Herbert von Karajan,,https://music.youtube.com/search?q=Anton+Bruckner+Senfoni+No.+7+Mi+maj%C3%B6r
+243,Anton Bruckner,Romantik,Senfoni No. 8 Do minör,1887,Senfoni,~80 dk,Günter Wand,,https://music.youtube.com/search?q=Anton+Bruckner+Senfoni+No.+8+Do+min%C3%B6r
+244,Johannes Brahms,Romantik,Klarnet Kenteti Si minör,1891,Oda müziği,~38 dk,Karl Leister,,https://music.youtube.com/search?q=Johannes+Brahms+Klarnet+Kenteti+Si+min%C3%B6r
+245,Johannes Brahms,Romantik,Piyano Konçertosu No. 2 Si bemol majör,1881,Konçerto,~50 dk,Emil Gilels,,https://music.youtube.com/search?q=Johannes+Brahms+Piyano+Kon%C3%A7ertosu+No.+2+Si+bemol+maj%C3%B6r
+246,Camille Saint-Saens,Romantik,Senfoni No. 3 Org,1886,Senfoni,~37 dk,Charles Munch,,https://music.youtube.com/search?q=Camille+Saint-Saens+Senfoni+No.+3+Org
+247,Georges Bizet,Romantik,Carmen (Bizet),1875,Opera,~160 dk,Georg Solti,,https://music.youtube.com/search?q=Georges+Bizet+Carmen
+248,Cesar Franck,Romantik,Keman Sonatı La majör,1886,Sonat,~28 dk,Kyung-Wha Chung,,https://music.youtube.com/search?q=Cesar+Franck+Keman+Sonat%C4%B1+La+maj%C3%B6r
+249,Bedrich Smetana,Romantik,Vltava,1874,Senfonik şiir,~13 dk,Rafael Kubelik,,https://music.youtube.com/search?q=Bedrich+Smetana+Vltava
+250,Antonin Dvorak,Romantik,Yaylı Kuartet No. 12 Amerikan,1893,Yaylı kuartet,~26 dk,Emerson Quartet,,https://music.youtube.com/search?q=Antonin+Dvorak+Yayl%C4%B1+Kuartet+No.+12+Amerikan
+251,Antonin Dvorak,Romantik,Rusalka,1901,Opera,~165 dk,Charles Mackerras,,https://music.youtube.com/search?q=Antonin+Dvorak+Rusalka
+252,Edvard Grieg,Romantik,Peer Gynt Suitleri,1875,Suit,~35 dk,Herbert von Karajan,,https://music.youtube.com/search?q=Edvard+Grieg+Peer+Gynt+Suitleri
+253,Modest Mussorgsky,Romantik,Boris Godunov,1874,Opera,~200 dk,Valery Gergiev,,https://music.youtube.com/search?q=Modest+Mussorgsky+Boris+Godunov
+254,Nikolay Rimski-Korsakov,Romantik,Şehrazat (Rimski-Korsakov),1888,Senfonik suit,~45 dk,Kirill Kondrashin,,https://music.youtube.com/search?q=Nikolay+Rimski-Korsakov+%C5%9Eehrazat
+255,Piyotr İlyiç Çaykovski,Romantik,Kuğu Gölü (Çaykovski),1876,Bale,~150 dk,Valery Gergiev,,https://music.youtube.com/search?q=Piyotr+%C4%B0lyi%C3%A7+%C3%87aykovski+Ku%C4%9Fu+G%C3%B6l%C3%BC
+256,Piyotr İlyiç Çaykovski,Romantik,Senfoni No. 5 Mi minör,1888,Senfoni,~48 dk,Yevgeny Mravinsky,,https://music.youtube.com/search?q=Piyotr+%C4%B0lyi%C3%A7+%C3%87aykovski+Senfoni+No.+5+Mi+min%C3%B6r
+257,Piyotr İlyiç Çaykovski,Romantik,Fındıkkıran (Çaykovski),1892,Bale,~90 dk,Valery Gergiev,,https://music.youtube.com/search?q=Piyotr+%C4%B0lyi%C3%A7+%C3%87aykovski+F%C4%B1nd%C4%B1kk%C4%B1ran
+258,Gustav Mahler,Romantik,Senfoni No. 5,1902,Senfoni,~70 dk,Leonard Bernstein,,https://music.youtube.com/search?q=Gustav+Mahler+Senfoni+No.+5
+259,Gustav Mahler,Romantik,Das Lied von der Erde,1909,Senfoni-lied,~65 dk,Otto Klemperer,,https://music.youtube.com/search?q=Gustav+Mahler+Das+Lied+von+der+Erde
+260,Richard Strauss,Romantik,Also sprach Zarathustra,1896,Senfonik şiir,~33 dk,Fritz Reiner,,https://music.youtube.com/search?q=Richard+Strauss+Also+sprach+Zarathustra
+261,Richard Strauss,Romantik,Der Rosenkavalier (Strauss),1911,Opera,~190 dk,Carlos Kleiber,,https://music.youtube.com/search?q=Richard+Strauss+Der+Rosenkavalier
+262,Richard Strauss,Romantik,Vier letzte Lieder,1948,Lied,~22 dk,Jessye Norman,,https://music.youtube.com/search?q=Richard+Strauss+Vier+letzte+Lieder
+263,Jean Sibelius,Romantik,Keman Konçertosu Re minör,1904,Konçerto,~32 dk,Jascha Heifetz,,https://music.youtube.com/search?q=Jean+Sibelius+Keman+Kon%C3%A7ertosu+Re+min%C3%B6r
+264,Jean Sibelius,Romantik,Senfoni No. 5 Mi bemol majör,1915,Senfoni,~32 dk,Herbert von Karajan,,https://music.youtube.com/search?q=Jean+Sibelius+Senfoni+No.+5+Mi+bemol+maj%C3%B6r
+265,Sergey Rahmaninov,Romantik,Piyano Konçertosu No. 3 Re minör,1909,Konçerto,~40 dk,Vladimir Horowitz,,https://music.youtube.com/search?q=Sergey+Rahmaninov+Piyano+Kon%C3%A7ertosu+No.+3+Re+min%C3%B6r
+266,Sergey Rahmaninov,Romantik,Vespers,1915,Koro,~60 dk,Vladimir Minin,,https://music.youtube.com/search?q=Sergey+Rahmaninov+Vespers
+267,Claude Debussy,İzlenimcilik,La Mer (Debussy),1905,Senfonik eskiz,~24 dk,Pierre Boulez,,https://music.youtube.com/search?q=Claude+Debussy+La+Mer
+268,Claude Debussy,İzlenimcilik,Prelüdler Kitap 1,1910,Piyano,~40 dk,Krystian Zimerman,,https://music.youtube.com/search?q=Claude+Debussy+Prel%C3%BCdler+Kitap+1
+269,Maurice Ravel,İzlenimcilik,Daphnis et Chloe,1912,Bale,~55 dk,Charles Munch,,https://music.youtube.com/search?q=Maurice+Ravel+Daphnis+et+Chloe
+270,Maurice Ravel,İzlenimcilik,Bir Sergiden Tablolar orkestrasyonu,1922,Orkestra,~33 dk,Fritz Reiner,,https://music.youtube.com/search?q=Maurice+Ravel+Bir+Sergiden+Tablolar+orkestrasyonu
+271,Erik Satie,20. yüzyıl,Gymnopedies,1888,Piyano,~9 dk,Aldo Ciccolini,,https://music.youtube.com/search?q=Erik+Satie+Gymnopedies
+272,Gabriel Faure,Romantik,Piyano Kuarteti No. 1 Do minör,1879,Oda müziği,~32 dk,Domus,,https://music.youtube.com/search?q=Gabriel+Faure+Piyano+Kuarteti+No.+1+Do+min%C3%B6r
+273,Leos Janacek,20. yüzyıl,Sinfonietta,1926,Senfoni,~25 dk,Charles Mackerras,,https://music.youtube.com/search?q=Leos+Janacek+Sinfonietta
+274,Igor Stravinsky,20. yüzyıl,Ateş Kuşu (Stravinsky),1910,Bale,~45 dk,Igor Stravinsky,,https://music.youtube.com/search?q=Igor+Stravinsky+Ate%C5%9F+Ku%C5%9Fu
+275,Igor Stravinsky,20. yüzyıl,Petruşka (Stravinsky),1911,Bale,~35 dk,Pierre Boulez,,https://music.youtube.com/search?q=Igor+Stravinsky+Petru%C5%9Fka
+276,Bela Bartok,20. yüzyıl,Yaylılar Vurmalılar ve Çelesta için Müzik (Bartok),1936,Orkestra,~28 dk,Fritz Reiner,,https://music.youtube.com/search?q=Bela+Bartok+Yayl%C4%B1lar+Vurmal%C4%B1lar+ve+%C3%87elesta+i%C3%A7in+M%C3%BCzik
+277,Bela Bartok,20. yüzyıl,Orkestra için Konçerto (Bartok),1943,Konçerto,~38 dk,Fritz Reiner,,https://music.youtube.com/search?q=Bela+Bartok+Orkestra+i%C3%A7in+Kon%C3%A7erto
+278,Sergey Prokofyev,20. yüzyıl,Romeo ve Juliet (Prokofyev),1935,Bale,~150 dk,Valery Gergiev,,https://music.youtube.com/search?q=Sergey+Prokofyev+Romeo+ve+Juliet
+279,Sergey Prokofyev,20. yüzyıl,Piyano Konçertosu No. 3 Do majör,1921,Konçerto,~28 dk,Martha Argerich,,https://music.youtube.com/search?q=Sergey+Prokofyev+Piyano+Kon%C3%A7ertosu+No.+3+Do+maj%C3%B6r
+280,Dmitri Şostakoviç,20. yüzyıl,Senfoni No. 5 Re minör,1937,Senfoni,~47 dk,Yevgeny Mravinsky,,https://music.youtube.com/search?q=Dmitri+%C5%9Eostakovi%C3%A7+Senfoni+No.+5+Re+min%C3%B6r
+281,Dmitri Şostakoviç,20. yüzyıl,Yaylı Kuartet No. 8 Do minör,1960,Yaylı kuartet,~20 dk,Borodin Quartet,,https://music.youtube.com/search?q=Dmitri+%C5%9Eostakovi%C3%A7+Yayl%C4%B1+Kuartet+No.+8+Do+min%C3%B6r
+282,Dmitri Şostakoviç,20. yüzyıl,Senfoni No. 7 Leningrad,1941,Senfoni,~75 dk,Leonard Bernstein,,https://music.youtube.com/search?q=Dmitri+%C5%9Eostakovi%C3%A7+Senfoni+No.+7+Leningrad
+283,Arnold Schoenberg,20. yüzyıl,Verklärte Nacht,1899,Yaylı sekstet,~30 dk,Herbert von Karajan,,https://music.youtube.com/search?q=Arnold+Schoenberg+Verkl%C3%A4rte+Nacht
+284,Alban Berg,20. yüzyıl,Keman Konçertosu (Berg),1935,Konçerto,~26 dk,Itzhak Perlman,,https://music.youtube.com/search?q=Alban+Berg+Keman+Kon%C3%A7ertosu
+285,Anton Webern,20. yüzyıl,Passacaglia Op. 1,1908,Orkestra,~11 dk,Pierre Boulez,,https://music.youtube.com/search?q=Anton+Webern+Passacaglia+Op.+1
+286,George Gershwin,20. yüzyıl,Rhapsody in Blue,1924,Konçerto,~17 dk,Leonard Bernstein,,https://music.youtube.com/search?q=George+Gershwin+Rhapsody+in+Blue
+287,Aaron Copland,20. yüzyıl,Appalachian Spring (Copland),1944,Bale,~25 dk,Leonard Bernstein,,https://music.youtube.com/search?q=Aaron+Copland+Appalachian+Spring
+288,Carl Orff,20. yüzyıl,Carmina Burana (Orff),1936,Kantata,~60 dk,Eugen Jochum,,https://music.youtube.com/search?q=Carl+Orff+Carmina+Burana
+289,Benjamin Britten,20. yüzyıl,War Requiem,1962,Requiem,~85 dk,Benjamin Britten,,https://music.youtube.com/search?q=Benjamin+Britten+War+Requiem
+290,Olivier Messiaen,20. yüzyıl,Quatuor pour la fin du temps,1941,Oda müziği,~50 dk,Tashi Ensemble,,https://music.youtube.com/search?q=Olivier+Messiaen+Quatuor+pour+la+fin+du+temps
+291,Witold Lutoslawski,20. yüzyıl,Orkestra için Konçerto Lutoslawski,1954,Konçerto,~28 dk,Witold Rowicki,,https://music.youtube.com/search?q=Witold+Lutoslawski+Orkestra+i%C3%A7in+Kon%C3%A7erto+Lutoslawski
+292,Gyorgy Ligeti,20. yüzyıl,Atmospheres,1961,Orkestra,~9 dk,Jonathan Nott,,https://music.youtube.com/search?q=Gyorgy+Ligeti+Atmospheres
+293,Krzysztof Penderecki,20. yüzyıl,Hiroşima Kurbanları için Ağıt,1960,Yaylılar,~9 dk,Krzysztof Penderecki,,https://music.youtube.com/search?q=Krzysztof+Penderecki+Hiro%C5%9Fima+Kurbanlar%C4%B1+i%C3%A7in+A%C4%9F%C4%B1t
+294,Arvo Pärt,Çağdaş,Spiegel im Spiegel (Pärt),1978,Oda müziği,~10 dk,Tasmin Little,,https://music.youtube.com/search?q=Arvo+P%C3%A4rt+Spiegel+im+Spiegel
+295,Arvo Pärt,Çağdaş,Fratres,1977,Oda müziği,~11 dk,Gidon Kremer,,https://music.youtube.com/search?q=Arvo+P%C3%A4rt+Fratres
+296,Henryk Gorecki,Çağdaş,Senfoni No. 3 Kederli Şarkılar,1976,Senfoni,~54 dk,David Zinman,,https://music.youtube.com/search?q=Henryk+Gorecki+Senfoni+No.+3+Kederli+%C5%9Eark%C4%B1lar
+297,Philip Glass,Çağdaş,Einstein on the Beach,1976,Opera,~270 dk,Philip Glass Ensemble,,https://music.youtube.com/search?q=Philip+Glass+Einstein+on+the+Beach
+298,Steve Reich,Çağdaş,Music for 18 Musicians,1976,Oda müziği,~60 dk,Steve Reich,,https://music.youtube.com/search?q=Steve+Reich+Music+for+18+Musicians
+299,John Adams,Çağdaş,Short Ride in a Fast Machine,1986,Orkestra,~4 dk,Simon Rattle,,https://music.youtube.com/search?q=John+Adams+Short+Ride+in+a+Fast+Machine
+300,Ahmed Adnan Saygun,20. yüzyıl,Yunus Emre Oratoryosu,1946,Oratoryo,~90 dk,Hikmet Şimşek,,https://music.youtube.com/search?q=Ahmed+Adnan+Saygun+Yunus+Emre+Oratoryosu
+301,Ulvi Cemal Erkin,20. yüzyıl,Köçekçe,1943,Orkestra,~10 dk,Cumhurbaşkanlığı Senfoni Orkestrası,,https://music.youtube.com/search?q=Ulvi+Cemal+Erkin+K%C3%B6%C3%A7ek%C3%A7e
+302,Necil Kazım Akses,20. yüzyıl,Ballad Akses,1947,Orkestra,~12 dk,Cumhurbaşkanlığı Senfoni Orkestrası,,https://music.youtube.com/search?q=Necil+Kaz%C4%B1m+Akses+Ballad+Akses
+303,Fazıl Say,Çağdaş,Nazım Oratoryosu,2001,Oratoryo,~75 dk,Fazıl Say,,https://music.youtube.com/search?q=Faz%C4%B1l+Say+Naz%C4%B1m+Oratoryosu
+304,Lili Boulanger,20. yüzyıl,Psaume 130,1917,Koro,~26 dk,Igor Markevitch,,https://music.youtube.com/search?q=Lili+Boulanger+Psaume+130
+305,Amy Beach,Romantik,Gaelic Senfonisi,1896,Senfoni,~40 dk,Neeme Järvi,,https://music.youtube.com/search?q=Amy+Beach+Gaelic+Senfonisi
