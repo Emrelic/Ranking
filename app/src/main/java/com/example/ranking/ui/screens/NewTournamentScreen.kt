@@ -37,6 +37,7 @@ fun NewTournamentScreen(
     onTournamentCreated: (Long) -> Unit, // Navigate to RankingScreen with tournamentId
     // Sihirbaz kısayolları: süreçten çıkmadan yeni liste / kriter listesi oluşturma
     onNavigateToCreateList: () -> Unit = {},
+    onNavigateToHazirListeler: () -> Unit = {},
     onNavigateToCreateCriteria: () -> Unit = {},
     // Kısayoldan dönüşte yeni oluşturulan kaydın id'si (otomatik seçim için)
     newlyCreatedListId: Long? = null,
@@ -182,6 +183,7 @@ fun NewTournamentScreen(
 
                     when (currentStep) {
                         1 -> SongListSelectionStep(
+                            onHazirListelerdenSec = onNavigateToHazirListeler,
                             songLists = songLists,
                             selectedSongList = selectedSongList,
                             onSongListSelected = {
@@ -335,7 +337,8 @@ private fun SongListSelectionStep(
     songLists: List<com.example.ranking.data.SongList>,
     selectedSongList: com.example.ranking.data.SongList?,
     onSongListSelected: (com.example.ranking.data.SongList) -> Unit,
-    onCreateNewList: () -> Unit = {}
+    onCreateNewList: () -> Unit = {},
+    onHazirListelerdenSec: () -> Unit = {}
 ) {
     Column {
         Text(
@@ -345,7 +348,20 @@ private fun SongListSelectionStep(
             modifier = Modifier.padding(bottom = 16.dp)
         )
 
-        // Kısayol: süreçten çıkmadan yeni liste oluştur (dönüşte otomatik seçilir)
+        // Kısayollar: süreçten çıkmadan liste edin (dönüşte otomatik seçilir).
+        // HAZIR LİSTE kısayolu kullanıcı isteğiyle eklendi (2026-09-02):
+        // kütüphanede 73 liste var, sihirbazdan görünmüyordu.
+        Button(
+            onClick = onHazirListelerdenSec,
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(bottom = 8.dp)
+        ) {
+            Icon(Icons.Default.Star, contentDescription = null, modifier = Modifier.size(18.dp))
+            Spacer(modifier = Modifier.width(8.dp))
+            Text(stringResource(R.string.new_tournament_pick_hazir_list))
+        }
+
         OutlinedButton(
             onClick = onCreateNewList,
             modifier = Modifier

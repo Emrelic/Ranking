@@ -47,6 +47,7 @@
     <string name="new_tournament_creating">Oluşturuluyor...</string>
     <string name="new_tournament_select_list">Liste Seçin</string>
     <string name="new_tournament_create_new_list">Yeni Liste Oluştur</string>
+    <string name="new_tournament_pick_hazir_list">⭐ Hazır Listelerden Seç</string>
     <string name="new_tournament_create_new_criteria">Yeni Kriter Listesi Oluştur</string>
     <string name="new_tournament_name_title">Turnuva Adı</string>
     <string name="new_tournament_name_label">Turnuva adı girin</string>
@@ -79,11 +80,11 @@
     <string name="new_tournament_system_double_elimination_title">Çift Eleme</string>
     <string name="new_tournament_system_double_elimination">Kaybeden alt kolda devam eder; şampiyon olmak için iki kez yenilmemek gerekir.</string>
     <string name="new_tournament_system_double_elimination_detail">Üst kol (kaybetmeyenler) ve alt kol (bir kez kaybedenler) paralel ilerler. Alt kol galibi finalde üst kol galibini yenerse ikisi de birer yenilgiyle eşitlenir ve bracket reset finali oynanır. Tek elemeye göre daha adil, lig usulünden çok daha kısa.</string>
-    <string name="new_tournament_system_elimination_title">Eleme Usulü</string>
-    <string name="new_tournament_system_elimination">Çift eleme: kaybeden alt klasmanda devam eder. Kaybedenler arasındaki sıralama hakkında da fikir verir.</string>
-    <string name="new_tournament_system_elimination_detail">Kaybedenlerin alt klasmanda devam ettiği sistem. Elenenler arasındaki sıralama da görülür.</string>
+    <string name="new_tournament_system_elimination_title">Tek Eleme</string>
+    <string name="new_tournament_system_elimination">Kaybeden elenir. En az maçla şampiyonu bulan sistem: n öğe için yalnız n-1 maç.</string>
+    <string name="new_tournament_system_elimination_detail">Klasik kupa usulü: bir kez kaybeden turnuvadan çıkar. Kadro ikinin kuvveti değilse ön tur (play-in) oynanır. Şampiyonu en ucuza bulur ama alt sıraları ayırt edemez — elenenler arasında sıralama, elendikleri tura göredir (ölçüldü, 1-100 listesi: 99 maç, şampiyon doğru, ortalama sapma 24).</string>
     <string name="new_tournament_system_full_elimination_title">Gruplu Eleme</string>
-    <string name="new_tournament_system_full_elimination">Önce grup aşaması, sonra çapraz eleme. 10+ öğeli listelerde grup analizi için uygundur.</string>
+    <string name="new_tournament_system_full_elimination">Önce gruplarda lig, sonra çapraz eleme. Her öğe birkaç maç garantili oynar.</string>
     <string name="new_tournament_system_full_elimination_detail">Grup aşaması + çapraz eleme. Çok öğeli listelerde (10+) grup analizi yaparken eleme avantajını korur.</string>
     <string name="new_tournament_criteria_title">Kriter Sistemi</string>
     <string name="new_tournament_use_criteria">Kriter sistemi kullan</string>
