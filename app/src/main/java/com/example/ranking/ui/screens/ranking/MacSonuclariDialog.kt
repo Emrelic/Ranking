@@ -115,7 +115,8 @@ private fun MacSonucSatiriGorunumu(
             verticalAlignment = Alignment.CenterVertically
         ) {
             Text(
-                text = if (method == "LEAGUE") "${m.round}. tur · Maç ${m.matchNumber}"
+                text = if (method == "LEAGUE" || method.endsWith("ELIMINATION"))
+                    "${turEtiketi(m.round)} · Maç ${m.matchNumber}"
                 else "Maç ${m.matchNumber}",
                 style = MaterialTheme.typography.labelSmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant

@@ -106,7 +106,7 @@ private fun RoundByRoundFixture(
         roundGroups.forEach { (round, roundMatches) ->
             item(key = "round-header-$round") {
                 Text(
-                    text = "$round. Tur",
+                    text = turEtiketi(round),
                     style = MaterialTheme.typography.titleSmall,
                     fontWeight = FontWeight.Bold,
                     color = MaterialTheme.colorScheme.primary,

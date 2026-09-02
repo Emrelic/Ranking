@@ -32,6 +32,7 @@ import com.example.ranking.ui.screens.ranking.extractImageUrl
 import com.example.ranking.ui.screens.ranking.MacSonuclariDialog
 import com.example.ranking.ui.screens.ranking.MatchingsListContent
 import com.example.ranking.ui.screens.ranking.methodTitle
+import com.example.ranking.ui.screens.ranking.turEtiketi
 import com.example.ranking.ui.screens.ranking.ScoreInputDialog
 import com.example.ranking.ui.screens.ranking.StandingsDialog
 import com.example.ranking.ui.screens.ranking.TeamSelectionPanel
@@ -187,8 +188,9 @@ fun RankingScreen(
                 val aktifMac = uiState.currentMatch
                 if (aktifMac != null && !uiState.isComplete) {
                     val sayac = "${(uiState.completedMatches + 1).coerceAtMost(uiState.totalMatches.coerceAtLeast(1))}/${uiState.totalMatches}"
-                    val tur = if (method in listOf("SWISS", "EMRE_CORRECT", "HIBRIT", "EMRE_SIRALAMA")) {
-                        "${aktifMac.round}. Tur "
+                    val tur = if (method in listOf("SWISS", "EMRE_CORRECT", "HIBRIT", "EMRE_SIRALAMA") ||
+                        method.endsWith("ELIMINATION")) {
+                        turEtiketi(aktifMac.round) + " "
                     } else ""
                     Text("$tur$sayac")
                 } else {
