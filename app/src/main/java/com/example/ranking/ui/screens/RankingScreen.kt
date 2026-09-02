@@ -128,10 +128,20 @@ fun RankingScreen(
                             "değişmez; kalan oylar yalnız aşağısını netleştirir. " +
                             "En iyi " + ilkN + " listesi arıyorsanız şimdi bitirebilirsiniz."
                     } else ""
+                    // ÇELİŞKİ: bir hata değil, insan tercihinin doğal
+                    // geçişsizliği (A>B, B>C ama C>A). Turnuvayı bozmaz;
+                    // yalnız sıralamanın ne kadar sağlam durduğunu gösterir.
+                    val celiskiSatiri = if (uiState.celiskiSayisi > 0) {
+                        "\n\nÇELİŞKİLİ OY: " + uiState.celiskiSayisi + " kez, daha önce " +
+                            "verdiğiniz oyların gerektirdiğinin tersini seçtiniz " +
+                            "(A>B, B>C derken C>A gibi). Sistem ilk oyu geçerli saydı; " +
+                            "bu bir hata değil ama çok sayıda çelişki sıralamanın " +
+                            "dayanağını zayıflatır."
+                    } else ""
                     Text(
                         """
                         SIRALAMA KESKİNLİĞİ: %${uiState.kesinlikYuzde}
-                        (komşu sıraların bu kadarı kanıtlı)$ilkNSatiri
+                        (komşu sıraların bu kadarı kanıtlı)$ilkNSatiri$celiskiSatiri
 
                         Şimdi bitirirseniz sıralama, o ana kadarki kanıtların kurduğu en iyi tahmindir. Devam ederseniz sistem yalnız belirsiz kalan çiftleri sorar ve %100'e ulaşınca kendiliğinden biter.
                         """.trimIndent()

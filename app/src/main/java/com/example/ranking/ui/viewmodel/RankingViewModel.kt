@@ -79,6 +79,10 @@ class RankingViewModel(application: Application) : AndroidViewModel(application)
         // onu değiştiremez). Kullanıcı "ilk 10 bana yeter" diyerek erken
         // bitirebilsin diye BİTİR dialogunda gösterilir.
         val kesinlesenIlkN: Int? = null,
+        // ÇELİŞKİ SAYACI: kullanıcı A>B derken sonra B>A dediyse (doğrudan
+        // ya da geçişli çıkarımla) sayılır. Turnuvayı bozmaz, ama çok sayıda
+        // çelişki sıralamanın öznel dayanağının zayıf olduğunu gösterir.
+        val celiskiSayisi: Int = 0,
         // Sonuçlar dialogu: tamamlanmış maçlar + hangileri düzenlenebilir
         val macSonuclari: List<MacSonucSatiri> = emptyList()
     )
@@ -461,16 +465,21 @@ class RankingViewModel(application: Application) : AndroidViewModel(application)
             undoYigini.clear()
             val kayitliMaclar = createMatchesForTournament(yeniMaclar)
             val tamamlananlar = allMatches.filter { it.isCompleted }
-            val (keskinlik, ilkN) = withContext(Dispatchers.Default) {
-                EmreSiralamaSistemi.kesinlikYuzdesi(songs, tamamlananlar) to
-                    EmreSiralamaSistemi.kesinlesenOnEkUzunlugu(songs, tamamlananlar)
+            val olcumler = withContext(Dispatchers.Default) {
+                Triple(
+                    EmreSiralamaSistemi.kesinlikYuzdesi(songs, tamamlananlar),
+                    EmreSiralamaSistemi.kesinlesenOnEkUzunlugu(songs, tamamlananlar),
+                    EmreSiralamaSistemi.celiskiRaporu(songs, tamamlananlar).sayi
+                )
             }
+            val (keskinlik, ilkN, celiski) = olcumler
             _uiState.value = _uiState.value.copy(
                 currentRound = yeniMaclar.first().round,
                 matchingsList = kayitliMaclar.sortedBy { it.matchNumber },
                 canUndo = false,
                 kesinlikYuzde = keskinlik,
-                kesinlesenIlkN = ilkN
+                kesinlesenIlkN = ilkN,
+                celiskiSayisi = celiski
             )
             loadNextMatch()
         } catch (e: Exception) {

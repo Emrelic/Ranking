@@ -49,6 +49,10 @@ object EmreSiralamaSistemi {
         val ust = Array(n) { BitSet(n) }   // i'den büyük olduğu BİLİNENLER
         val alt = Array(n) { BitSet(n) }   // i'nin büyük olduğu bilinenler
         val soruldu = HashSet<Long>()      // sorulan çiftler (beraberlik dahil)
+        /** Çelişkili oylar: kullanıcı A>B demişken sonra B>A dedi (ya da
+         *  geçişli çıkarımla A>B biliniyorken B>A oyu geldi). İlk bilgi
+         *  geçerli sayılır ama sayısı kullanıcıya bildirilir. */
+        val celiskiler = ArrayList<Pair<Int, Int>>()
 
         fun anahtar(a: Int, b: Int): Long =
             minOf(a, b).toLong() * n + maxOf(a, b)
@@ -57,7 +61,12 @@ object EmreSiralamaSistemi {
 
         fun sonucIsle(w: Int, l: Int) {
             if (alt[w].get(l)) return
-            if (ust[w].get(l)) return // çelişki: ilk bilgi geçerli
+            if (ust[w].get(l)) {
+                // Çelişki: l zaten w'nin ÜSTÜNDE biliniyordu, şimdi w>l oyu geldi.
+                // İlk bilgi geçerli kalır (replay determinizmi), ama kaydedilir.
+                celiskiler.add(w to l)
+                return
+            }
             val kazananlar = ust[w].clone() as BitSet; kazananlar.set(w)
             val kaybedenler = alt[l].clone() as BitSet; kaybedenler.set(l)
             var x = kazananlar.nextSetBit(0)
@@ -106,12 +115,25 @@ object EmreSiralamaSistemi {
         fun ortaNokta(i: Int): Double =
             ((ust[i].cardinality() + 1) + (n - alt[i].cardinality())) / 2.0
 
-        /** Sıradaki turun ayrık eşleşmeleri (garantili kazanç sırasıyla). */
-        fun turEslesmeleri(): List<Pair<Int, Int>> {
+        /**
+         * Sıradaki turun ayrık eşleşmeleri (garantili kazanç sırasıyla).
+         *
+         * @param hedefN 0 ise TAM SIRALAMA hedeflenir (varsayılan). >0 ise
+         * yalnız İLK N'i belirlemeye yarayan çiftler sorulur: en iyi ihtimalle
+         * ilk N+1 bandına girebilecek öğeler. Alt bölgeyi ayırt etmek için
+         * soru harcanmaz.
+         */
+        fun turEslesmeleri(hedefN: Int = 0): List<Pair<Int, Int>> {
             data class Aday(val a: Int, val b: Int, val skor: Int)
             val adaylar = ArrayList<Aday>()
+            // İlk N modunda ilgili öğeler: EN İYİ ihtimalle ilk N+1'e girebilenler.
+            // Bir öğenin en iyi olası sırası = üstünde olduğu KESİN bilinenler + 1.
+            val ilgili = if (hedefN <= 0) null else BooleanArray(n) { i ->
+                ust[i].cardinality() + 1 <= hedefN + 1
+            }
             for (i in 0 until n) for (j in i + 1 until n) {
                 if (biliniyor(i, j) || anahtar(i, j) in soruldu) continue
+                if (ilgili != null && !(ilgili[i] && ilgili[j])) continue
                 adaylar.add(Aday(i, j, minOf(kazanc(i, j), kazanc(j, i))))
             }
             if (adaylar.isEmpty()) return emptyList()
@@ -167,7 +189,7 @@ object EmreSiralamaSistemi {
      * Tamamlanmış maçları baştan oynatarak güncel durumu kurar.
      * completedMatches: bu listenin EMRE_SIRALAMA yöntemine ait TAMAMLANMIŞ maçları.
      */
-    fun computeState(songs: List<Song>, completedMatches: List<Match>): Durum {
+    fun computeState(songs: List<Song>, completedMatches: List<Match>, hedefN: Int = 0): Durum {
         if (songs.isEmpty()) return Durum(emptyList(), emptyList(), 1, true)
         if (songs.size == 1) return Durum(listOf(songs[0].id), emptyList(), 1, true)
 
@@ -195,7 +217,7 @@ object EmreSiralamaSistemi {
 
         val siralama = agac.siralama().map { songs[it].id }
         val sonrakiTur = (tamamlanan.maxOfOrNull { it.round } ?: 0) + 1
-        val eslesmeler = agac.turEslesmeleri()
+        val eslesmeler = agac.turEslesmeleri(hedefN)
         if (eslesmeler.isEmpty()) return Durum(siralama, emptyList(), sonrakiTur, true)
 
         val listId = songs.first().listId
@@ -217,8 +239,11 @@ object EmreSiralamaSistemi {
     }
 
     /** Sıradaki turun maçları; boş liste = turnuva tamamlandı. */
-    fun createNextRoundMatches(songs: List<Song>, completedMatches: List<Match>): List<Match> =
-        computeState(songs, completedMatches).sonrakiMaclar
+    fun createNextRoundMatches(
+        songs: List<Song>,
+        completedMatches: List<Match>,
+        hedefN: Int = 0
+    ): List<Match> = computeState(songs, completedMatches, hedefN).sonrakiMaclar
 
     /**
      * Sıralama keskinliği (erken bitirme dialogu için): güncel sıralamada
@@ -273,6 +298,34 @@ object EmreSiralamaSistemi {
             n++
         }
         return n
+    }
+
+
+    /** Tespit edilen çelişkili oy sayısı ve son çelişkinin tarafları. */
+    data class CeliskiRaporu(val sayi: Int, val sonCiftAdlari: Pair<String, String>?)
+
+    /**
+     * ÇELİŞKİ RAPORU (2026-09-03).
+     *
+     * Öznel listelerde kullanıcı A>B, B>C derken C>A diyebilir; bu bir hata
+     * değil, insan tercihinin doğal geçişsizliğidir. Motor bunu zaten
+     * sessizce yok sayıyordu (ilk bilgi geçerli). Artık SAYILIYOR: kullanıcı
+     * "verdiğim oylar birbiriyle tutarlı mı" sorusunu görebilsin.
+     *
+     * Not: çelişki turnuvayı bozmaz — sıralama yine üretilir. Yalnız çok
+     * sayıda çelişki, sıralamanın öznel dayanağının zayıf olduğunu gösterir.
+     */
+    fun celiskiRaporu(songs: List<Song>, completedMatches: List<Match>): CeliskiRaporu {
+        if (songs.size < 3) return CeliskiRaporu(0, null)
+        val agac = Agac(songs)
+        agac.kur(
+            completedMatches.filter { it.isCompleted }
+                .sortedWith(compareBy({ it.round }, { it.id }))
+        )
+        val son = agac.celiskiler.lastOrNull()?.let { (a, b) ->
+            songs[a].name to songs[b].name
+        }
+        return CeliskiRaporu(agac.celiskiler.size, son)
     }
 
     /** İlk N kesinleşti mi (UI kısayolu). */
