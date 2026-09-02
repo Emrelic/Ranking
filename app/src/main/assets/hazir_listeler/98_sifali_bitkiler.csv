@@ -1,0 +1,101 @@
+No,Familya,Kullanılan Kısım,Bitki,Bilimsel Adı,Anavatan,Geleneksel Kullanım,Etken Madde,Hazırlanış
+1,Papatyagiller,Çiçek,Papatya,Matricaria chamomilla,Avrupa ve Batı Asya,Geleneksel olarak rahatlatıcı çay bitkisi sayılmıştır,Apigenin,Kurutulmuş çiçeğin demlenmesi
+2,Ballıbabagiller,Yaprak,Nane,Mentha piperita,Akdeniz,Geleneksel olarak sindirim çayı bitkisi sayılmıştır,Mentol,Taze veya kuru yaprağın demlenmesi
+3,Ballıbabagiller,Yaprak,Adaçayı,Salvia officinalis,Akdeniz,Geleneksel olarak boğaz çayı bitkisi sayılmıştır,Tujon,Kurutulmuş yaprağın demlenmesi
+4,Zencefilgiller,Kök (rizom),Zencefil,Zingiber officinale,Güney Asya,Geleneksel olarak mide rahatlığıyla ilişkilendirilen bir bitkidir,Gingerol,Taze veya kuru kökün demlenmesi
+5,Zencefilgiller,Kök (rizom),Zerdeçal,Curcuma longa,Güney Asya,Geleneksel Ayurveda kültüründe kullanılan bir bitkidir,Kurkumin,Kökün toz haline getirilip yemek veya içeceğe katılması
+6,Papatyagiller,Kök ve çiçek,Ekinezya,Echinacea purpurea,Kuzey Amerika,Yerli Amerikan halk geleneğinde kullanılmıştır,Alkamidler,Kökten ekstre veya çay hazırlanması
+7,Baklagiller,Kök,Meyankökü,Glycyrrhiza glabra,Akdeniz ve Orta Doğu,Geleneksel olarak öksürük şurubu bileşeni sayılmıştır,Glisirizin,Kökün kaynatılması
+8,Kediotugiller,Kök,Kediotu,Valeriana officinalis,Avrupa ve Asya,Geleneksel olarak rahatlatıcı bitki çayı sayılmıştır,Valerenik asit,Kurutulmuş kökün demlenmesi
+9,Ballıbabagiller,Yaprak,Melisa,Melissa officinalis,Akdeniz,Geleneksel olarak sakinleştirici çay bitkisi sayılmıştır,Sitral,Taze veya kuru yaprağın demlenmesi
+10,Ihlamurgiller,Çiçek,Ihlamur,Tilia platyphyllos,Avrupa,Geleneksel olarak soğuk algınlığı döneminde çay olarak tüketilmiştir,Flavonoidler,Kurutulmuş çiçeğin demlenmesi
+11,Gülgiller,Meyve,Kuşburnu,Rosa canina,Avrupa ve Anadolu,Geleneksel olarak C vitamini kaynağı çay bitkisi sayılmıştır,Askorbik asit,Kurutulmuş meyvenin kaynatılması
+12,Papatyagiller,Yaprak ve kök,Karahindiba,Taraxacum officinale,Avrupa,Geleneksel Avrupa halk kültüründe kullanılan bir bitkidir,Taraksasterol,Kökün kavrulup içecek yapılması veya yaprağın salataya katılması
+13,Isırganotugiller,Yaprak,Isırgan Otu,Urtica dioica,Avrupa ve Asya,Geleneksel olarak tonik çay bitkisi sayılmıştır,Flavonoidler,Kurutulmuş yaprağın demlenmesi
+14,Papatyagiller,Çiçek ve yaprak,Civanperçemi,Achillea millefolium,Avrupa ve Anadolu,Geleneksel halk kültüründe dıştan kullanılan bir bitkidir,Azulen,Kurutulmuş bitkinin demlenmesi veya lapa yapılması
+15,Kantarongiller,Çiçekli dal ucu,Kantaron,Hypericum perforatum,Avrupa ve Anadolu,Geleneksel Avrupa halk kültüründe bilinen bir bitkidir,Hiperisin,Yağda veya alkolde bekletilmesi
+16,Araliaceae,Kök,Ginseng,Panax ginseng,Doğu Asya,Geleneksel Çin kültüründe güçlendirici bitki sayılmıştır,Ginsenozitler,Kökün kaynatılması veya toz haline getirilmesi
+17,Nergisgiller,Diş (klovs),Sarımsak,Allium sativum,Orta Asya,Pek çok kültürde geleneksel mutfak ve halk bitkisi sayılmıştır,Allisin,Çiğ tüketim veya yemeğe katma
+18,Nergisgiller,Soğan,Soğan,Allium cepa,Orta Asya,Geleneksel halk kültüründe öksürükle ilişkilendirilen bir bitkidir,Kükürt bileşikleri,Çiğ tüketim veya şurup hazırlanması
+19,Ballıbabagiller,Yaprak,Biberiye,Rosmarinus officinalis,Akdeniz,Geleneksel olarak hafızayla ilişkilendirilen bir bitki olmuştur,Rosmarinik asit,Kurutulmuş yaprağın demlenmesi
+20,Ballıbabagiller,Yaprak ve çiçek,Kekik,Thymus vulgaris,Akdeniz,Geleneksel olarak öksürük çayı bitkisi sayılmıştır,Timol,Kurutulmuş bitkinin demlenmesi
+21,Maydanozgiller,Tohum,Rezene,Foeniculum vulgare,Akdeniz,Geleneksel olarak sindirim çayı bitkisi sayılmıştır,Anetol,Tohumun demlenmesi
+22,Maydanozgiller,Tohum,Kimyon,Cuminum cyminum,Doğu Akdeniz,Geleneksel mutfak ve halk kültüründe kullanılan bir bitkidir,Kuminaldehit,Tohumun kaynatılması veya baharat olarak kullanılması
+23,Maydanozgiller,Tohum ve yaprak,Kişniş,Coriandrum sativum,Akdeniz,Geleneksel olarak sindirim çayı bitkisi sayılmıştır,Linalool,Tohumun demlenmesi
+24,Defnegiller,Yaprak,Defne,Laurus nobilis,Akdeniz,Geleneksel Akdeniz mutfak ve halk kültüründe kullanılan bir bitkidir,Sineol,Yaprağın kaynatılması
+25,Mersingiller,Çiçek tomurcuğu,Karanfil,Syzygium aromaticum,Endonezya,Geleneksel olarak diş çevresine dıştan uygulanan bir bitkidir,Öjenol,Tomurcuğun çiğnenmesi veya yağının kullanılması
+26,Defnegiller,Kabuk,Tarçın,Cinnamomum verum,Sri Lanka,Geleneksel tıp sistemlerinde yaygın kullanılan bir baharat bitkisidir,Sinnamaldehit,Kabuk tozu veya çubuğunun kaynatılması
+27,Ballıbabagiller,Çiçek,Lavanta,Lavandula angustifolia,Akdeniz,Geleneksel olarak rahatlatıcı koku bitkisi sayılmıştır,Linalil asetat,Kuru çiçeğin demlenmesi veya yağının kullanılması
+28,Söğütgiller,Kabuk,Söğüt Kabuğu,Salix alba,Avrupa ve Batı Asya,Geleneksel halk kültüründe bilinen ağrı ile ilişkilendirilen bitkilerin öncüsü sayılır,Salisin,Kabuğun kaynatılması
+29,Aloegiller,Yaprak özü (jel),Aloe Vera,Aloe vera,Arap Yarımadası,Geleneksel olarak dıştan cilt bakım bitkisi sayılmıştır,Aloin ve polisakkaritler,Yapraktan çıkarılan jelin doğrudan uygulanması
+30,Maydanozgiller,Kök,Melekotu (Anjelika),Angelica archangelica,Kuzey Avrupa,Geleneksel İskandinav halk kültüründe kullanılan bir bitkidir,Kumarinler,Kökün kaynatılması
+31,Maydanozgiller,Yaprak,Maydanoz,Petroselinum crispum,Akdeniz,Geleneksel olarak nefes tazeleyici bitki sayılmıştır,Apiol,Taze yaprağın çiğnenmesi veya demlenmesi
+32,Maydanozgiller,Tohum ve yaprak,Dereotu,Anethum graveolens,Akdeniz ve Batı Asya,Geleneksel halk kültüründe bebeklerde huzursuzlukla ilişkilendirilen bir bitkidir,Karvon,Tohumun demlenmesi
+33,Papatyagiller,Yaprak ve çiçek,Öksürükotu,Tussilago farfara,Avrupa ve Asya,Geleneksel halk kültüründe öksürük bitkisi olarak bilinir,Müsilaj,Kurutulmuş bitkinin demlenmesi
+34,Kuzukulağıgiller,Yaprak,Kuzukulağı,Rumex acetosa,Avrupa,Geleneksel olarak ferahlatıcı yaprak bitkisi sayılmıştır,Oksalik asit,Taze yaprağın çiğ tüketilmesi veya çorbaya katılması
+35,Ebegümecigiller,Kök ve yaprak,Hatmi,Althaea officinalis,Avrupa ve Batı Asya,Geleneksel olarak boğaz yumuşatıcı bitki sayılmıştır,Müsilaj,Kökün kaynatılması
+36,Gülgiller,Taç yaprağı,Isparta Gülü,Rosa damascena,Anadolu,Geleneksel olarak gül suyu ve gül yağı yapımında kullanılmıştır,Sitronellol,Taç yapraklarının damıtılması
+37,Ballıbabagiller,Yaprak,Fesleğen,Ocimum basilicum,Hindistan,Geleneksel Ayurveda kültüründe kutsal sayılan bir bitkidir,Öjenol,Taze yaprağın demlenmesi
+38,Ballıbabagiller,Yaprak,Reyhan (Tulsi),Ocimum tenuiflorum,Hindistan,Ayurveda geleneğinde kutsal fesleğen olarak bilinir,Ursolik asit,Yaprağın demlenmesi
+39,Ginkgogiller,Yaprak,Ginkgo,Ginkgo biloba,Çin,Geleneksel Çin kültüründe kullanılan en eski bitkilerden biridir,Flavon glikozitleri,Yapraktan ekstre hazırlanması
+40,Papatyagiller,Tohum,Devedikeni Sütlü,Silybum marianum,Akdeniz,Geleneksel halk kültüründe karaciğerle ilişkilendirilen bir bitkidir,Silimarin,Tohumdan ekstre veya kaynatma hazırlanması
+41,Ballıbabagiller,Çiçek,Karabaş Otu,Lavandula stoechas,Akdeniz,Geleneksel Anadolu halk kültüründe kullanılan bir bitkidir,Fenchon,Kurutulmuş çiçeğin demlenmesi
+42,Ballıbabagiller,Yaprak,Yarpuz,Mentha pulegium,Akdeniz,Geleneksel olarak sindirim çayı bitkisi olarak bilinir,Pulegon,Yaprağın demlenmesi
+43,Atkuyruğugiller,Gövde,At Kuyruğu,Equisetum arvense,Kuzey yarımküre,Geleneksel Avrupa halk kültüründe kullanılan bir bitkidir,Silika,Kurutulmuş bitkinin kaynatılması
+44,Zeytingiller,Yaprak,Zeytin Yaprağı,Olea europaea,Akdeniz havzası,Geleneksel olarak yaprak çayı şeklinde tüketilmiştir,Oleuropein,Kurutulmuş yaprağın demlenmesi
+45,Çaygiller,Yaprak,Yeşil Çay Bitkisi,Camellia sinensis,Çin,Binlerce yıllık geleneksel Çin ve Japon kültüründe tüketilmiştir,Kateşinler,Yaprağın demlenmesi
+46,Zencefilgiller,Tohum,Kakule,Elettaria cardamomum,Güney Hindistan,Geleneksel Ayurveda ve mutfak kültüründe kullanılan bir bitkidir,Sineol,Tohum kapsülünün kaynatılması
+47,Karabibergiller,Meyve (tane),Karabiber,Piper nigrum,Güney Hindistan,Geleneksel Ayurveda kültüründe sindirim bitkisi sayılmıştır,Piperin,Öğütülmüş tanenin kullanılması
+48,Kabakgiller,Meyve,Kudret Narı,Momordica charantia,Güney Asya,Geleneksel Asya halk kültüründe kan şekeriyle ilişkilendirilen bir bitkidir,Karantin,Meyve suyu veya kaynatması
+49,Baklagiller,Kök,Astragalus,Astragalus membranaceus,Çin,Geleneksel Çin kültüründe bağışıklıkla ilişkilendirilen bitkilerden sayılır,Astragalozitler,Kökün kaynatılması
+50,Ganodermataceae (mantar),Mantar gövdesi,Reishi Mantarı,Ganoderma lucidum,Doğu Asya,Geleneksel Çin ve Japon kültüründe ölümsüzlük mantarı olarak bilinir,Triterpenler,Kaynatma veya toz ekstre hazırlanması
+51,Süsengiller,Çiçek (stigma),Safran,Crocus sativus,Anadolu ve Yunanistan,Geleneksel olarak hem baharat hem halk kültüründe ruh haliyle ilişkilendirilen bir bitki olmuştur,Krosin,Kurutulmuş stigmaların demlenmesi
+52,Buğdaygiller,Yaprak,Limon Otu,Cymbopogon citratus,Güney Asya,Geleneksel olarak ferahlatıcı çay bitkisi olarak bilinir,Sitral,Taze veya kuru yaprağın demlenmesi
+53,Papatyagiller,Yaprak,Enginar,Cynara scolymus,Akdeniz,Geleneksel halk kültüründe karaciğerle ilişkilendirilen bir bitkidir,Sinarin,Yapraktan ekstre veya kaynatma hazırlanması
+54,Monimiaceae,Yaprak,Boldo,Peumus boldus,Şili,Geleneksel Güney Amerika halk kültüründe sindirim bitkisi sayılır,Boldin,Yaprağın demlenmesi
+55,Çarkıfelekgiller,Çiçekli dal,Passiflora,Passiflora incarnata,Kuzey Amerika,Geleneksel olarak rahatlatıcı bitki çayı bileşeni sayılmıştır,Flavonoidler,Kurutulmuş bitkinin demlenmesi
+56,Papatyagiller,Çiçek,Arnika,Arnica montana,Avrupa Alpleri,Geleneksel olarak dıştan krem/merhem bileşeni sayılmıştır,Helenalin,Yağda bekletilmesi (yalnızca dıştan kullanım geleneği)
+57,Kayıngiller,Kabuk,Meşe Kabuğu,Quercus robur,Avrupa,Geleneksel olarak dıştan gargara suyu bileşeni sayılmıştır,Tanenler,Kabuğun kaynatılması
+58,Cevizgiller,Yaprak,Ceviz Yaprağı,Juglans regia,Orta Asya,Geleneksel halk kültüründe dıştan cilt bakımıyla ilişkilendirilmiştir,Juglon,Yaprağın kaynatılması
+59,Buğdaygiller,Tane ve saman,Yulaf,Avena sativa,Avrupa,Geleneksel olarak sinir sistemi tonik bitkisi sayılmıştır,Avenanthramidler,Tanenin kaynatılması veya lapa yapılması
+60,Kenevirgiller,Çiçek (kozalak),Şerbetçiotu,Humulus lupulus,Avrupa,Geleneksel olarak bira yapımı ve rahatlatıcı bitki çayı bileşeni olarak bilinir,Humulon,Kuru çiçeğin demlenmesi
+61,Araliaceae,Kök,Sibirya Ginsengi,Eleutherococcus senticosus,Sibirya ve Uzak Doğu,Geleneksel Rus ve Çin halk kültüründe dayanıklılık bitkisi sayılır,Eleuterozitler,Kökün kaynatılması
+62,Bektaşiüzümügiller,Yaprak,Böğürtlen Yaprağı,Rubus fruticosus,Avrupa,Geleneksel olarak boğaz gargara çayı bileşeni sayılmıştır,Tanenler,Kurutulmuş yaprağın demlenmesi
+63,Gülgiller,Yaprak,Ahududu Yaprağı,Rubus idaeus,Avrupa ve Asya,Geleneksel halk kültüründe kadın sağlığı bitkileri arasında sayılmıştır,Fragarin,Kurutulmuş yaprağın demlenmesi
+64,Fundagiller,Meyve,Yaban Mersini,Vaccinium myrtillus,Avrupa,Geleneksel olarak göz sağlığıyla ilişkilendirilen bir meyve olmuştur,Antosiyaninler,Taze meyve veya kurutulmuş meyve çayı
+65,Kızılcıkgiller,Meyve,Kızılcık,Cornus mas,Anadolu ve Avrupa,Geleneksel halk kültüründe C vitamini kaynağı sayılmıştır,Askorbik asit,Taze meyve veya reçel yapılması
+66,Gülgiller,Çiçek ve meyve,Alıç,Crataegus monogyna,Avrupa ve Anadolu,Geleneksel Avrupa halk kültüründe kalple ilişkilendirilen bir bitki olmuştur,Prosiyanidinler,Kurutulmuş çiçek ve meyvenin demlenmesi
+67,Turunçgiller,Çiçek,Portakal Çiçeği,Citrus aurantium,Akdeniz,Geleneksel olarak rahatlatıcı çiçek suyu ve çay bitkisi sayılmıştır,Neroli yağı bileşenleri,Çiçeğin buharla damıtılması
+68,Zeytingiller,Çiçek,Yasemin,Jasminum officinale,Güney Asya,Geleneksel olarak kokulu çay bileşeni olarak bilinir,Jasmon,Çiçeklerin çaya karıştırılması
+69,Maydanozgiller,Tohum,Anason,Pimpinella anisum,Doğu Akdeniz,Geleneksel olarak sindirim çayı ve aroma bitkisi olarak bilinir,Anetol,Tohumun demlenmesi
+70,Düğünçiçeğigiller,Tohum,Çörekotu,Nigella sativa,Güneybatı Asya,Geleneksel Orta Doğu halk kültüründe kara tohum olarak bilinir,Timokinon,Tohumun çiğnenmesi veya yağının kullanılması
+71,Susamgiller,Tohum,Susam,Sesamum indicum,Afrika,Geleneksel olarak besleyici yağ kaynağı sayılmıştır,Sesamin,Tohumdan yağ sıkımı
+72,Ketengiller,Tohum,Keten Tohumu,Linum usitatissimum,Orta Doğu ve Güney Asya,Geleneksel olarak sindirim çayı bileşeni sayılmıştır,Lignanlar,Öğütülmüş tohum veya yağının kullanılması
+73,Ballıbabagiller,Tohum,Chia Tohumu,Salvia hispanica,Orta Amerika,Aztek ve Maya kültüründe geleneksel besin bitkisi sayılmıştır,Omega-3 yağ asitleri,Suda bekletilerek jel kıvamında tüketim
+74,Kınagiller,Yaprak,Kına Çiçeği,Lawsonia inermis,Kuzey Afrika ve Güney Asya,Geleneksel olarak saç ve deri boyası bitkisi sayılmıştır,Lawson,Kuru yaprağın toz haline getirilip suyla karıştırılması
+75,Sumakgiller,Meyve,Sumak,Rhus coriaria,Akdeniz ve Orta Doğu,Geleneksel mutfak ve halk kültüründe ekşi baharat sayılmıştır,Tanenler,Kurutulmuş meyvenin öğütülmesi
+76,Ebegümecigiller,Çiçek (kaliks),Hibiscus Çayı,Hibiscus sabdariffa,Batı Afrika,Geleneksel olarak ekşimsi kırmızı çay bitkisi olarak bilinir,Antosiyaninler,Kurutulmuş kaliksin demlenmesi
+77,Çobanpüskülügiller,Yaprak,Mate Çayı,Ilex paraguariensis,Güney Amerika,Geleneksel Guarani kültüründe paylaşımlı çay bitkisi olarak bilinir,Kafein,Kurutulmuş yaprağın demlenmesi
+78,Baklagiller,Yaprak,Rooibos,Aspalathus linearis,Güney Afrika,Geleneksel olarak kafeinsiz kızıl çay bitkisi olarak bilinir,Aspalatin,Fermente yaprağın demlenmesi
+79,Sabungiller,Tohum,Guarana,Paullinia cupana,Amazon Havzası,Geleneksel olarak enerji verici bitki sayılmıştır,Kafein,Öğütülmüş tohum tozu
+80,Ebegümecigiller,Tohum,Kola Cevizi,Cola nitida,Batı Afrika,Geleneksel Batı Afrika kültüründe konukseverlik bitkisi sayılmıştır,Kafein,Tohumun çiğnenmesi
+81,Orkidegiller,Meyve (kapsül),Vanilya,Vanilla planifolia,Meksika,Geleneksel Aztek kültüründe aromatik bitki sayılmıştır,Vanilin,Kapsüllerin fermente edilip kurutulması
+82,Bektaşiüzümügiller,Yaprak,Frenk Üzümü Yaprağı,Ribes nigrum,Avrupa,Geleneksel halk kültüründe bitki çayı bileşeni sayılmıştır,Flavonoidler,Kurutulmuş yaprağın demlenmesi
+83,Papatyagiller,Yaprak,Pelin Otu,Artemisia absinthium,Avrupa ve Asya,Geleneksel olarak sindirim acı bitkisi ve aroma bitkisi olarak bilinir,Tujon,Kuru yaprağın az miktarda demlenmesi
+84,Gülgiller,Tohum,Badem,Prunus dulcis,Batı Asya,Geleneksel olarak besleyici yağ ve cilt bakım bitkisi sayılmıştır,E vitamini,Tohumdan yağ sıkımı
+85,Baklagiller,Meyve,Keçiboynuzu,Ceratonia siliqua,Doğu Akdeniz,Geleneksel olarak kakao alternatifi besin bitkisi sayılmıştır,Tanenler,Kurutulmuş meyvenin öğütülmesi
+86,Papatyagiller,Yaprak,Tarhun,Artemisia dracunculus,Orta Asya,Geleneksel mutfak ve halk kültüründe sindirim bitkisi sayılmıştır,Estragol,Taze yaprağın demlenmesi
+87,Mersingiller,Yaprak,Okaliptus,Eucalyptus globulus,Avustralya,Geleneksel olarak buhar solunumunda kullanılan bir bitkidir,Ökaliptol,Yaprak yağının buharlaştırılması
+88,Çamgiller,Kabuk,Çam Kabuğu,Pinus pinaster,Fransa (Landes bölgesi),Geleneksel Fransız halk kültüründe antioksidan bitki sayılmıştır,Proantosiyanidinler,Kabuktan ekstre hazırlanması
+89,Orkidegiller,Kök (yumru),Salep Orkidesi,Orchis mascula,Anadolu,Geleneksel Anadolu içeceği salep bu bitkinin kökünden yapılır,Glukomannan,Kurutulmuş kök tozunun sıcak sütle karıştırılması
+90,Zencefilgiller,Kök (rizom),Havlıcan,Alpinia officinarum,Güney Çin,Geleneksel Çin ve Endonezya mutfağında sindirim bitkisi sayılmıştır,Galangin,Kurutulmuş kök tozu veya kaynatması
+91,Turpgiller,Kök,Yaban Turpu,Armoracia rusticana,Doğu Avrupa,Geleneksel olarak keskin aromalı kök bitkisi sayılmıştır,Sinigrin,Rendelenmiş taze kökün kullanılması
+92,Sardunyagiller,Yaprak,Kokulu Sardunya,Pelargonium graveolens,Güney Afrika,Geleneksel olarak gül aromalı yağ bitkisi sayılmıştır,Sitronellol,Yaprağın buharla damıtılması
+93,Papatyagiller,Çiçek,Aynısefa,Calendula officinalis,Güney Avrupa,Geleneksel olarak dıştan cilt bakım bitkisi sayılmıştır,Karotenoidler,Kuru çiçeğin yağda bekletilmesi
+94,Karabibergiller,Yaprak,Betel Yaprağı,Piper betle,Güneydoğu Asya,Geleneksel Güney ve Güneydoğu Asya kültüründe çiğneme bitkisi olarak bilinir,Kavikol,Taze yaprağın çiğnenmesi
+95,Baklagiller,Tohum,Çemen Otu,Trigonella foenum-graecum,Batı Asya,Geleneksel Anadolu mutfağında ve halk kültüründe kullanılan bir bitkidir,Trigonellin,Tohumun ıslatılıp ezilmesi
+96,Buğdaygiller,Yaprak (filiz),Buğday Çimi,Triticum aestivum,Batı Asya,Geleneksel olarak taze sıkma öz suyuyla tüketilen bir filizdir,Klorofil,Taze filizin sıkılması
+97,Kökboyasıgiller,Kök,Kızılkök Boyası,Rubia tinctorum,Akdeniz ve Anadolu,Geleneksel olarak doğal kırmızı boya bitkisi sayılmıştır,Alizarin,Kökün kaynatılması
+98,Düğünçiçeğigiller,Kök,Sarı Kök,Hydrastis canadensis,Kuzey Amerika,Yerli Amerikan geleneğinde halk kültürü bitkisi olarak bilinir,Berberin,Kök tozu veya kaynatması
+99,Mineçiçeğigiller,Yaprak,Mine Çiçeği Otu,Verbena officinalis,Avrupa ve Anadolu,Geleneksel Avrupa halk kültüründe kutsal bitki sayılmıştır,İridoid glikozitler,Kurutulmuş bitkinin demlenmesi
+100,Sıracaotugiller,Yaprak,Sinir Otu,Plantago major,Avrupa ve Asya,Geleneksel olarak dıştan yara üzerine uygulanan bir yaprak bitkisi sayılmıştır,Aukubin,Taze yaprağın ezilip uygulanması

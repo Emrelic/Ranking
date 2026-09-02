@@ -1,0 +1,101 @@
+No,Familya,Ortalama Ömür (yıl),Ağaç,Bilimsel Adı,Anavatan,Maksimum Boy (m),Yaprak Tipi,Kullanım Alanı
+1,Zeytingiller,500-1000,Zeytin,Olea europaea,Akdeniz havzası,15,Herdemyeşil,Yağ ve meyve
+2,Çınargiller,500-600,Çınar,Platanus orientalis,Anadolu ve Balkanlar,50,Yaprak döken,Gölge ve süs
+3,Kayıngiller,500-1000,Meşe,Quercus robur,Avrupa,40,Yaprak döken,Kereste ve mantar
+4,Kayıngiller,150-300,Kayın,Fagus orientalis,Anadolu ve Kafkasya,40,Yaprak döken,Kereste
+5,Çamgiller,1000-2000,Sedir,Cedrus libani,Toroslar ve Lübnan,40,İğne yapraklı,Kereste ve süs
+6,Çamgiller,300-500,Ladin,Picea orientalis,Doğu Karadeniz ve Kafkasya,60,İğne yapraklı,Kereste ve kağıt
+7,Çamgiller,300-500,Köknar,Abies nordmanniana,Karadeniz Bölgesi ve Kafkasya,60,İğne yapraklı,Noel ağacı ve kereste
+8,Çamgiller,200-500,Karaçam,Pinus nigra,Anadolu ve Akdeniz,40,İğne yapraklı,Kereste ve reçine
+9,Çamgiller,200-300,Fıstık Çamı,Pinus pinea,Akdeniz havzası,25,İğne yapraklı,Çam fıstığı
+10,Servigiller,500-1000,Servi,Cupressus sempervirens,Doğu Akdeniz,30,İğne yapraklı,Süs ve mezarlık ağacı
+11,Servigiller,150-200,Ardıç,Juniperus communis,Kuzey yarımküre,15,İğne yapraklı,Süs ve içki aroması
+12,Sığlagiller,200-300,Sığla Ağacı,Liquidambar orientalis,Güneybatı Anadolu (endemik),30,Yaprak döken,Günlük yağı ve reçine
+13,Huşgiller,100-150,Kızılağaç,Alnus glutinosa,Avrupa ve Anadolu,30,Yaprak döken,Su kenarı ve kereste
+14,Huşgiller,60-90,Huş Ağacı,Betula pendula,Kuzey Avrupa,25,Yaprak döken,Kağıt hamuru ve süs
+15,Kayıngiller,500-800,Kestane,Castanea sativa,Anadolu ve Balkanlar,35,Yaprak döken,Meyve ve kereste
+16,Cevizgiller,100-300,Ceviz,Juglans regia,Orta ve Batı Asya,30,Yaprak döken,Meyve ve kereste
+17,Huşgiller,60-80,Fındık,Corylus avellana,Karadeniz Bölgesi,8,Yaprak döken,Meyve
+18,Karaağaçgiller,200-300,Karaağaç,Ulmus minor,Avrupa ve Anadolu,30,Yaprak döken,Süs ve kereste
+19,Zeytingiller,200-250,Dişbudak,Fraxinus excelsior,Avrupa,40,Yaprak döken,Kereste ve spor malzemesi
+20,Sabungiller,150-200,Akçaağaç,Acer platanoides,Avrupa ve Batı Asya,30,Yaprak döken,Süs ve şurup
+21,Sabungiller,300-400,Şeker Akçaağacı,Acer saccharum,Kuzey Amerika,35,Yaprak döken,Akçaağaç şurubu
+22,Söğütgiller,100-150,Titrek Kavak,Populus tremula,Avrupa ve Asya,25,Yaprak döken,Kereste ve kağıt
+23,Söğütgiller,40-75,Ağlayan Söğüt,Salix babylonica,Çin,15,Yaprak döken,Süs ve sepet örgücülüğü
+24,Ihlamurgiller,500-800,Ihlamur,Tilia platyphyllos,Avrupa,40,Yaprak döken,Çay bal ve kereste
+25,Manolyagiller,80-120,Manolya,Magnolia grandiflora,Kuzey Amerika,30,Herdemyeşil,Süs
+26,Baklagiller,50-100,Erguvan,Cercis siliquastrum,Doğu Akdeniz,12,Yaprak döken,Süs
+27,Baklagiller,100-150,Yalancı Akasya,Robinia pseudoacacia,Kuzey Amerika,25,Yaprak döken,Bal ve kereste
+28,Baklagiller,30-50,Mimoza,Acacia dealbata,Avustralya,15,Herdemyeşil,Süs
+29,Baklagiller,100-150,Keçiboynuzu,Ceratonia siliqua,Doğu Akdeniz,15,Herdemyeşil,Meyve ve keçiboynuzu unu
+30,Defnegiller,100-150,Defne,Laurus nobilis,Akdeniz havzası,15,Herdemyeşil,Baharat ve süs
+31,Palmiyegiller,100-150,Hurma,Phoenix dactylifera,Orta Doğu ve Kuzey Afrika,25,Herdemyeşil,Meyve
+32,Palmiyegiller,80-100,Vaşington Palmiyesi,Washingtonia robusta,Meksika,30,Herdemyeşil,Süs
+33,Mersingiller,150-250,Okaliptus,Eucalyptus globulus,Avustralya,55,Herdemyeşil,Kereste ve yağ
+34,Sakızgiller,100-150,Sakız Ağacı,Pistacia lentiscus,Akdeniz havzası,5,Herdemyeşil,Sakız üretimi
+35,Sakızgiller,150-300,Antep Fıstığı,Pistacia vera,Orta Doğu,10,Yaprak döken,Meyve
+36,Gülgiller,40-100,Kayısı,Prunus armeniaca,Orta Asya,12,Yaprak döken,Meyve
+37,Gülgiller,20-30,Şeftali,Prunus persica,Çin,8,Yaprak döken,Meyve
+38,Gülgiller,50-100,Elma,Malus domestica,Orta Asya,12,Yaprak döken,Meyve
+39,Gülgiller,50-75,Armut,Pyrus communis,Avrupa ve Batı Asya,17,Yaprak döken,Meyve
+40,Gülgiller,40-50,Ayva,Cydonia oblonga,Kafkasya ve İran,8,Yaprak döken,Meyve
+41,Gülgiller,20-30,Vişne,Prunus cerasus,Anadolu,8,Yaprak döken,Meyve
+42,Gülgiller,50-100,Muşmula,Mespilus germanica,Güneydoğu Avrupa ve Anadolu,6,Yaprak döken,Meyve
+43,Dutgiller,50-100,İncir,Ficus carica,Batı Asya ve Akdeniz,10,Yaprak döken,Meyve
+44,Dutgiller,100-300,Dut,Morus alba,Çin,15,Yaprak döken,Meyve ve ipekböceği beslenmesi
+45,Nargiller,100-200,Nar,Punica granatum,İran ve Himalayalar,8,Yaprak döken,Meyve
+46,Turunçgiller,50-80,Portakal,Citrus sinensis,Çin,12,Herdemyeşil,Meyve
+47,Turunçgiller,50,Limon,Citrus limon,Güney Asya,6,Herdemyeşil,Meyve
+48,Turunçgiller,50-80,Mandalina,Citrus reticulata,Güneydoğu Asya,5,Herdemyeşil,Meyve
+49,Turunçgiller,50,Greyfurt,Citrus paradisi,Karayipler,6,Herdemyeşil,Meyve
+50,Defnegiller,200-400,Avokado,Persea americana,Orta Amerika,20,Herdemyeşil,Meyve
+51,Sumakgiller,100-300,Mango,Mangifera indica,Güney Asya,40,Herdemyeşil,Meyve
+52,Palmiyegiller,60-100,Hindistan Cevizi,Cocos nucifera,Hint-Pasifik kıyıları,30,Herdemyeşil,Meyve ve yağ
+53,Sütleğengiller,100,Kauçuk Ağacı,Hevea brasiliensis,Amazon Havzası,30,Yaprak döken,Doğal kauçuk üretimi
+54,Ebegümecigiller,25-40,Kakao Ağacı,Theobroma cacao,Orta ve Güney Amerika,8,Herdemyeşil,Kakao çekirdeği
+55,Kökboyasıgiller,20-30,Kahve Ağacı,Coffea arabica,Etiyopya,6,Herdemyeşil,Kahve çekirdeği
+56,Servigiller,2000-3000,Sekoya (Dev Sekoya),Sequoiadendron giganteum,Kuzey Amerika (Kaliforniya),95,İğne yapraklı,Dünyanın en hacimli ağaçları
+57,Servigiller,1200-1800,Kızılağaç Sekoyası,Sequoia sempervirens,Kuzey Amerika (Kaliforniya),115,İğne yapraklı,Dünyanın en uzun ağaç türü
+58,Şimşirgiller,400-600,Şimşir,Buxus sempervirens,Avrupa ve Anadolu,8,Herdemyeşil,Süs ve tığ oymacılığı
+59,Porsukgiller,600-900,Porsuk Ağacı,Taxus baccata,Avrupa ve Anadolu,20,İğne yapraklı,Süs ve tıbbi ham madde
+60,Ginkgogiller,1000-2500,Ginkgo,Ginkgo biloba,Çin,35,Yaprak döken,Süs ve tıbbi kullanım
+61,Ebegümecigiller,-,Baobab,Adansonia digitata,Afrika savanları,25,Yaprak döken,Su depolama ve meyve
+62,Sandalgiller,80-100,Sandal Ağacı,Santalum album,Güney Hindistan,9,Herdemyeşil,Koku ve yağ
+63,Ballıbabagiller,100,Tik Ağacı,Tectona grandis,Güney ve Güneydoğu Asya,40,Yaprak döken,Gemi ve mobilya kerestesi
+64,Meliaceae,150-350,Maun Ağacı,Swietenia mahagoni,Karayipler,40,Yaprak döken,Lüks mobilya kerestesi
+65,Ebenaceae,-,Abanoz Ağacı,Diospyros ebenum,Güney Hindistan ve Sri Lanka,30,Herdemyeşil,Lüks siyah kereste
+66,Sabungiller,300,At Kestanesi,Aesculus hippocastanum,Balkanlar,30,Yaprak döken,Süs
+67,Söğütgiller,100-150,Kavak,Populus nigra,Avrupa ve Batı Asya,30,Yaprak döken,Kereste ve kağıt
+68,Çamgiller,150,Halep Çamı,Pinus halepensis,Doğu Akdeniz,25,İğne yapraklı,Kereste ve reçine
+69,Çamgiller,150,Kızılçam,Pinus brutia,Doğu Akdeniz,30,İğne yapraklı,Akdeniz orman ağacı
+70,Çamgiller,150-300,Sarıçam,Pinus sylvestris,Avrupa ve Kuzey Asya,35,İğne yapraklı,Kereste
+71,Huşgiller,150,Adi Gürgen,Carpinus betulus,Avrupa ve Anadolu,25,Yaprak döken,Kereste ve sokak ağacı
+72,Huşgiller,100-150,Doğu Gürgeni,Carpinus orientalis,Anadolu ve Balkanlar,10,Yaprak döken,Odun kömürü
+73,Borugiller,60-100,Katalpa,Catalpa bignonioides,Kuzey Amerika,18,Yaprak döken,Süs (sokak ağacı)
+74,Gülgiller,30-40,Japon Kirazı (Sakura),Prunus serrulata,Japonya,12,Yaprak döken,Süs (çiçek seyri geleneği)
+75,Palmiyegiller,150-200,Cüce Palmiye,Chamaerops humilis,Batı Akdeniz,5,Herdemyeşil,Süs
+76,Servigiller,200-600,Yalancı Servi,Chamaecyparis lawsoniana,Kuzey Amerika,60,İğne yapraklı,Süs ve kereste
+77,Servigiller,200,Katran Ardıcı,Juniperus oxycedrus,Akdeniz havzası,15,İğne yapraklı,Katran üretimi
+78,Servigiller,500-1000,Boylu Ardıç,Juniperus excelsa,Anadolu ve Balkanlar,20,İğne yapraklı,Kereste
+79,Sakızgiller,100,Melengiç,Pistacia terebinthus,Akdeniz havzası,10,Yaprak döken,Kahve alternatifi ve reçine
+80,Gülgiller,400,Alıç,Crataegus monogyna,Avrupa ve Anadolu,10,Yaprak döken,Süs ve meyve
+81,Gülgiller,80-100,Üvez,Sorbus aucuparia,Avrupa,15,Yaprak döken,Süs ve meyve
+82,Gülgiller,100,Yabani Armut,Pyrus elaeagnifolia,Anadolu,8,Yaprak döken,Kereste
+83,Gülgiller,100,Karayemiş,Prunus laurocerasus,Karadeniz Bölgesi,15,Herdemyeşil,Süs
+84,Kayıngiller,300-500,Palamut Meşesi,Quercus ithaburensis,Ege ve Batı Anadolu,20,Yaprak döken,Palamut ve tanen
+85,Kayıngiller,200-300,Mantar Meşesi,Quercus suber,Batı Akdeniz,20,Herdemyeşil,Şarap mantarı üretimi
+86,Kayıngiller,150,Kermes Meşesi,Quercus coccifera,Akdeniz havzası,6,Herdemyeşil,Maki bitki örtüsü
+87,Sığlagiller,150,Amber Ağacı,Liquidambar styraciflua,Kuzey Amerika,35,Yaprak döken,Süs (sonbahar renkleri)
+88,Meliaceae,50-60,Tespih Ağacı,Melia azedarach,Güney Asya,15,Yaprak döken,Süs (sokak ağacı)
+89,Baklagiller,100-150,Japon Sofora,Styphnolobium japonicum,Çin ve Kore,25,Yaprak döken,Süs ve bal
+90,Simaroubaceae,50,Cennet Ağacı,Ailanthus altissima,Çin,30,Yaprak döken,Hızlı büyüyen süs ağacı
+91,Paulowniagiller,50-70,Paulownia,Paulownia tomentosa,Çin,20,Yaprak döken,Hafif ve hızlı yetişen kereste
+92,Iğdegiller,60-80,Iğde,Elaeagnus angustifolia,Batı Asya ve Anadolu,10,Yaprak döken,Meyve ve rüzgar perdesi
+93,Sumakgiller,100,Sumak,Rhus coriaria,Akdeniz ve Orta Doğu,5,Yaprak döken,Baharat
+94,Kızılcıkgiller,100-150,Kızılcık,Cornus mas,Anadolu ve Avrupa,8,Yaprak döken,Meyve ve süs
+95,Hünnapgiller,100-150,Hünnap,Ziziphus jujuba,Çin,10,Yaprak döken,Meyve
+96,Söğütgiller,100-150,Ak Kavak,Populus alba,Avrupa ve Batı Asya,30,Yaprak döken,Kereste ve süs
+97,Defnegiller,50,Tarçın Ağacı,Cinnamomum verum,Sri Lanka,15,Herdemyeşil,Baharat (tarçın kabuğu)
+98,Mersingiller,100,Karanfil Ağacı,Syzygium aromaticum,Endonezya (Molucca Adaları),12,Herdemyeşil,Baharat (karanfil tomurcuğu)
+99,Muskatgiller,60-80,Muskat Ağacı,Myristica fragrans,Endonezya (Banda Adaları),13,Herdemyeşil,Baharat (muskat)
+100,Defnegiller,100-150,Kafur Ağacı,Cinnamomum camphora,Çin ve Japonya,30,Herdemyeşil,Kafuru ve süs

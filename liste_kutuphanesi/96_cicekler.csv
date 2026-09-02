@@ -1,0 +1,201 @@
+No,Familya,Çiçeklenme Mevsimi,Çiçek,Bilimsel Adı,Anavatan,Renk,Boy (cm),Işık İhtiyacı,Anlamı/Sembolü
+1,Gülgiller,İlkbahar ve yaz,Gül,Rosa damascena,Orta Asya,Kırmızı,100-200,Tam güneş,Aşk ve tutku
+2,Gülgiller,Yaz,Yabani Gül,Rosa canina,Avrupa ve Anadolu,Pembe,150-300,Tam güneş,Sadelik
+3,Gülgiller,İlkbahar,Badem Çiçeği,Prunus dulcis,Batı Asya,Beyaz-pembe,300-800,Tam güneş,Umut ve uyanış
+4,Gülgiller,İlkbahar,Kiraz Çiçeği,Prunus avium,Anadolu ve Avrupa,Beyaz,400-1500,Tam güneş,Geçicilik ve yenilenme
+5,Gülgiller,İlkbahar,Erik Çiçeği,Prunus domestica,Kafkasya,Beyaz,200-600,Tam güneş,Sabır
+6,Gülgiller,İlkbahar,Alıç Çiçeği,Crataegus monogyna,Avrupa ve Anadolu,Beyaz,200-500,Tam güneş,Koruma
+7,Zambakgiller,İlkbahar,Lale,Tulipa gesneriana,Orta Asya,Çok renkli,20-60,Tam güneş,Kusursuz aşk
+8,Zambakgiller,İlkbahar,Anadolu Yaban Lalesi,Tulipa armena,Anadolu,Kırmızı,10-25,Tam güneş,Doğal güzellik
+9,Zambakgiller,İlkbahar,Zambak,Lilium candidum,Doğu Akdeniz,Beyaz,80-120,Yarı gölge,Saflık
+10,Zambakgiller,İlkbahar,Ters Lale,Fritillaria imperialis,İran ve Anadolu,Turuncu,60-100,Tam güneş,Görkem
+11,Zambakgiller,İlkbahar,Çul Çiçeği,Fritillaria meleagris,Avrupa,Mor-beyaz damalı,20-40,Yarı gölge,Nadirlik
+12,Nergisgiller,Kış sonu,Kardelen,Galanthus nivalis,Avrupa ve Anadolu,Beyaz,10-20,Yarı gölge,Umut
+13,Nergisgiller,İlkbahar,Nergis,Narcissus poeticus,Akdeniz,Beyaz-sarı,30-45,Tam güneş,Yeni başlangıçlar
+14,Nergisgiller,Kış,Noel Yıldızı Zambağı,Hippeastrum reticulatum,Güney Amerika,Kırmızı,40-60,Yarı gölge,Gurur
+15,Nergisgiller,Sonbahar,Güzel Bayan Zambağı,Amaryllis belladonna,Güney Afrika,Pembe,40-60,Tam güneş,Beklenmedik güzellik
+16,Nergisgiller,Yaz,Süs Soğanı,Allium giganteum,Orta Asya,Mor,80-120,Tam güneş,Birlik
+17,Süsengiller,İlkbahar,Alman Süseni,Iris germanica,Akdeniz,Mor,60-100,Tam güneş,Bilgelik ve umut
+18,Süsengiller,Yaz,Sarı Bataklık Süseni,Iris pseudacorus,Avrupa ve Anadolu,Sarı,80-150,Tam güneş,Cesaret
+19,Süsengiller,Sonbahar,Safran Çiğdemi,Crocus sativus,Anadolu ve Yunanistan,Mor,10-15,Tam güneş,Değer ve emek
+20,Süsengiller,İlkbahar,İlkbahar Çiğdemi,Crocus vernus,Avrupa Alpleri,Mor-beyaz,8-12,Tam güneş,Gençlik
+21,Süsengiller,Yaz,Glayöl,Gladiolus communis,Akdeniz,Çok renkli,60-150,Tam güneş,Güç ve bütünlük
+22,Süsengiller,İlkbahar,Freesia,Freesia refracta,Güney Afrika,Sarı-beyaz,30-45,Tam güneş,Masumiyet
+23,Papatyagiller,Yaz,Ayçiçeği,Helianthus annuus,Kuzey Amerika,Sarı,150-300,Tam güneş,Bağlılık ve mutluluk
+24,Papatyagiller,Sonbahar,Kasımpatı,Chrysanthemum indicum,Doğu Asya,Çok renkli,40-90,Tam güneş,Uzun ömür
+25,Papatyagiller,Yaz-sonbahar,Yıldız Çiçeği,Dahlia pinnata,Meksika,Çok renkli,30-150,Tam güneş,Zarafet ve değişim
+26,Papatyagiller,Yaz,Kadife Çiçeği,Tagetes erecta,Meksika,Turuncu-sarı,20-90,Tam güneş,Yas ve anma
+27,Papatyagiller,Yaz,Fransız Kadifesi,Tagetes patula,Meksika,Kırmızı-turuncu,15-40,Tam güneş,Şefkat
+28,Papatyagiller,Yaz,Kozmos,Cosmos bipinnatus,Meksika,Pembe-beyaz,60-120,Tam güneş,Uyum
+29,Papatyagiller,Yaz,Zinya,Zinnia elegans,Meksika,Çok renkli,30-100,Tam güneş,Uzak dostları anma
+30,Papatyagiller,Yaz,Ekinezya,Echinacea purpurea,Kuzey Amerika,Mor-pembe,60-120,Tam güneş,Dayanıklılık
+31,Papatyagiller,Sonbahar,Yıldız Çiçeği (Aster),Aster amellus,Avrupa ve Asya,Mor,30-60,Tam güneş,Sabır ve incelik
+32,Papatyagiller,Yaz,Aynısefa,Calendula officinalis,Güney Avrupa,Turuncu-sarı,30-50,Tam güneş,Neşe
+33,Papatyagiller,İlkbahar,Adi Papatya,Bellis perennis,Avrupa,Beyaz,5-15,Tam güneş,Masumiyet
+34,Papatyagiller,Yaz,Alman Papatyası,Matricaria chamomilla,Avrupa ve Batı Asya,Beyaz-sarı,20-50,Tam güneş,Sakinlik
+35,Papatyagiller,Yaz,Sarı Papatya,Rudbeckia hirta,Kuzey Amerika,Sarı-kahve,30-90,Tam güneş,Adalet
+36,Papatyagiller,Yaz,Boya Papatyası,Coreopsis grandiflora,Kuzey Amerika,Sarı,30-60,Tam güneş,Her zaman neşeli
+37,Papatyagiller,Yaz,Battaniye Çiçeği,Gaillardia pulchella,Kuzey ve Güney Amerika,Kırmızı-sarı,20-60,Tam güneş,Dostluk
+38,Papatyagiller,Yaz-kış,Afrika Papatyası,Gazania rigens,Güney Afrika,Turuncu-sarı,15-30,Tam güneş,Zenginlik
+39,Papatyagiller,İlkbahar-sonbahar,Cape Papatyası,Osteospermum ecklonis,Güney Afrika,Mor-beyaz,30-60,Tam güneş,Sadakat
+40,Papatyagiller,Yaz,İspanyol Papatyası,Argyranthemum frutescens,Kanarya Adaları,Beyaz-sarı,40-80,Tam güneş,Neşe
+41,Papatyagiller,Yaz,Civanperçemi,Achillea millefolium,Avrupa ve Anadolu,Beyaz-pembe,30-90,Tam güneş,Şifa ve koruma
+42,Papatyagiller,Yaz,Saman Çiçeği,Xerochrysum bracteatum,Avustralya,Sarı-turuncu,40-90,Tam güneş,Ölümsüzlük
+43,Papatyagiller,Yaz,Enginar Çiçeği,Cynara cardunculus,Akdeniz,Mor,100-150,Tam güneş,Koruma
+44,Papatyagiller,Yaz,Aspir Çiçeği,Carthamus tinctorius,Orta Doğu,Turuncu-sarı,30-90,Tam güneş,Bereket
+45,Papatyagiller,Yaz,İskoç Devedikeni,Onopordum acanthium,Avrupa ve Anadolu,Mor,100-250,Tam güneş,Direniş
+46,Düğünçiçeğigiller,İlkbahar,Düğünçiçeği,Ranunculus asiaticus,Doğu Akdeniz,Çok renkli,20-40,Tam güneş,Çekicilik
+47,Düğünçiçeğigiller,İlkbahar,Anemon,Anemone coronaria,Akdeniz,Çok renkli,15-40,Tam güneş,Beklenti
+48,Düğünçiçeğigiller,Yaz,Hezaren,Delphinium elatum,Avrupa ve Sibirya,Mavi,100-200,Tam güneş,Hafiflik ve şenlik
+49,Düğünçiçeğigiller,Yaz,Kurtboğan,Aconitum napellus,Avrupa dağları,Mor,80-150,Yarı gölge,Şövalyelik ve tehlike
+50,Düğünçiçeğigiller,Yaz,Kara Kimyon Çiçeği,Nigella damascena,Güney Avrupa,Mavi,30-50,Tam güneş,Şaşkınlık içinde aşk
+51,Düğünçiçeğigiller,İlkbahar,Filbahri,Clematis vitalba,Avrupa ve Anadolu,Beyaz,300-1000,Yarı gölge,Zihinsel güzellik
+52,Düğünçiçeğigiller,Kış,Noel Gülü,Helleborus niger,Orta Avrupa,Beyaz,20-30,Gölge,Huzur içinde anma
+53,Düğünçiçeğigiller,İlkbahar,Batak Nergisi,Caltha palustris,Kuzey yarımküre,Sarı,15-40,Yarı gölge,Erken bahar sevinci
+54,Düğünçiçeğigiller,İlkbahar,Su Kandili Çiçeği,Aquilegia vulgaris,Avrupa,Mor-mavi,50-90,Yarı gölge,Aptallık ve sevimlilik
+55,Şakayıkgiller,İlkbahar-yaz,Şakayık,Paeonia officinalis,Güney Avrupa,Pembe-kırmızı,60-100,Tam güneş,Utanç ve zenginlik
+56,Gelincikgiller,İlkbahar-yaz,Gelincik,Papaver rhoeas,Avrupa ve Anadolu,Kırmızı,30-90,Tam güneş,Anma ve uyku
+57,Gelincikgiller,Yaz,Afyon Haşhaşı,Papaver somniferum,Doğu Akdeniz,Mor-beyaz,60-120,Tam güneş,Unutuş
+58,Gelincikgiller,İlkbahar-yaz,İzlanda Gelinciği,Papaver nudicaule,Kuzey Asya,Sarı-turuncu,20-45,Tam güneş,Başarı
+59,Gelincikgiller,İlkbahar,Kaliforniya Gelinciği,Eschscholzia californica,Kuzey Amerika,Turuncu,20-40,Tam güneş,Refah
+60,Gelincikgiller,İlkbahar,Kanlı Kalp Çiçeği,Lamprocapnos spectabilis,Doğu Asya,Pembe-beyaz,60-90,Yarı gölge,Sonsuz aşk
+61,Baklagiller,Yaz,Itırşahi,Lathyrus odoratus,Sicilya,Çok renkli,150-250,Tam güneş,Zevkli anlar
+62,Baklagiller,İlkbahar-yaz,Acı Bakla Çiçeği,Lupinus polyphyllus,Kuzey Amerika,Mavi-mor,60-120,Tam güneş,Hayal gücü
+63,Baklagiller,İlkbahar,Salkım Çiçeği,Wisteria sinensis,Çin,Mor,200-1000,Tam güneş,Sizin için can atıyorum
+64,Baklagiller,İlkbahar,Katırtırnağı,Cytisus scoparius,Batı Avrupa,Sarı,100-250,Tam güneş,Alçakgönüllülük
+65,Baklagiller,İlkbahar,Karaçalı Çiçeği,Ulex europaeus,Batı Avrupa,Sarı,100-200,Tam güneş,Sevginin çeşitliliği
+66,Baklagiller,İlkbahar,Altın Akasya,Acacia pycnantha,Avustralya,Sarı,300-800,Tam güneş,Gizli aşk
+67,Baklagiller,İlkbahar,Kowhai Çiçeği,Sophora tetraptera,Yeni Zelanda,Sarı,300-800,Tam güneş,Yeni Zelanda'nın ruhu
+68,Ebegümecigiller,Yaz,Amber Çiçeği,Hibiscus rosa-sinensis,Doğu Asya,Kırmızı,200-300,Tam güneş,Narin güzellik
+69,Ebegümecigiller,Yaz,Bataklık Ebegümeci,Hibiscus moscheutos,Kuzey Amerika,Pembe-beyaz,100-200,Tam güneş,Kısa süren güzellik
+70,Ebegümecigiller,Yaz,Gülhatmi,Alcea rosea,Batı Asya,Çok renkli,150-250,Tam güneş,Bereket
+71,Ebegümecigiller,Yaz,Ebegümeci,Malva sylvestris,Avrupa ve Anadolu,Mor-pembe,30-100,Tam güneş,Anne sevgisi
+72,Ebegümecigiller,Yaz,Pamuk Çiçeği,Gossypium hirsutum,Orta Amerika,Beyaz-sarı,60-150,Tam güneş,Emek
+73,Ebegümecigiller,Yaz,Bamya Çiçeği,Abelmoschus esculentus,Batı Afrika,Sarı,100-200,Tam güneş,Bolluk
+74,Menekşegiller,İlkbahar,Menekşe,Viola odorata,Avrupa ve Anadolu,Mor,10-15,Yarı gölge,Alçakgönüllü sevgi
+75,Menekşegiller,İlkbahar-sonbahar,Hercai Menekşe,Viola tricolor,Avrupa,Çok renkli,15-25,Tam güneş,Beni düşün
+76,Çuha Çiçeğigiller,İlkbahar,Çuha Çiçeği,Primula vulgaris,Avrupa,Sarı,10-20,Yarı gölge,Gençliğin ilk günleri
+77,Çuha Çiçeğigiller,İlkbahar,Anahtar Çiçeği,Primula veris,Avrupa ve Asya,Sarı,15-25,Yarı gölge,Cennetin anahtarı
+78,Çuha Çiçeğigiller,Kış-ilkbahar,Siklamen,Cyclamen persicum,Doğu Akdeniz,Pembe-mor,15-25,Yarı gölge,Ayrılık ve şefkat
+79,Karanfilgiller,Yaz,Karanfil,Dianthus caryophyllus,Akdeniz,Kırmızı,30-80,Tam güneş,Sevgi ve hayranlık
+80,Karanfilgiller,Yaz,Yosun Karanfili,Dianthus barbatus,Güney Avrupa,Çok renkli,30-60,Tam güneş,Zarafet
+81,Karanfilgiller,Yaz,Cennet Çiçeği,Gypsophila paniculata,Doğu Avrupa,Beyaz,60-120,Tam güneş,Saf kalp
+82,Karanfilgiller,Yaz,Deniz Küpesi,Lobularia maritima,Akdeniz,Beyaz-mor,10-20,Tam güneş,Ötesinde güzellik
+83,Sarmaşıkgiller,Yaz,Kahkaha Çiçeği,Ipomoea purpurea,Orta Amerika,Mor-mavi,200-400,Tam güneş,Geçici sevgi
+84,Sarmaşıkgiller,Yaz gecesi,Ay Çiçeği (Moonflower),Ipomoea alba,Tropikal Amerika,Beyaz,200-400,Tam güneş,Gece güzelliği
+85,Sarmaşıkgiller,Yaz,Su Sümbülü,Eichhornia crassipes,Güney Amerika,Mor,20-40,Tam güneş,Uyum sağlama
+86,Patlıcangiller,Yaz,Petunya,Petunia hybrida,Güney Amerika,Çok renkli,20-40,Tam güneş,Öfkenle huzur bul
+87,Patlıcangiller,Yaz,Melek Borusu,Brugmansia suaveolens,Güney Amerika,Beyaz-sarı,200-400,Yarı gölge,Tehlikeli güzellik
+88,Patlıcangiller,Yaz,Gecesefası,Mirabilis jalapa,Peru,Çok renkli,60-90,Tam güneş,İhtiyat
+89,Aslanağzıgiller,Yaz,Aslanağzı,Antirrhinum majus,Akdeniz,Çok renkli,30-90,Tam güneş,Zarafet ve güç
+90,Sıracaotugiller,Yaz,Yüksükotu,Digitalis purpurea,Batı Avrupa,Mor-pembe,100-180,Yarı gölge,Gizli sevgi
+91,Ballıbabagiller,Yaz,Lavanta,Lavandula angustifolia,Akdeniz,Mor,30-60,Tam güneş,Sadakat ve huzur
+92,Ballıbabagiller,Yaz,Adaçayı Çiçeği,Salvia splendens,Brezilya,Kırmızı,30-60,Tam güneş,Saygı
+93,Ballıbabagiller,Yaz,Biberiye Çiçeği,Rosmarinus officinalis,Akdeniz,Mavi-mor,30-60,Tam güneş,Anımsama
+94,Ballıbabagiller,Yaz,Kekik Çiçeği,Thymus vulgaris,Akdeniz,Pembe-mor,10-30,Tam güneş,Cesaret
+95,Ballıbabagiller,Yaz,Nane Çiçeği,Mentha spicata,Akdeniz,Mor-beyaz,30-60,Tam güneş,Erdem
+96,Ballıbabagiller,Yaz,Fesleğen Çiçeği,Ocimum basilicum,Hindistan,Beyaz-mor,20-40,Tam güneş,İyi dilekler
+97,Orkidegiller,Tüm yıl,Orkide,Phalaenopsis amabilis,Güneydoğu Asya,Beyaz-pembe,30-60,Yarı gölge,Lüks ve güzellik
+98,Orkidegiller,Yaz,Vanilya Orkidesi,Vanilla planifolia,Meksika,Sarı-yeşil,200-1000,Yarı gölge,Nadirlik
+99,Orkidegiller,İlkbahar,Cattleya Orkidesi,Cattleya labiata,Brezilya,Mor,20-30,Yarı gölge,Zarif çekicilik
+100,İtüzümügiller,Yaz,Küpe Çiçeği,Fuchsia magellanica,Güney Amerika,Kırmızı-mor,50-100,Yarı gölge,Zevk
+101,İtüzümügiller,Yaz,Eşek Otu Çiçeği,Oenothera biennis,Kuzey Amerika,Sarı,50-150,Tam güneş,Serbest ruh
+102,İtüzümügiller,Yaz,Işık Çiçeği,Impatiens walleriana,Doğu Afrika,Çok renkli,20-40,Yarı gölge,Sabırsızlık
+103,Sardunyagiller,Yaz,Sardunya,Pelargonium hortorum,Güney Afrika,Kırmızı,30-50,Tam güneş,Gerçek dostluk
+104,Sardunyagiller,Yaz,Sarmaşık Sardunya,Pelargonium peltatum,Güney Afrika,Pembe-kırmızı,60-100,Tam güneş,Gerçek dostluk
+105,Fundagiller,Yaz,Pontus Ormangülü,Rhododendron ponticum,Karadeniz Bölgesi,Mor,100-300,Yarı gölge,Tehlike ve tutku
+106,Fundagiller,İlkbahar,Açelya,Rhododendron simsii,Doğu Asya,Pembe-kırmızı,50-150,Yarı gölge,Ilımlılık
+107,Fundagiller,Yaz-sonbahar,Funda Çiçeği,Calluna vulgaris,Kuzey Avrupa,Mor-pembe,20-50,Tam güneş,Hayranlık
+108,Manolyagiller,İlkbahar,Manolya,Magnolia grandiflora,Kuzey Amerika,Beyaz,600-2500,Tam güneş,Asalet
+109,Nilüfergiller,Yaz,Nilüfer,Nymphaea alba,Avrupa ve Asya,Beyaz,10-15,Tam güneş,Saf kalp
+110,Nilüfergiller,Yaz,Sarı Nilüfer,Nuphar lutea,Avrupa ve Asya,Sarı,10-15,Tam güneş,İçsel güç
+111,Lotusgiller,Yaz,Lotus Çiçeği,Nelumbo nucifera,Asya,Pembe,80-150,Tam güneş,Aydınlanma
+112,Çarkıfelekgiller,Yaz,Çarkıfelek Çiçeği,Passiflora caerulea,Güney Amerika,Mor-beyaz,300-900,Tam güneş,İnanç
+113,Bromelyagiller,Tüm yıl,Guzmania,Guzmania lingulata,Orta Amerika,Kırmızı,30-50,Yarı gölge,Mükemmellik
+114,Kaktüsgiller,Yaz gecesi,Saguaro Kaktüs Çiçeği,Carnegiea gigantea,Kuzey Amerika çölleri,Beyaz,10-13 m (bitki boyu),Tam güneş,Dayanıklılık
+115,Kaktüsgiller,Kış,Noel Kaktüsü Çiçeği,Schlumbergera truncata,Brezilya,Pembe-kırmızı,20-30,Yarı gölge,Doğum ve yenilenme
+116,Kaktüsgiller,Yaz,Çöl Gülü,Adenium obesum,Doğu Afrika,Pembe-kırmızı,50-100,Tam güneş,Tutku ve güzellik
+117,Zakkumgiller,Yaz,Zakkum,Nerium oleander,Akdeniz,Pembe,200-400,Tam güneş,Dikkat - zehirli güzellik
+118,Zakkumgiller,İlkbahar-yaz,Cezayir Menekşesi,Vinca major,Akdeniz,Mavi-mor,15-30,Yarı gölge,Erken dostluk anıları
+119,Zakkumgiller,Tüm yıl,Frangipani,Plumeria rubra,Orta Amerika,Pembe-beyaz,300-800,Tam güneş,Yeni yaşam
+120,Borugiller,Yaz,Jakaranda,Jacaranda mimosifolia,Güney Amerika,Mor,500-1500,Tam güneş,Zenginlik ve bilgelik
+121,Borugiller,Yaz,Trompet Sarmaşığı,Campsis radicans,Kuzey Amerika,Turuncu-kırmızı,300-900,Tam güneş,Şöhret arayışı
+122,Mineçiçeğigiller,Yaz,Mine Çiçeği,Verbena officinalis,Avrupa ve Anadolu,Mor,30-60,Tam güneş,Büyü ve korunma
+123,Mineçiçeğigiller,Yaz,Beştaç,Lantana camara,Orta Amerika,Çok renkli,50-150,Tam güneş,Katılık
+124,Horozibiğigiller,Yaz,Horoz İbiği,Celosia argentea,Tropikal Asya,Kırmızı-sarı,30-90,Tam güneş,Tuhaflık
+125,Horozibiğigiller,Yaz,Sarkık Kadife Çiçeği,Amaranthus caudatus,Güney Amerika,Kırmızı,60-120,Tam güneş,Umutsuz aşk
+126,Horozibiğigiller,Yaz,Kadife Topu,Gomphrena globosa,Orta Amerika,Mor-pembe,20-60,Tam güneş,Değişmez sevgi
+127,Zeytingiller,İlkbahar,Yasemin,Jasminum officinale,Güney Asya,Beyaz,200-400,Tam güneş,Zarafet ve sevimlilik
+128,Zeytingiller,İlkbahar,Yıldız Yasemini,Trachelospermum jasminoides,Doğu Asya,Beyaz,200-500,Tam güneş,Mutlu aşk
+129,Zeytingiller,İlkbahar,Leylak,Syringa vulgaris,Balkanlar,Mor,200-400,Tam güneş,İlk aşk
+130,Kaprifoliyagiller,Yaz,Hanımeli,Lonicera caprifolium,Avrupa ve Anadolu,Sarı-pembe,150-400,Yarı gölge,Bağlılığın tatlılığı
+131,Kaprifoliyagiller,İlkbahar,Kartopu Çiçeği,Viburnum opulus,Avrupa ve Anadolu,Beyaz,150-400,Yarı gölge,Ölüm ötesi bağ
+132,Ortancagiller,Yaz,Ortanca,Hydrangea macrophylla,Doğu Asya,Mavi-pembe,100-200,Yarı gölge,Anlayış ve içtenlik
+133,Kayagülügiller,Yaz,Damkoruğu Çiçeği,Sedum spectabile,Doğu Asya,Pembe,30-50,Tam güneş,Sükunet
+134,Nergisgiller,Yaz,Agapanthus,Agapanthus africanus,Güney Afrika,Mavi,60-100,Tam güneş,Aşk mektubu
+135,Zencefilgiller,Tropikal,Ginger Zambağı,Hedychium coronarium,Güney Asya,Beyaz,150-200,Yarı gölge,Sen tapılacak kadar güzelsin
+136,Zencefilgiller,Tropikal,Meşale Zencefili,Etlingera elatior,Güneydoğu Asya,Kırmızı-pembe,300-500,Yarı gölge,Tutkulu güzellik
+137,Muzgiller,Tropikal,Heliconia,Heliconia rostrata,Orta Amerika,Kırmızı-sarı,100-150,Yarı gölge,Dikkat çekicilik
+138,Strelitziagiller,Tropikal,Cennet Kuşu Çiçeği,Strelitzia reginae,Güney Afrika,Turuncu-mavi,100-150,Tam güneş,Görkem ve özgürlük
+139,Yılansalkımıgiller,Tropikal,Anthurium,Anthurium andraeanum,Orta Amerika,Kırmızı,40-60,Yarı gölge,Konukseverlik
+140,Yılansalkımıgiller,Tropikal,Barış Zambağı,Spathiphyllum wallisii,Orta Amerika,Beyaz,40-70,Gölge,Huzur
+141,Yılansalkımıgiller,Yaz,Kala Zambağı,Zantedeschia aethiopica,Güney Afrika,Beyaz,60-100,Yarı gölge,İhtişamlı güzellik
+142,Proteagiller,Tüm yıl,Protea,Protea cynaroides,Güney Afrika,Pembe,20-30,Tam güneş,Cesaret ve dönüşüm
+143,Proteagiller,İlkbahar,Banksia,Banksia serrata,Avustralya,Sarı-kahve,200-1000,Tam güneş,Dayanıklılık
+144,Proteagiller,İlkbahar,Waratah Çiçeği,Telopea speciosissima,Avustralya,Kırmızı,10-15,Tam güneş,Cesaret
+145,Mersingiller,Yaz,Yeni Zelanda Noel Ağacı Çiçeği,Metrosideros excelsa,Yeni Zelanda,Kırmızı,1000-2000,Tam güneş,Ruhların birliği
+146,Haemodoraceae,İlkbahar,Kanguru Pençesi Çiçeği,Anigozanthos flavidus,Avustralya,Sarı-yeşil,60-100,Tam güneş,Sıra dışılık
+147,Zambakgiller,İlkbahar,Sümbül,Hyacinthus orientalis,Doğu Akdeniz,Mor-mavi,15-30,Tam güneş,Oyun ve neşe
+148,Zambakgiller,İlkbahar,Salkım Sümbülü,Muscari armeniacum,Anadolu ve Kafkasya,Mavi,15-20,Tam güneş,Yanlış anlaşılma
+149,Nergisgiller,İlkbahar,Çoban Kaymağı,Leucojum vernum,Avrupa,Beyaz,15-25,Yarı gölge,Saflık
+150,Sümbülgiller,İlkbahar,Yaban Sümbülü,Scilla siberica,Kafkasya,Mavi,10-20,Yarı gölge,Sadakat
+151,Çiğdemgiller,Sonbahar,Güz Çiğdemi,Colchicum autumnale,Avrupa,Pembe-mor,10-20,Yarı gölge,Anımın sonu
+152,Maydanozgiller,Yaz,Boğa Dikeni Çiçeği,Eryngium maritimum,Avrupa kıyıları,Mavi-gümüş,20-40,Tam güneş,Bağımsızlık
+153,Maydanozgiller,Yaz,Yabani Havuç Çiçeği,Daucus carota,Avrupa ve Anadolu,Beyaz,50-100,Tam güneş,Sığınak
+154,Papatyagiller,Yaz,Deve Dikeni Çiçeği,Cirsium vulgare,Avrupa ve Anadolu,Mor,50-150,Tam güneş,Direnç
+155,Ladengiller,İlkbahar,Laden Çiçeği,Cistus creticus,Akdeniz,Pembe,50-100,Tam güneş,Dayanıklı güzellik
+156,Zambakgiller,İlkbahar,Tilkikuyruğu Zambağı,Eremurus robustus,Orta Asya,Pembe,150-250,Tam güneş,Haşmet
+157,Zambakgiller,Yaz,Kızgın Ateş Çiçeği,Kniphofia uvaria,Güney Afrika,Turuncu-sarı,60-120,Tam güneş,Tutku alevi
+158,Kannagiller,Yaz,Canna Zambağı,Canna indica,Tropikal Amerika,Kırmızı-sarı,100-200,Tam güneş,Sağlam gelecek
+159,Nergisgiller,Yaz,Örümcek Zambağı,Hymenocallis littoralis,Tropikal Amerika,Beyaz,40-60,Tam güneş,Umut
+160,Süsengiller,Yaz,Crocosmia,Crocosmia crocosmiiflora,Güney Afrika,Turuncu-kırmızı,60-100,Tam güneş,Çekicilik
+161,Süsengiller,İlkbahar,Hollanda Süseni,Iris hollandica,Akdeniz kökenli melez,Mavi-sarı,40-60,Tam güneş,Mesaj taşıyıcı
+162,Süsengiller,İlkbahar,Japon Süseni,Iris ensata,Doğu Asya,Mor,60-100,Yarı gölge,Cesur mesaj
+163,Süsengiller,Yaz,Beyaz Glayöl,Gladiolus callianthus,Doğu Afrika,Beyaz-mor,50-80,Tam güneş,Güzellik ve aşk
+164,Nergisgiller,Yaz,Peru Zambağı,Alstroemeria aurea,Güney Amerika,Sarı-turuncu,50-70,Tam güneş,Dostluk ve bağlılık
+165,Papatyagiller,Yaz,Gerbera Papatyası,Gerbera jamesonii,Güney Afrika,Çok renkli,30-50,Tam güneş,Neşe
+166,Nergisgiller,Kış,Clivia Zambağı,Clivia miniata,Güney Afrika,Turuncu,30-50,Yarı gölge,Asalet
+167,Zambakgiller,İlkbahar,İnci Çiçeği,Convallaria majalis,Avrupa ve Asya,Beyaz,15-25,Gölge,Mutluluğun dönüşü
+168,Papatyagiller,İlkbahar,Unutmabeni,Myosotis sylvatica,Avrupa,Mavi,15-30,Yarı gölge,Beni unutma
+169,Turpgiller,Kış-ilkbahar,Şebboy,Matthiola incana,Akdeniz,Çok renkli,30-60,Tam güneş,Sonsuz güzellik
+170,Turpgiller,İlkbahar,Sarı Şebboy,Erysimum cheiri,Güney Avrupa,Sarı-kahve,30-60,Tam güneş,Talihsizlikte sadakat
+171,Turpgiller,Yaz,Latin Çiçeği,Tropaeolum majus,Güney Amerika,Turuncu-sarı,20-30,Tam güneş,Yurtseverlik
+172,Turpgiller,İlkbahar,Altın Çan Çiçeği,Forsythia intermedia,Doğu Asya,Sarı,150-300,Tam güneş,Beklenti
+173,Turpgiller,İlkbahar,Arabis Çiçeği,Arabis caucasica,Kafkasya,Beyaz,10-20,Tam güneş,Sadelik
+174,Taşkıranotugiller,İlkbahar,Şebboyumsu Taşkıran,Aubrieta deltoidea,Akdeniz,Mor,10-15,Tam güneş,Alçakgönüllülük
+175,Sütleğengiller,Kış,Noel Çiçeği,Euphorbia pulcherrima,Orta Amerika,Kırmızı,50-100,Tam güneş,Kutlama ve neşe
+176,Thymelaeaceae,Kış,Kokulu Defne Çiçeği,Daphne odora,Çin,Pembe-beyaz,100-150,Yarı gölge,Ölümsüzlük
+177,Süsengiller,İlkbahar,Çıngırak Çiçeği,Hyacinthoides non-scripta,Batı Avrupa,Mavi,20-50,Yarı gölge,Sabır
+178,Çançiçeğigiller,İlkbahar-yaz,Katedral Çanı,Campanula medium,Güney Avrupa,Mavi-pembe,60-100,Tam güneş,Minnettarlık
+179,Begoniagiller,Yaz,Begonya,Begonia semperflorens,Güney Amerika,Kırmızı-pembe,15-30,Yarı gölge,Uyum
+180,Ballıbabagiller,İlkbahar,İrlanda Çanı,Moluccella laevis,Batı Asya,Yeşil,60-90,Tam güneş,Şans
+181,Plumbaginaceae,Yaz,Deniz Lavantası,Limonium sinuatum,Akdeniz,Mor-sarı,30-60,Tam güneş,Sempati
+182,Çaygiller,Sonbahar,Kamelya,Camellia japonica,Doğu Asya,Kırmızı-pembe,150-600,Yarı gölge,Hayranlık
+183,Papatyagiller,Yaz,Peygamber Çiçeği,Centaurea cyanus,Avrupa,Mavi,40-90,Tam güneş,Zarafet ve incelik
+184,Süsengiller,İlkbahar,Afrika Yıldızı,Ixia hybrida,Güney Afrika,Çok renkli,30-50,Tam güneş,Sonsuzluk
+185,Hodangiller,İlkbahar,Sığır Dili Çiçeği,Borago officinalis,Akdeniz,Mavi,30-60,Tam güneş,Cesaret
+186,Aloegiller,Tüm yıl,Yucca Çiçeği,Yucca filamentosa,Kuzey Amerika,Beyaz,100-200,Tam güneş,Dayanıklılık
+187,Gentianaceae,Yaz,Centiyane Çiçeği,Gentiana acaulis,Avrupa Alpleri,Mavi,5-10,Tam güneş,Adalet
+188,Papatyagiller,Yaz,Edelvays,Leontopodium alpinum,Avrupa Alpleri,Beyaz,10-20,Tam güneş,Cesaret ve asalet
+189,Zambakgiller,Yaz,Kaplan Zambağı,Lilium lancifolium,Doğu Asya,Turuncu-siyah benekli,90-150,Tam güneş,Zenginlik ve gurur
+190,Zambakgiller,Yaz,Altın Işınlı Zambak,Lilium auratum,Japonya,Beyaz-sarı,100-180,Yarı gölge,Zenginlik
+191,Zambakgiller,Yaz,Formosa Zambağı,Lilium formosanum,Tayvan,Beyaz,100-150,Tam güneş,Saflık
+192,Zambakgiller,Yaz,Deniz Soğanı Çiçeği,Urginea maritima,Akdeniz,Beyaz,100-150,Tam güneş,Dayanıklılık
+193,Gülgiller,Yaz,Fransız Gülü,Rosa gallica,Güney Avrupa,Kırmızı-pembe,80-150,Tam güneş,Güzelliğin gücü
+194,Gülgiller,Yaz,Çin Gülü,Rosa chinensis,Çin,Pembe-kırmızı,100-200,Tam güneş,Zarif güzellik
+195,Nergisgiller,İlkbahar,Jonquil,Narcissus jonquilla,Güney Avrupa,Sarı,20-30,Tam güneş,Arzu iadesi
+196,Nergisgiller,İlkbahar,Çoban Yastığı Çiçeği,Narcissus bulbocodium,İber Yarımadası,Sarı,15-20,Tam güneş,Neşe
+197,Papatyagiller,Yaz,Öküzgözü Papatyası,Leucanthemum vulgare,Avrupa,Beyaz-sarı,30-80,Tam güneş,Sabır
+198,Papatyagiller,Sonbahar,Michaelmas Papatyası,Symphyotrichum novi-belgii,Kuzey Amerika,Mor-pembe,60-120,Tam güneş,Elveda demenin güzelliği
+199,Yılansalkımıgiller,Kış-ilkbahar,Flamingo Çiçeği,Anthurium scherzerianum,Orta Amerika,Kırmızı,30-45,Yarı gölge,Konukseverlik
+200,Zambakgiller,İlkbahar,Kral Tacı Zambağı,Fritillaria persica,İran ve Anadolu,Koyu mor,80-100,Tam güneş,Haşmet

@@ -74,6 +74,9 @@ object HazirListeler {
                 HazirListe("18_kuslar.csv", "Kuşlar", 60, true, "Familya, kanat açıklığı ve beslenmeleriyle kuşlar"),
                 HazirListe("19_baliklar.csv", "Balıklar", 50, false, "Su tipi, boy ve beslenmeleriyle balıklar"),
                 HazirListe("20_bitkiler.csv", "Bitkiler", 55, true, "Familya, tip ve kullanımlarıyla bitkiler"),
+                HazirListe("96_cicekler.csv", "Çiçekler", 200, false, "Familya, renk ve anlamlarıyla 200 çiçek"),
+                HazirListe("97_agaclar.csv", "Ağaçlar", 100, false, "Familya, ömür ve kullanım alanlarıyla 100 ağaç"),
+                HazirListe("98_sifali_bitkiler.csv", "Şifalı Bitkiler", 100, false, "Geleneksel kullanım ve etken maddeleriyle 100 bitki"),
                 HazirListe("21_mikroplar_hastaliklar.csv", "Mikroplar ve Hastalıklar", 45, false, "Etken, bulaşma ve belirtileriyle hastalıklar"),
                 HazirListe("15_yiyecekler.csv", "Yiyecekler", 60, false, "Kalori, protein ve lif değerleriyle yiyecekler"),
                 HazirListe("108_turk_yemekleri.csv", "Türk Yemekleri (Tarifli)", 60, false, "15 kategori, 8 bölge; gramajlı malzeme ve adım adım yapılışıyla"),
@@ -101,6 +104,11 @@ object HazirListeler {
                 HazirListe("11_ressamlar.csv", "Ressamlar", 56, false, "Akım ve eserleriyle ressamlar"),
                 HazirListe("12_filozoflar.csv", "Filozoflar", 56, false, "Akım ve eserleriyle filozoflar"),
                 HazirListe("26_filmler.csv", "Filmler", 55, true, "Sinema tarihinin önemli filmleri"),
+                HazirListe("83_festival_filmleri.csv", "Festival ve Sanat Sineması", 50, false, "Cannes'dan Berlin'e ödüllü sanat filmleri"),
+                HazirListe("84_absurd_komedi_filmleri.csv", "Absürd ve Kara Komedi", 51, false, "Monty Python'dan Yeşilçam'a absürd mizah"),
+                HazirListe("85_belgeseller.csv", "Belgeseller", 50, false, "Nanook'tan Kedi'ye belgesel sinema tarihi"),
+                HazirListe("86_muzikal_filmler.csv", "Müzikal Filmler", 51, false, "Yağmur Altında'dan La La Land'e müzikaller"),
+                HazirListe("87_turk_sinemasi.csv", "Türk Sineması", 51, false, "Susuz Yaz'dan Kuru Otlar Üstüne'ye Türk sineması"),
                 HazirListe("27_resimler.csv", "Tablolar", 200, true, "Dünyaca ünlü tablolar"),
                 HazirListe("28_fotograflar.csv", "Fotoğraflar", 40, true, "Tarihe geçen fotoğraflar"),
                 HazirListe("29_heykeller.csv", "Heykeller", 40, true, "Ünlü heykeller ve anıtlar"),
@@ -117,7 +125,12 @@ object HazirListeler {
                 HazirListe("74_komedi_filmleri.csv", "Komedi Filmleri", 50, false, "Yönetmen, IMDb ve başrolleriyle 50 komedi filmi"),
                 HazirListe("75_korku_filmleri.csv", "Korku Filmleri", 50, false, "Yönetmen, IMDb ve başrolleriyle 50 korku filmi"),
                 HazirListe("76_bilim_kurgu_filmleri.csv", "Bilim Kurgu Filmleri", 50, false, "Yönetmen, IMDb ve başrolleriyle 50 bilim kurgu filmi"),
-                HazirListe("77_aksiyon_macera_filmleri.csv", "Aksiyon-Macera Filmleri", 50, false, "Yönetmen, IMDb ve başrolleriyle 50 aksiyon-macera filmi")
+                HazirListe("77_aksiyon_macera_filmleri.csv", "Aksiyon-Macera Filmleri", 50, false, "Yönetmen, IMDb ve başrolleriyle 50 aksiyon-macera filmi"),
+                HazirListe("78_romantik_filmleri.csv", "Romantik Filmler", 50, false, "Yönetmen, IMDb ve başrolleriyle 50 romantik film"),
+                HazirListe("79_savas_filmleri.csv", "Savaş Filmleri", 50, false, "Yönetmen, IMDb ve başrolleriyle 50 savaş filmi"),
+                HazirListe("80_gerilim_suc_filmleri.csv", "Gerilim-Suç Filmleri", 50, false, "Yönetmen, IMDb ve başrolleriyle 50 gerilim-suç filmi"),
+                HazirListe("81_animasyon_filmleri.csv", "Animasyon Filmleri Koleksiyonu", 50, false, "Yönetmen, IMDb ve seslendirmesiyle 50 animasyon filmi"),
+                HazirListe("82_western_filmleri.csv", "Western Filmleri", 50, false, "Yönetmen, IMDb ve başrolleriyle 50 western filmi")
             )
         ),
         HazirListeKategorisi(

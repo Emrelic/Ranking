@@ -1,0 +1,51 @@
+No,Yönetmen,Yıl,Film,Ülke,Alt Tür,Süre (dk),IMDb,Başrol,Neden Önemli
+1,Robert Flaherty,1922,Kuzeyli Nanook,ABD,Etnografik,79,7.6,Allakariallak,İlk uzun metraj belgesel sayılır
+2,Dziga Vertov,1929,Kameralı Adam,SSCB,Deneysel,68,8.3,-,Belgesel dilinin teknik olanaklarını gösterdi
+3,Leni Riefenstahl,1935,İradenin Zaferi,Almanya,Propaganda,114,-,-,Propaganda sinemasının teknik ve etik tartışması
+4,Godfrey Reggio,1982,Koyaanisqatsi,ABD,Deneysel,86,8.2,-,Diyalogsuz görüntü-müzik anlatısı
+5,Claude Lanzmann,1985,Shoah,Fransa,Tarih,566,8.7,-,Dokuz saatlik tanıklık arşivi
+6,Errol Morris,1988,İnce Mavi Çizgi,ABD,Suç,103,8.0,-,Belgeselin bir mahkumu serbest bıraktığı vaka
+7,Michael Moore,2002,Bowling for Columbine,ABD,Politik,120,8.0,Michael Moore,Belgesel Oscar'ı kazanan silah tartışması
+8,Davis Guggenheim,2006,Uygunsuz Gerçek,ABD,Çevre,96,7.4,Al Gore,İklim krizini kitlesel gündeme taşıdı
+9,James Marsh,2008,Man on Wire,İngiltere,Biyografi,94,7.7,Philippe Petit,İkiz Kuleler arası yürüyüşün anlatısı
+10,Louie Psihoyos,2009,The Cove,ABD,Çevre,92,8.4,Ric O'Barry,Gizli kamerayla çevre suçu belgeleme
+11,Asif Kapadia,2010,Senna,İngiltere,Spor,106,8.5,Ayrton Senna,Arşiv görüntüsüyle kurulan biyografi
+12,Asif Kapadia,2015,Amy,İngiltere,Müzik,128,7.8,Amy Winehouse,Belgesel Oscar'ı kazanan portre
+13,Malik Bendjelloul,2012,Searching for Sugar Man,İsveç,Müzik,86,8.2,Sixto Rodriguez,Kayıp müzisyeni bulma yolculuğu
+14,Joshua Oppenheimer,2012,Öldürme Eylemi,Danimarka,Politik,117,8.2,-,Failleri kendi suçlarını canlandırmaya davet etti
+15,Laura Poitras,2014,Citizenfour,ABD,Politik,114,8.0,Edward Snowden,Gözetim tartışmasını gerçek zamanlı belgeledi
+16,Ezra Edelman,2016,O.J.: Made in America,ABD,Suç,467,8.9,-,Belgesel Oscar'ı kazanan sekiz saatlik seri
+17,Bryan Fogel,2017,Icarus,ABD,Spor,121,7.9,-,Doping skandalını ortaya çıkardı
+18,Jimmy Chin,2018,Free Solo,ABD,Spor,100,8.1,Alex Honnold,İpsiz tırmanışı belgeleyen Oscar'lı film
+19,Elizabeth Chai Vasarhelyi,2021,The Rescue,ABD,Kurtarma,107,7.6,-,Tayland mağara kurtarma operasyonu
+20,Alfonso Cuaron,2020,Mucize (Tarikat),Meksika,Toplum,-,-,-,Toplumsal belgeselcilikte yeni yaklaşım
+21,Werner Herzog,2005,Grizzly Man,ABD,Doğa,103,7.8,Timothy Treadwell,İnsan-doğa ilişkisine dair sarsıcı portre
+22,Werner Herzog,2010,Unutulmuş Düşler Mağarası,ABD,Tarih,90,7.4,-,Chauvet mağarası resimlerini 3B belgeledi
+23,Alastair Fothergill,2006,Dünya (Earth),İngiltere,Doğa,99,7.8,-,BBC doğa belgeselciliğinin sinema uyarlaması
+24,David Attenborough,2019,Gezegenimiz,İngiltere,Doğa,-,9.0,David Attenborough,Doğa belgeselciliğinin modern ölçütü
+25,Jacques Perrin,2001,Göçmen Kuşlar,Fransa,Doğa,98,7.9,-,Kuş göçünü havadan çekimlerle anlattı
+26,Luc Jacquet,2005,Penguenlerin Yolculuğu,Fransa,Doğa,80,7.5,-,Belgesel Oscar'ı kazanan doğa filmi
+27,Wim Wenders,1999,Buena Vista Social Club,Almanya,Müzik,105,7.7,Ibrahim Ferrer,Küba müziğini dünyaya yeniden tanıttı
+28,Jonathan Demme,1984,Stop Making Sense,ABD,Müzik,88,8.6,Talking Heads,Konser filminin türü yeniden tanımladı
+29,Michael Wadleigh,1970,Woodstock,ABD,Müzik,184,8.1,-,Bir kuşağın kültürel belgesi
+30,Albert Maysles,1970,Gimme Shelter,ABD,Müzik,91,7.7,Rolling Stones,Altamont olaylarını canlı belgeledi
+31,Steve James,1994,Hoop Dreams,ABD,Spor,170,8.3,-,Beş yıl süren gerçek zamanlı takip
+32,Frederick Wiseman,1967,Titicut Follies,ABD,Toplum,84,7.8,-,Kurumsal gözlem belgeselciliğinin öncüsü
+33,Barbara Kopple,1976,Harlan County USA,ABD,Toplum,103,7.7,-,Grev sürecini içeriden belgeledi
+34,Agnes Varda,2000,Toplayıcılar ve Ben,Fransa,Kişisel,82,7.7,Agnes Varda,Kişisel belgeselin öncü örneklerinden
+35,Ari Folman,2008,Beşir'le Vals,İsrail,Animasyon belgesel,90,8.0,-,Animasyonla belgeselin birleşimi
+36,Kevin Macdonald,2003,Touching the Void,İngiltere,Macera,106,8.0,Joe Simpson,Canlandırmayla anlatılan dağcılık dramı
+37,Morgan Spurlock,2004,Super Size Me,ABD,Toplum,100,7.2,Morgan Spurlock,Kişisel deneyle beslenme eleştirisi
+38,Alex Gibney,2005,Enron,ABD,Ekonomi,110,7.6,-,Kurumsal skandalın anatomisi
+39,Charles Ferguson,2010,Inside Job,ABD,Ekonomi,109,8.2,Matt Damon,2008 krizini Oscar'lı biçimde çözümledi
+40,Rithy Panh,2013,Kayıp Fotoğraf,Kamboçya,Tarih,92,7.3,-,Kil figürlerle soykırım tanıklığı
+41,Sergei Loznitsa,2018,Donbass,Ukrayna,Politik,121,7.0,-,Belgesel ve kurmaca sınırında savaş anlatısı
+42,Waad al-Kateab,2019,Sama'ya,Suriye,Savaş,100,8.4,-,Halep kuşatmasını anne gözünden belgeledi
+43,Feras Fayyad,2017,Son Adamlar (Aleppo),Suriye,Savaş,104,7.7,-,Beyaz Baretliler'in gündelik mücadelesi
+44,Talal Derki,2017,Babamın Vatanı,Suriye,Savaş,99,7.6,-,Radikalleşmeyi aile içinden gözledi
+45,Ceyda Torun,2016,Kedi,Türkiye,Şehir,79,7.8,-,İstanbul'u sokak kedileri üzerinden anlattı
+46,Can Candan,2013,Benim Çocuğum,Türkiye,Toplum,82,8.1,-,Aile anlatısıyla toplumsal tabuyu kırdı
+47,Emin Alper,2019,Kız Kardeşler,Türkiye,Toplum,-,-,-,Anadolu kırsalının belgesel dilli portresi
+48,Süha Arın,1978,Kapadokya,Türkiye,Kültür,-,-,-,Türk belgeselciliğinin öncü isimlerinden
+49,Enis Rıza,1990,Anadolu'nun Kayıp Şarkıları,Türkiye,Kültür,-,-,-,Sözlü kültür kaydının önemli örneği
+50,Reha Erdem,2008,Hayat Var,Türkiye,Toplum,-,-,-,Belgesel estetiğiyle kurmaca sınırında
