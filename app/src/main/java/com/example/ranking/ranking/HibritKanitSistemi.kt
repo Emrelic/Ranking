@@ -49,6 +49,34 @@ object HibritKanitSistemi {
 
     private fun anahtar(a: Long, b: Long) = minOf(a, b) to maxOf(a, b)
 
+    /**
+     * FAZ 1 ÖNBELLEĞİ — davranışı DEĞİŞTİRMEZ, yalnız tekrarı önler.
+     *
+     * Ölçüldü (HibritDarbogazOlcumTest, 2026-09-02): tur üretiminin süresinin
+     * %100'ü faz 1 replay'inde geçiyor (n=350'de 423 ms'in 427'si), faz 2
+     * neredeyse bedava. Oysa faz 1 YALNIZ ilk FAZ1_TUR turun maçlarına bağlı
+     * ve o maçlar turnuva boyunca bir daha değişmiyor — yani her turda aynı
+     * sonuç yeniden hesaplanıyordu. n=200'de 176 tur × 100 ms ≈ 18 saniyenin
+     * tamamı buradan geliyordu (PERFORMANS-OLCUM-RAPOR.md).
+     *
+     * Önbellek tek girdiliktir (aynı anda tek turnuva oynanır) ve anahtar
+     * TAM eşleşmedir: öğe kimlikleri + faz 1 maçlarının kimlikleri birebir
+     * aynıysa sonuç yeniden kullanılır, en küçük farkta yeniden hesaplanır.
+     */
+    private class Faz1Onbellek(
+        val ogeKimlikleri: List<Long>,
+        val faz1MacKimlikleri: List<Long>,
+        val siralama: List<Long>
+    )
+
+    @Volatile
+    private var faz1Onbellek: Faz1Onbellek? = null
+
+    /** Test/teşhis için: önbelleği boşaltır. */
+    fun onbellegiTemizle() {
+        faz1Onbellek = null
+    }
+
     private fun emreSirasi(state: EmreSystemCorrect.EmreState): List<Long> =
         RankingEngine.calculateCorrectEmreResults(state)
             .sortedBy { it.position }.map { it.songId }
@@ -76,36 +104,57 @@ object HibritKanitSistemi {
         val turlar = tamamlanan.groupBy { it.round }
 
         // ---- FAZ 1: Geliştirilmiş İsviçre (kaba yerleşim) ----
-        var state = EmreSystemCorrect.initializeEmreTournament(songs)
-        for (r in 1..FAZ1_TUR) {
-            val turMaclari = turlar[r].orEmpty()
-            if (turMaclari.isEmpty()) {
-                // Bu tur henüz oynanmamış — eşleştirmesi üretilir. Aynı state
-                // aynı eşleştirmeyi verir; replay determinizmi buradan gelir.
-                val pairing = EmreSystemCorrect.createHybridPairingSystem(state)
-                if (!pairing.canContinue || pairing.matches.isEmpty()) break // faz 2'ye geç
-                return HibritDurum(
-                    siralama = emreSirasi(state),
-                    sonrakiMaclar = pairing.matches.map {
-                        it.copy(rankingMethod = METHOD, round = r)
-                    },
-                    sonrakiTur = r,
-                    faz = 1,
-                    bitti = false
+        // Önce önbellek: faz 1 girdisi (öğeler + ilk FAZ1_TUR turun maçları)
+        // değişmediyse aynı sıralama yeniden üretilmez (bkz. Faz1Onbellek)
+        val ogeKimlikleri = songs.map { it.id }
+        val faz1Maclari = tamamlanan.filter { it.round <= FAZ1_TUR }.sortedBy { it.id }
+        val faz1MacKimlikleri = faz1Maclari.map { it.id }
+        val onbellek = faz1Onbellek
+        val onbellekliSira = if (onbellek != null &&
+            onbellek.ogeKimlikleri == ogeKimlikleri &&
+            onbellek.faz1MacKimlikleri == faz1MacKimlikleri
+        ) onbellek.siralama else null
+
+        val faz1Sirasi: List<Long>
+        if (onbellekliSira != null) {
+            faz1Sirasi = onbellekliSira
+        } else {
+            var state = EmreSystemCorrect.initializeEmreTournament(songs)
+            for (r in 1..FAZ1_TUR) {
+                val turMaclari = turlar[r].orEmpty()
+                if (turMaclari.isEmpty()) {
+                    // Bu tur henüz oynanmamış — eşleştirmesi üretilir. Aynı state
+                    // aynı eşleştirmeyi verir; replay determinizmi buradan gelir.
+                    val pairing = EmreSystemCorrect.createHybridPairingSystem(state)
+                    if (!pairing.canContinue || pairing.matches.isEmpty()) break // faz 2'ye geç
+                    return HibritDurum(
+                        siralama = emreSirasi(state),
+                        sonrakiMaclar = pairing.matches.map {
+                            it.copy(rankingMethod = METHOD, round = r)
+                        },
+                        sonrakiTur = r,
+                        faz = 1,
+                        bitti = false
+                    )
+                }
+                // 🔴 Tiebreaker zincirine yalnız O ANA KADARKİ maçlar verilir.
+                // Canlı akışta r. tur işlenirken faz 2 maçları henüz yoktu; replay
+                // hepsini verirse eşitlik bozma farklı sonuçlanıp faz 1'in temel
+                // sıralaması turnuva ortasında sessizce değişebilir.
+                state = RankingEngine.processCorrectEmreResults(
+                    state, turMaclari, byeTakimi(state, turMaclari, songs),
+                    allCompletedMatches = tamamlanan.filter { it.round <= r }
                 )
             }
-            // 🔴 Tiebreaker zincirine yalnız O ANA KADARKİ maçlar verilir.
-            // Canlı akışta r. tur işlenirken faz 2 maçları henüz yoktu; replay
-            // hepsini verirse eşitlik bozma farklı sonuçlanıp faz 1'in temel
-            // sıralaması turnuva ortasında sessizce değişebilir.
-            state = RankingEngine.processCorrectEmreResults(
-                state, turMaclari, byeTakimi(state, turMaclari, songs),
-                allCompletedMatches = tamamlanan.filter { it.round <= r }
-            )
+            faz1Sirasi = emreSirasi(state)
+            // Faz 1 tamamlandıysa (dört tur da oynanmışsa) sonucu sakla
+            if (turlar.keys.count { it in 1..FAZ1_TUR } >= minOf(FAZ1_TUR, turlar.keys.size)) {
+                faz1Onbellek = Faz1Onbellek(ogeKimlikleri, faz1MacKimlikleri, faz1Sirasi)
+            }
         }
 
         // ---- FAZ 2: kanıt turları ----
-        val sira = emreSirasi(state).toMutableList()
+        val sira = faz1Sirasi.toMutableList()
         val n = sira.size
 
         // Kanıt deposu: oynanmış her çift (faz 1 dahil). Mükerrer kayıtta ilk
