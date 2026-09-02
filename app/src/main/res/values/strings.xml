@@ -39,6 +39,8 @@
     <string name="main_menu_footer">Geliştirilmiş İsviçre Sistemi v2.0\nKriterler Sistemi Aktif</string>
     <string name="main_menu_hazir_listeler">Hazır Listeler</string>
     <string name="main_menu_hazir_listeler_desc">%1$d eğitici hazır liste</string>
+    <string name="main_menu_sistem_rehberi">Sistem Rehberi</string>
+    <string name="main_menu_sistem_rehberi_desc">Hangi sistem ne kadar oylamayla sıralıyor</string>
 
     <!-- New Tournament -->
     <string name="new_tournament_title">Yeni Turnuva</string>
@@ -48,6 +50,7 @@
     <string name="new_tournament_select_list">Liste Seçin</string>
     <string name="new_tournament_create_new_list">Yeni Liste Oluştur</string>
     <string name="new_tournament_pick_hazir_list">⭐ Hazır Listelerden Seç</string>
+    <string name="new_tournament_open_rehber">📊 Hangi sistemi seçmeliyim? (ölçüm sonuçları)</string>
     <string name="new_tournament_create_new_criteria">Yeni Kriter Listesi Oluştur</string>
     <string name="new_tournament_name_title">Turnuva Adı</string>
     <string name="new_tournament_name_label">Turnuva adı girin</string>

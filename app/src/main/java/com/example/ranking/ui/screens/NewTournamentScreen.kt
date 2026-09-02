@@ -38,6 +38,7 @@ fun NewTournamentScreen(
     // Sihirbaz kısayolları: süreçten çıkmadan yeni liste / kriter listesi oluşturma
     onNavigateToCreateList: () -> Unit = {},
     onNavigateToHazirListeler: () -> Unit = {},
+    onNavigateToSistemRehberi: () -> Unit = {},
     onNavigateToCreateCriteria: () -> Unit = {},
     // Kısayoldan dönüşte yeni oluşturulan kaydın id'si (otomatik seçim için)
     newlyCreatedListId: Long? = null,
@@ -434,7 +435,8 @@ private fun TournamentNameStep(
 @Composable
 private fun SystemTypeSelectionStep(
     selectedSystemType: String,
-    onSystemTypeSelected: (String) -> Unit
+    onSystemTypeSelected: (String) -> Unit,
+    onRehberiAc: () -> Unit = {}
 ) {
     // ELEME ÜÇLÜSÜ 2026-09-02'de GERİ AÇILDI: eski RankingEngine yolu (grup
     // yapılandırması 93 kadronun 29'unda bracket kuramıyordu — ELEME-DENETIM
@@ -477,8 +479,20 @@ private fun SystemTypeSelectionStep(
             text = stringResource(R.string.new_tournament_system_hint),
             style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
-            modifier = Modifier.padding(bottom = 16.dp)
+            modifier = Modifier.padding(bottom = 8.dp)
         )
+
+        // Kararsız kalan kullanıcı için ölçülmüş karşılaştırma
+        OutlinedButton(
+            onClick = onRehberiAc,
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(bottom = 12.dp)
+        ) {
+            Icon(Icons.Default.CheckCircle, contentDescription = null, modifier = Modifier.size(18.dp))
+            Spacer(modifier = Modifier.width(8.dp))
+            Text(stringResource(R.string.new_tournament_open_rehber))
+        }
 
         LazyColumn(
             modifier = Modifier

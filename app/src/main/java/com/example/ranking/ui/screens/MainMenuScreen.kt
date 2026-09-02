@@ -30,6 +30,7 @@ fun MainMenuScreen(
     onNavigateToAbout: () -> Unit,
     onNavigateToYouTubeAnalysis: () -> Unit = {},
     onNavigateToHazirListeler: () -> Unit = {},
+    onNavigateToSistemRehberi: () -> Unit = {},
     viewModel: MainMenuViewModel = viewModel()
 ) {
     val activeTournamentsCount by viewModel.activeTournamentsCount.collectAsState()
@@ -157,6 +158,24 @@ fun MainMenuScreen(
                     modifier = Modifier.weight(1f),
                     backgroundColor = MaterialTheme.colorScheme.tertiaryContainer
                 )
+            }
+
+            // SİSTEM REHBERİ: hangi sistem ne kadar oylamayla ne doğrulukta
+            // sıralıyor — hepsi ölçülmüş sayılarla (kullanıcı isteği 2026-09-02)
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(16.dp),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                MenuCard(
+                    title = stringResource(R.string.main_menu_sistem_rehberi),
+                    description = stringResource(R.string.main_menu_sistem_rehberi_desc),
+                    icon = Icons.Default.CheckCircle,
+                    onClick = onNavigateToSistemRehberi,
+                    modifier = Modifier.weight(1f),
+                    backgroundColor = MaterialTheme.colorScheme.secondaryContainer
+                )
+
+                Spacer(modifier = Modifier.weight(1f))
             }
         }
         

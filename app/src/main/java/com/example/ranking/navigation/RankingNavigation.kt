@@ -28,8 +28,13 @@ fun RankingNavigation(
                 onNavigateToNewTournament = { navController.navigate("new_tournament_direct") },
                 onNavigateToAbout = { navController.navigate("about") },
                 onNavigateToYouTubeAnalysis = { navController.navigate("youtube_analysis") },
-                onNavigateToHazirListeler = { navController.navigate("hazir_listeler") }
+                onNavigateToHazirListeler = { navController.navigate("hazir_listeler") },
+                onNavigateToSistemRehberi = { navController.navigate("sistem_rehberi") }
             )
+        }
+
+        composable("sistem_rehberi") {
+            SistemRehberiScreen(onNavigateBack = { navController.popBackStack() })
         }
 
         composable("hazir_listeler") {
@@ -112,6 +117,7 @@ fun RankingNavigation(
                 },
                 onNavigateToCreateList = { navController.navigate("wizard_create_list") },
                 onNavigateToHazirListeler = { navController.navigate("wizard_hazir_listeler") },
+                onNavigateToSistemRehberi = { navController.navigate("sistem_rehberi") },
                 onNavigateToCreateCriteria = { navController.navigate("wizard_create_criteria") },
                 newlyCreatedListId = newListId.takeIf { it > 0 },
                 newlyCreatedCriteriaId = newCriteriaId.takeIf { it > 0 },
