@@ -93,7 +93,7 @@ object HazirListeler {
                 HazirListe("11_ressamlar.csv", "Ressamlar", 56, false, "Akım ve eserleriyle ressamlar"),
                 HazirListe("12_filozoflar.csv", "Filozoflar", 56, false, "Akım ve eserleriyle filozoflar"),
                 HazirListe("26_filmler.csv", "Filmler", 55, true, "Sinema tarihinin önemli filmleri"),
-                HazirListe("27_resimler.csv", "Tablolar", 50, true, "Dünyaca ünlü tablolar"),
+                HazirListe("27_resimler.csv", "Tablolar", 200, true, "Dünyaca ünlü tablolar"),
                 HazirListe("28_fotograflar.csv", "Fotoğraflar", 40, true, "Tarihe geçen fotoğraflar"),
                 HazirListe("29_heykeller.csv", "Heykeller", 40, true, "Ünlü heykeller ve anıtlar"),
                 HazirListe("30_yapilar.csv", "Yapılar", 70, true, "Mimari açıdan önemli yapılar"),
@@ -104,7 +104,12 @@ object HazirListeler {
                 HazirListe("36_nobel_edebiyat_odulleri.csv", "Nobel Edebiyat Ödülleri", 51, true, "1975-2025 arası Nobel Edebiyat ödüllü yazarlar"),
                 HazirListe("57_en_iyi_klasik_muzik_eserleri.csv", "En İyi 305 Klasik Müzik Eseri", 305, false, "98 besteciden 305 başyapıt, YouTube Music arama bağlantılı"),
                 HazirListe("68_tv_dizileri.csv", "TV Dizileri", 64, false, "Ülke, yıl ve kanallarıyla dünya ve Türkiye dizileri"),
-                HazirListe("69_animasyon_filmleri.csv", "Animasyon Filmleri", 68, false, "Stüdyo, yönetmen ve tekniğiyle animasyon sineması")
+                HazirListe("69_animasyon_filmleri.csv", "Animasyon Filmleri", 68, false, "Stüdyo, yönetmen ve tekniğiyle animasyon sineması"),
+                HazirListe("73_dram_filmleri.csv", "Dram Filmleri", 50, false, "Yönetmen, IMDb ve başrolleriyle 50 dram filmi"),
+                HazirListe("74_komedi_filmleri.csv", "Komedi Filmleri", 50, false, "Yönetmen, IMDb ve başrolleriyle 50 komedi filmi"),
+                HazirListe("75_korku_filmleri.csv", "Korku Filmleri", 50, false, "Yönetmen, IMDb ve başrolleriyle 50 korku filmi"),
+                HazirListe("76_bilim_kurgu_filmleri.csv", "Bilim Kurgu Filmleri", 50, false, "Yönetmen, IMDb ve başrolleriyle 50 bilim kurgu filmi"),
+                HazirListe("77_aksiyon_macera_filmleri.csv", "Aksiyon-Macera Filmleri", 50, false, "Yönetmen, IMDb ve başrolleriyle 50 aksiyon-macera filmi")
             )
         ),
         HazirListeKategorisi(

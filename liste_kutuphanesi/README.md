@@ -64,7 +64,7 @@ olarak tanır (`SayisalSutunSiralamaTest`).
 | 24 | 24_kumandanlar.csv | 50 | No, Yaşadığı Yıllar, Ülke/Devlet, **Kumandan**, Ünlü Zaferi, Askeri Alanı, Önemli Özelliği, Rütbe/Ünvanı, Katıldığı Önemli Savaşlar, Görsel 🖼 |
 | 25 | 25_devlet_adamlari.csv | 50 | No, Yaşadığı Yıllar, Ülke, **Devlet Adamı**, Görevi, Dönem, Başlıca İcraatı, Bağlı Olduğu Yönetim/Partisi, En Bilinen İlkesi/Sözü, Görsel 🖼 |
 | 26 | 26_filmler.csv | 55 | No, Yıl, Yönetmen, **Film**, Ülke, Tür, Süre (dk), Önemi, IMDb, Başrol, Görsel 🖼 |
-| 27 | 27_resimler.csv | 50 | No, Ressam, Yıl, **Tablo**, Akım, Bulunduğu Müze, Teknik, Konusu, İlginç Bilgi, Görsel 🖼 |
+| 27 | 27_resimler.csv | 200 | No, Ressam, Yıl, **Tablo**, Akım, Bulunduğu Müze, Teknik, Konusu, İlginç Bilgi, Görsel 🖼 |
 | 28 | 28_fotograflar.csv | 40 | No, Fotoğrafçı, Yıl, **Fotoğraf**, Konu/Olay, Önemi, Çekim Yeri, Renk, Görsel 🖼 |
 | 29 | 29_heykeller.csv | 40 | No, Heykeltıraş, Yıl, **Heykel**, Ülke/Şehir, Malzeme, Yükseklik (m), Dönem, İlginç Bilgi, Görsel 🖼 |
 | 30 | 30_yapilar.csv | 70 | No, Yapım Yılı, Şehir, **Yapı**, Ülke, Mimar, Mimari Üslup, Kullanım Amacı, Yükseklik/Ölçü, UNESCO Mirası, İlginç Bilgi, Görsel 🖼 |
@@ -103,9 +103,14 @@ olarak tanır (`SayisalSutunSiralamaTest`).
 | 70 | 70_teknoloji_sirketleri.csv | 59 | No, Ülke, Kuruluş Yılı, **Şirket**, Kurucular, Ana Faaliyet Alanı, Merkez, Öne Çıkan Ürünü |
 | 71 | 71_icatlar_ve_mucitleri.csv | 58 | No, Alan, Yıl, **İcat**, Mucit, Ülke, Kullanım Alanı, Etkisi |
 | 72 | 72_uzay_gorevleri.csv | 58 | No, Ajans, Fırlatma Yılı, **Görev**, Ülke, Görev Tipi, Hedef, Öne Çıkan Başarısı |
+| 73 | 73_dram_filmleri.csv | 50 | No, Yönetmen, Yıl, **Film**, Ülke, Alt Tür, Süre (dk), IMDb, Başrol, Neden Önemli |
+| 74 | 74_komedi_filmleri.csv | 50 | No, Yönetmen, Yıl, **Film**, Ülke, Alt Tür, Süre (dk), IMDb, Başrol, Neden Önemli |
+| 75 | 75_korku_filmleri.csv | 50 | No, Yönetmen, Yıl, **Film**, Ülke, Alt Tür, Süre (dk), IMDb, Başrol, Neden Önemli |
+| 76 | 76_bilim_kurgu_filmleri.csv | 50 | No, Yönetmen, Yıl, **Film**, Ülke, Alt Tür, Süre (dk), IMDb, Başrol, Neden Önemli |
+| 77 | 77_aksiyon_macera_filmleri.csv | 50 | No, Yönetmen, Yıl, **Film**, Ülke, Alt Tür, Süre (dk), IMDb, Başrol, Neden Önemli |
 | 88 | 88_araba_modelleri.csv | 213 | No, Marka, Üretim Yılları, **Model**, Ülke, Segment, Gövde Tipi, Motor Tipi, Toplam Satış (milyon), Neden Ünlü |
 
-Toplam **66 liste**, **4194 öğe** — bunların **946 tanesi görselli** (🖼 işaretli listeler).
+Toplam **71 liste**, **4594 öğe** — bunların **1096 tanesi görselli** (🖼 işaretli listeler).
 
 ## Senkron Kuralı ve Bekçi Testi
 
