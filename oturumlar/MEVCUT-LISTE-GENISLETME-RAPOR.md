@@ -51,8 +51,8 @@ Doğrulama koşumunda `ui/screens/RankingScreen.kt:123-126` içinde bir syntax h
 
 ## Test sonuçları
 1. **İlk koşum** (kilit, ~5 dk): `HazirListelerIcerikBekcisiTest` + `HazirListelerSenkronTest` birlikte — **İçerik Bekçisi'nin 6 testi de YEŞİL** (16 testten 2'si FAILED, ikisi de Senkron'un sayı-tutarlılık testleriydi çünkü o an `HazirListeler.kt`/README henüz güncellenmemişti).
-2. Sayıları güncelledikten sonra **ikinci koşum** `RankingScreen.kt` hatası yüzünden derleme aşamasında düştü (benim değişikliklerimle ilgisiz) — kilidi hemen bıraktım.
-3. **Doğrulanamadı**: Güncellenmiş sayılarla Senkron testinin tam yeşile döndüğünü — RankingScreen.kt düzelince tekrar koşup teyit edeceğim.
+2. Sayıları güncelledikten sonra **ikinci koşum** `RankingScreen.kt` hatası yüzünden derleme aşamasında düştü (benim değişikliklerimle ilgisiz) — kilidi hemen bıraktım, koordinatöre bildirdim.
+3. Koordinatör `RankingScreen.kt`'yi düzeltti (İlk N modu metnindeki kaçış dizisi hatasıymış). **Üçüncü koşum (son doğrulama): `BUILD SUCCESSFUL`** — `HazirListelerIcerikBekcisiTest` + `HazirListelerSenkronTest` tam yeşil, hiçbir test FAILED değil. Genişletilen 5 liste dörtlü senkronu artık tam doğrulanmış durumda.
 
 ## Veri dürüstlüğü özeti
 - IMDb/keşif yılı/yükseklik gibi alanlarda F1-F2'deki disiplin sürdürüldü: emin olduğum ~%60-70 dolu, geri kalanı `-`.
@@ -62,5 +62,5 @@ Doğrulama koşumunda `ui/screens/RankingScreen.kt:123-126` içinde bir syntax h
 ## Sayısal özet
 - 5 liste genişletildi, toplam +95 öğe (65+65+60+60+65 = 315, önceki 220'den)
 - Yeni sütun: 1 (Ovalar → Yüzölçümü, tamamı `-`)
-- İçerik Bekçisi'nin 6 testi: tam yeşil (ilk koşumda doğrulandı)
-- Senkron testi: sayı güncellemesi sonrası RankingScreen.kt hatası nedeniyle yeniden koşulamadı — **teyit bekliyor**
+- İçerik Bekçisi'nin 6 testi: tam yeşil (doğrulandı)
+- Senkron testi: RankingScreen.kt düzeltmesinden sonraki son koşumda tam yeşil (**BUILD SUCCESSFUL**) — teyit edildi
