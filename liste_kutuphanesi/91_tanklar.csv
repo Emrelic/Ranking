@@ -1,0 +1,31 @@
+No,Ülke,Hizmete Giriş,Model,Üretici,Sınıf/Tip,Kalibre veya Ana Silah,Üretim Adedi,Öne Çıkan Özelliği
+1,İngiltere,1916,Mark I,Foster & Co,Ağır tank,57 mm,150,Tarihin ilk muharebe tankı
+2,Fransa,1918,Renault FT,Renault,Hafif tank,37 mm,3.700,Dönen kuleli modern tank düzeninin atası
+3,SSCB,1940,T-34,Harkov,Orta tank,76 mm,84.000,Eğimli zırh anlayışıyla tank tasarımını değiştirdi
+4,Almanya,1937,Panzer III,Daimler-Benz,Orta tank,50 mm,5.774,Blitzkrieg doktrininin ana aracı
+5,Almanya,1942,Tiger I,Henschel,Ağır tank,88 mm,1.347,Kalın zırhı ve topuyla dönemin en korkulanı
+6,Almanya,1943,Panther,MAN,Orta tank,75 mm,6.000,T-34'e yanıt olarak tasarlandı
+7,ABD,1942,M4 Sherman,Chrysler,Orta tank,75 mm,49.234,Müttefiklerin sayı üstünlüğünü sağlayan tank
+8,SSCB,1944,IS-2,Chelyabinsk,Ağır tank,122 mm,3.854,Sovyet ağır tank hattının zirvesi
+9,ABD,1980,M1 Abrams,General Dynamics,Ana muharebe tankı,120 mm,10.000,Gaz türbini motoruyla öne çıkan modern tank
+10,Almanya,1979,Leopard 2,KMW,Ana muharebe tankı,120 mm,3.600,Avrupa'nın en yaygın modern tankı
+11,SSCB,1973,T-72,Uralvagonzavod,Ana muharebe tankı,125 mm,25.000,En çok ihraç edilen modern tanklardan
+12,Rusya,1993,T-90,Uralvagonzavod,Ana muharebe tankı,125 mm,-,T-72 hattının modernize sürümü
+13,İngiltere,1998,Challenger 2,BAE Systems,Ana muharebe tankı,120 mm,446,Yivli topuyla ayrışan modern tank
+14,Fransa,1992,Leclerc,Nexter,Ana muharebe tankı,120 mm,862,Otomatik doldurucu kullanan Batı tankı
+15,İsrail,1979,Merkava,IMI,Ana muharebe tankı,120 mm,2.000,"Motoru önde, mürettebat korumasına öncelik veren tasarım"
+16,Türkiye,2017,Altay,BMC/Otokar,Ana muharebe tankı,120 mm,-,Türkiye'nin milli ana muharebe tankı
+17,SSCB,1961,T-62,Uralvagonzavod,Ana muharebe tankı,115 mm,22.700,Yivsiz top kullanan ilk seri tank
+18,SSCB,1958,T-55,Omsk,Ana muharebe tankı,100 mm,100.000,Tarihin en çok üretilen tankı
+19,ABD,1960,M60 Patton,Chrysler,Ana muharebe tankı,105 mm,15.000,Soğuk Savaş boyunca NATO'nun temel tankı
+20,Japonya,1990,Type 90,Mitsubishi,Ana muharebe tankı,120 mm,341,Japonya'nın modern zırhlı hattı
+21,Güney Kore,2014,K2 Black Panther,Hyundai Rotem,Ana muharebe tankı,120 mm,-,Aktif süspansiyonlu modern tank
+22,Çin,1999,Type 99,Norinco,Ana muharebe tankı,125 mm,1.200,Çin'in en gelişmiş tank hattı
+23,İtalya,1995,C1 Ariete,Iveco-Oto Melara,Ana muharebe tankı,120 mm,200,İtalya'nın kendi tasarımı modern tankı
+24,İsveç,1967,Stridsvagn 103,Bofors,Kulesiz tank,105 mm,290,Kulesiz tasarımıyla eşsiz bir deneme
+25,SSCB,1967,BMP-1,Kurgan,Zırhlı muharebe aracı,73 mm,20.000,Piyade muharebe aracı kavramını başlattı
+26,ABD,1981,M2 Bradley,BAE Systems,Zırhlı muharebe aracı,25 mm,6.720,Piyade taşıma ve ateş desteğini birleştirdi
+27,Almanya,1971,Marder,Rheinmetall,Zırhlı muharebe aracı,20 mm,2.136,Batı'nın ilk modern piyade muharebe aracı
+28,Türkiye,2009,Kirpi,BMC,Mayına dayanıklı araç,-,-,Mayın korumalı araçta Türk üretimi
+29,Türkiye,2003,Otokar Cobra,Otokar,Zırhlı araç,-,-,Türkiye'nin ihraç edilen zırhlı taktik aracı
+30,İngiltere,1944,Centurion,Vickers,Ana muharebe tankı,105 mm,4.423,Savaş sonrası tank tasarımının temeli

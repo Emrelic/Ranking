@@ -28,6 +28,13 @@ object HazirListeler {
             listOf(
                 HazirListe("01_osmanli_padisahlari.csv", "Osmanlı Padişahları", 36, false, "Tahta çıkış ve saltanat süreleriyle 36 padişah"),
                 HazirListe("22_imparatorluklar.csv", "İmparatorluklar", 52, false, "Kuruluş, başkent ve sınırlarıyla imparatorluklar"),
+                HazirListe("89_tabancalar.csv", "Tabancalar", 30, false, "Luger'den Canik'e; üretici, kalibre ve tarihsel önemiyle"),
+                HazirListe("90_tufekler.csv", "Tüfekler", 30, false, "Mauser'den MPT-76'ya piyade tüfekleri"),
+                HazirListe("91_tanklar.csv", "Tanklar ve Zırhlı Araçlar", 30, false, "Mark I'den Altay'a zırhlı araç tarihi"),
+                HazirListe("92_savas_ucaklari.csv", "Savaş ve Sivil Uçaklar", 50, false, "Spitfire'dan KAAN'a; avcı, bombardıman, nakliye ve İHA'lar"),
+                HazirListe("93_savas_gemileri.csv", "Savaş Gemileri", 30, false, "Dreadnought'tan TCG Anadolu'ya deniz platformları"),
+                HazirListe("94_helikopterler.csv", "Helikopterler", 30, false, "İlk seri helikopterden T129 ATAK'a"),
+                HazirListe("95_toplar.csv", "Toplar ve Topçu Sistemleri", 30, false, "Şahi Topu'ndan Fırtına'ya topçu tarihi"),
                 HazirListe("23_savaslar.csv", "Savaşlar", 55, false, "Taraflar ve sonuçlarıyla önemli savaşlar"),
                 HazirListe("24_kumandanlar.csv", "Kumandanlar", 50, true, "Ünlü zaferleriyle askeri komutanlar"),
                 HazirListe("25_devlet_adamlari.csv", "Devlet Adamları", 50, true, "Görev ve icraatlarıyla devlet adamları"),
@@ -127,6 +134,20 @@ object HazirListeler {
                 HazirListe("67_bilgisayar_oyunlari.csv", "Bilgisayar Oyunları", 61, false, "Çıkış yılı, geliştirici ve platformlarıyla oyunlar"),
                 HazirListe("70_teknoloji_sirketleri.csv", "Teknoloji Şirketleri", 59, false, "Kuruluş yılı, kurucu ve ürünleriyle şirketler"),
                 HazirListe("71_icatlar_ve_mucitleri.csv", "İcatlar ve Mucitleri", 58, false, "Matbaadan CRISPR'a yıl, mucit ve etkileriyle icatlar")
+            )
+        ),
+        HazirListeKategorisi(
+            "Türkiye Panoraması",
+            listOf(
+                HazirListe("99_turk_sarkicilari.csv", "Türk Şarkıcıları", 85, false, "Tarz, doğum yılı ve ünlü eserleriyle şarkıcılar"),
+                HazirListe("100_turk_sinema_sanatcilari.csv", "Türk Sinema Sanatçıları", 81, false, "Alan, doğum yılı ve öne çıkan rolleriyle sinema sanatçıları"),
+                HazirListe("101_turk_ressamlari.csv", "Türk Ressamları", 60, false, "Akım, doğum yılı ve öne çıkan eserleriyle ressamlar"),
+                HazirListe("102_turk_yonetmenleri.csv", "Türk Yönetmenleri", 74, false, "Tür, doğum yılı ve öne çıkan filmleriyle yönetmenler"),
+                HazirListe("103_turk_bestekarlari.csv", "Türk Bestekârları", 50, false, "Klasik, TSM ve THM türlerinden doğum yılı ve ünlü eserleriyle bestekârlar"),
+                HazirListe("104_turk_futbolculari.csv", "Türk Futbolcuları", 50, false, "Mevki, doğum yılı ve kulüpleriyle futbolcular"),
+                HazirListe("105_turk_bilim_insanlari.csv", "Türk Bilim İnsanları", 55, false, "Alan, doğum yılı ve öne çıkan katkılarıyla bilim insanları"),
+                HazirListe("106_turk_siyasetcileri.csv", "Türk Siyasetçileri", 72, false, "Görev, parti ve dönemleriyle siyasetçiler (nesnel künye)"),
+                HazirListe("107_turk_devlet_adamlari.csv", "Türk Devlet Adamları (Tarihsel)", 52, false, "Görev, yaşadığı yıllar ve icraatlarıyla tarihsel devlet adamları")
             )
         )
     )

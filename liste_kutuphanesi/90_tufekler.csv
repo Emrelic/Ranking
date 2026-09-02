@@ -1,0 +1,31 @@
+No,Ülke,Hizmete Giriş,Model,Üretici,Sınıf/Tip,Kalibre veya Ana Silah,Üretim Adedi,Öne Çıkan Özelliği
+1,Almanya,1898,Mauser 98,Mauser,Sürgülü tüfek,7.92x57 mm,15.000.000,Sürgü mekanizmasının ölçütü sayılır
+2,ABD,1936,M1 Garand,Springfield,Yarı otomatik,30-06,6.250.000,İlk yaygın yarı otomatik piyade tüfeği
+3,SSCB,1947,AK-47,İzhevsk,Otomatik,7.62x39 mm,75.000.000,Dünyanın en çok üretilen piyade tüfeği
+4,ABD,1964,M16,Colt,Otomatik,5.56x45 mm,8.000.000,Küçük kalibreli yüksek hızlı mermi çağını açtı
+5,Belçika,1953,FN FAL,FN Herstal,Otomatik,7.62x51 mm,2.000.000,Batı dünyasının serbest dünya tüfeği lakabı
+6,Almanya,1959,H&K G3,H&K,Otomatik,7.62x51 mm,7.800.000,Gecikmeli geri tepme sistemiyle bilinir
+7,SSCB,1974,AK-74,İzhevsk,Otomatik,5.45x39 mm,5.000.000,Sovyetlerin küçük kalibreye geçiş modeli
+8,Avusturya,1977,Steyr AUG,Steyr,Bullpup otomatik,5.56x45 mm,-,Bullpup tasarımı yaygınlaştıran model
+9,İsrail,1972,Galil,IMI,Otomatik,5.56x45 mm,-,AK mekanizmasının İsrail yorumu
+10,İngiltere,1985,SA80 (L85),RSAF,Bullpup otomatik,5.56x45 mm,350.000,İngiliz ordusunun standart tüfeği
+11,Fransa,1978,FAMAS,MAS,Bullpup otomatik,5.56x45 mm,400.000,Yüksek atış hızıyla bilinen Fransız tüfeği
+12,İsviçre,1990,SIG SG 550,SIG,Otomatik,5.56x45 mm,-,Hassasiyetiyle öne çıkan İsviçre tüfeği
+13,ABD,1993,M4 Karabina,Colt,Otomatik,5.56x45 mm,-,M16'nın kısaltılmış ve yaygınlaşmış türevi
+14,Türkiye,2014,MPT-76,MKE,Otomatik,7.62x51 mm,-,Türkiye'nin milli piyade tüfeği
+15,Türkiye,2019,MPT-55,MKE,Otomatik,5.56x45 mm,-,MPT ailesinin hafif kalibreli üyesi
+16,Almanya,1996,H&K G36,H&K,Otomatik,5.56x45 mm,-,Polimer ağırlıklı modern tasarım
+17,ABD,1892,Winchester Model 1892,Winchester,Kolçaklı,.44-40,1.000.000,Amerikan Batısının sivil tüfeği
+18,İngiltere,1895,Lee-Enfield,RSAF Enfield,Sürgülü tüfek,.303 British,17.000.000,En uzun hizmet veren sürgülü askeri tüfek
+19,SSCB,1891,Mosin-Nagant,Tula/İzhevsk,Sürgülü tüfek,7.62x54 mm,37.000.000,İki dünya savaşında da kullanıldı
+20,Almanya,1943,StG 44,Haenel,Otomatik,7.92x33 mm,425.000,İlk seri üretim saldırı tüfeği sayılır
+21,ABD,1918,Browning BAR,Colt,Otomatik tüfek,30-06,-,Manga düzeyinde otomatik ateş desteği
+22,SSCB,1963,SVD Dragunov,İzhevsk,Nişancı tüfeği,7.62x54 mm,-,Sovyet keskin nişancı doktrininin simgesi
+23,ABD,1962,M14,Springfield,Otomatik,7.62x51 mm,1.380.000,Garand'ın şarjörlü halefi
+24,Finlandiya,1962,Valmet RK 62,Valmet,Otomatik,7.62x39 mm,-,"AK'nın Finlandiya yorumu, yüksek işçilik"
+25,Çin,1956,Type 56,Norinco,Otomatik,7.62x39 mm,10.000.000,AK-47'nin en çok üretilen türevi
+26,İsviçre,1957,SIG SG 510,SIG,Otomatik,7.5x55 mm,-,İsviçre ordusunun uzun soluklu tüfeği
+27,ABD,1897,Winchester Model 1897,Winchester,Pompalı,12 kalibre,1.000.000,Siperlerde kullanılan ilk savaş pompalısı
+28,ABD,1950,Remington 870,Remington,Pompalı,12 kalibre,11.000.000,Dünyanın en çok üretilen pompalı tüfeği
+29,Türkiye,2005,Sarsılmaz SAR 109T,Sarsılmaz,Yarı otomatik,9x19 mm,-,Türk savunma sanayiinin ihracat ürünü
+30,Barrett,1982,Barrett M82,Barrett (ABD),Anti-materyal,.50 BMG,-,Uzun menzilli materyal hedefleri için tasarlandı

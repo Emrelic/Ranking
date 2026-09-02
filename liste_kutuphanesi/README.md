@@ -110,8 +110,24 @@ olarak tanır (`SayisalSutunSiralamaTest`).
 | 77 | 77_aksiyon_macera_filmleri.csv | 50 | No, Yönetmen, Yıl, **Film**, Ülke, Alt Tür, Süre (dk), IMDb, Başrol, Neden Önemli |
 | 88 | 88_araba_modelleri.csv | 213 | No, Marka, Üretim Yılları, **Model**, Ülke, Segment, Gövde Tipi, Motor Tipi, Toplam Satış (milyon), Neden Ünlü |
 | 108 | 108_turk_yemekleri.csv | 60 | No, Kategori, Bölge, **Yemek**, Pişirme Süresi (dk), Zorluk, Porsiyon, Malzemeler, Yapılışı, Görsel 🖼 |
+| 99 | 99_turk_sarkicilari.csv | 85 | No, Tarz, Doğum Yılı, **Şarkıcı**, Doğum Yeri, Ünlü Şarkısı/Albümü, Aktif Dönem, İlginç Bilgi |
+| 100 | 100_turk_sinema_sanatcilari.csv | 81 | No, Alan, Doğum Yılı, **Sanatçı**, Doğum Yeri, Öne Çıkan Filmi/Rolü, Aktif Dönem, İlginç Bilgi |
+| 101 | 101_turk_ressamlari.csv | 60 | No, Akım, Doğum Yılı, **Ressam**, Doğum Yeri, Öne Çıkan Eseri, Dönem, İlginç Bilgi |
+| 102 | 102_turk_yonetmenleri.csv | 74 | No, Tür/Tarz, Doğum Yılı, **Yönetmen**, Doğum Yeri, Öne Çıkan Filmi, Dönem, İlginç Bilgi |
+| 103 | 103_turk_bestekarlari.csv | 50 | No, Tür, Doğum Yılı, **Bestekâr**, Doğum Yeri, Ünlü Eseri, Dönem, İlginç Bilgi |
+| 104 | 104_turk_futbolculari.csv | 50 | No, Mevki, Doğum Yılı, **Futbolcu**, Doğum Yeri, Kulüpler, Milli Maç Sayısı, İlginç Bilgi |
+| 105 | 105_turk_bilim_insanlari.csv | 55 | No, Alan, Doğum Yılı, **Bilim İnsanı**, Doğum Yeri, Öne Çıkan Katkısı/Buluşu, Dönem, İlginç Bilgi |
+| 106 | 106_turk_siyasetcileri.csv | 72 | No, Görev, Doğum Yılı, **Siyasetçi**, Doğum Yeri, Parti, Dönem, Künye |
+| 107 | 107_turk_devlet_adamlari.csv | 52 | No, Görevi, Yaşadığı Yıllar, **Devlet Adamı**, Doğum Yeri, Öne Çıkan İcraatı, Dönem, İlginç Bilgi |
+| 89 | 89_tabancalar.csv | 30 | No, Ülke, Hizmete Giriş, **Model**, Üretici, Sınıf/Tip, Kalibre veya Ana Silah, Üretim Adedi, Öne Çıkan Özelliği |
+| 90 | 90_tufekler.csv | 30 | No, Ülke, Hizmete Giriş, **Model**, Üretici, Sınıf/Tip, Kalibre veya Ana Silah, Üretim Adedi, Öne Çıkan Özelliği |
+| 91 | 91_tanklar.csv | 30 | No, Ülke, Hizmete Giriş, **Model**, Üretici, Sınıf/Tip, Kalibre veya Ana Silah, Üretim Adedi, Öne Çıkan Özelliği |
+| 92 | 92_savas_ucaklari.csv | 50 | No, Ülke, Hizmete Giriş, **Model**, Üretici, Sınıf/Tip, Kalibre veya Ana Silah, Üretim Adedi, Öne Çıkan Özelliği |
+| 93 | 93_savas_gemileri.csv | 30 | No, Ülke, Hizmete Giriş, **Model**, Üretici, Sınıf/Tip, Kalibre veya Ana Silah, Üretim Adedi, Öne Çıkan Özelliği |
+| 94 | 94_helikopterler.csv | 30 | No, Ülke, Hizmete Giriş, **Model**, Üretici, Sınıf/Tip, Kalibre veya Ana Silah, Üretim Adedi, Öne Çıkan Özelliği |
+| 95 | 95_toplar.csv | 30 | No, Ülke, Hizmete Giriş, **Model**, Üretici, Sınıf/Tip, Kalibre veya Ana Silah, Üretim Adedi, Öne Çıkan Özelliği |
 
-Toplam **72 liste**, **4654 öğe** — bunların **1096 tanesi görselli** (🖼 işaretli listeler).
+Toplam **88 liste**, **5463 öğe** — bunların **1096 tanesi görselli** (🖼 işaretli listeler).
 
 ## Senkron Kuralı ve Bekçi Testi
 

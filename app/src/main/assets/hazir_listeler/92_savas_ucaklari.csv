@@ -1,0 +1,51 @@
+No,Ülke,Hizmete Giriş,Model,Üretici,Sınıf/Tip,Kalibre veya Ana Silah,Üretim Adedi,Öne Çıkan Özelliği
+1,ABD,1935,B-17 Flying Fortress,Boeing,Bombardıman,-,12.731,Gündüz bombardıman doktrininin simgesi
+2,İngiltere,1938,Spitfire,Supermarine,Avcı,-,20.351,Britanya Muharebesi'nin simge uçağı
+3,Almanya,1937,Messerschmitt Bf 109,Messerschmitt,Avcı,-,33.984,En çok üretilen avcı uçağı
+4,ABD,1940,P-51 Mustang,North American,Avcı,-,15.586,Uzun menzilli refakat avcısı
+5,SSCB,1942,Il-2 Şturmovik,İlyuşin,Taarruz,-,36.183,En çok üretilen askeri uçak
+6,Japonya,1940,A6M Zero,Mitsubishi,Avcı,-,10.939,Manevra kabiliyetiyle ünlü Pasifik avcısı
+7,ABD,1944,B-29 Superfortress,Boeing,Bombardıman,-,3.970,Basınçlı kabinli ilk seri bombardıman
+8,Almanya,1944,Me 262,Messerschmitt,Jet avcı,-,1.430,Muharebeye giren ilk jet avcı uçağı
+9,ABD,1954,B-52 Stratofortress,Boeing,Stratejik bombardıman,-,744,70 yılı aşkın hizmet süresiyle rekor sahibi
+10,SSCB,1949,MiG-15,Mikoyan,Jet avcı,-,18.000,Kore Savaşı'nda jet çağını başlattı
+11,SSCB,1959,MiG-21,Mikoyan,Jet avcı,-,11.496,En çok üretilen süpersonik uçak
+12,ABD,1958,F-4 Phantom II,McDonnell,Jet avcı,-,5.195,Çok rollü avcı kavramını yaygınlaştırdı
+13,ABD,1974,F-16 Fighting Falcon,General Dynamics,Jet avcı,-,4.600,Fly-by-wire ile manevra sınırlarını genişletti
+14,ABD,1972,F-15 Eagle,McDonnell Douglas,Jet avcı,-,1.500,Hava üstünlüğü avcısının ölçütü
+15,ABD,1970,F-14 Tomcat,Grumman,Jet avcı,-,712,Değişken kanat açılı donanma avcısı
+16,ABD,1978,F/A-18 Hornet,McDonnell Douglas,Jet avcı,-,1.480,Donanma çok rollü avcı hattı
+17,ABD,1981,F-117 Nighthawk,Lockheed,Radara yakalanmaz,-,64,İlk operasyonel radara yakalanmaz uçak
+18,ABD,1997,F-22 Raptor,Lockheed Martin,Jet avcı,-,195,Beşinci nesil avcı kavramının ilk örneği
+19,ABD,2006,F-35 Lightning II,Lockheed Martin,Jet avcı,-,1.000,Ortak üretimli çok uluslu program
+20,SSCB,1985,Su-27,Sukhoi,Jet avcı,-,680,Uzun menzilli Sovyet hava üstünlüğü avcısı
+21,Rusya,2020,Su-57,Sukhoi,Jet avcı,-,-,Rusya'nın beşinci nesil avcı programı
+22,SSCB,1981,MiG-29,Mikoyan,Jet avcı,-,1.600,Yakın hava muharebesi odaklı tasarım
+23,SSCB,1970,MiG-25,Mikoyan,Önleyici,-,1.190,Hız rekorlarıyla bilinen yüksek irtifa uçağı
+24,Fransa,2001,Rafale,Dassault,Jet avcı,-,250,Fransa'nın çok rollü avcı programı
+25,Avrupa,2003,Eurofighter Typhoon,Airbus/BAE,Jet avcı,-,600,Dört ülkenin ortak avcı projesi
+26,İsveç,1997,JAS 39 Gripen,Saab,Jet avcı,-,280,Düşük işletme maliyetiyle öne çıkan avcı
+27,İngiltere,1969,Harrier,Hawker Siddeley,Dikey iniş-kalkış,-,824,Dikey iniş kalkış yapabilen ilk operasyonel avcı
+28,ABD,1972,A-10 Thunderbolt II,Fairchild,Yakın hava desteği,30 mm,716,Zırhlı hedeflere karşı yakın destek uçağı
+29,SSCB,1975,Su-25,Sukhoi,Yakın hava desteği,30 mm,1.320,A-10'un Sovyet muadili
+30,ABD,1989,B-2 Spirit,Northrop,Stratejik bombardıman,-,21,Uçan kanat tasarımlı radara yakalanmaz bombardıman
+31,SSCB,1987,Tu-160,Tupolev,Stratejik bombardıman,-,36,En büyük ve en ağır süpersonik bombardıman
+32,ABD,1955,U-2,Lockheed,Keşif,-,104,Yüksek irtifa keşif uçağı
+33,ABD,1966,SR-71 Blackbird,Lockheed,Keşif,-,32,En hızlı hava soluyan uçak rekoru
+34,ABD,1954,C-130 Hercules,Lockheed,Nakliye,-,2.500,Askeri nakliyenin en uzun soluklu platformu
+35,ABD,1968,C-5 Galaxy,Lockheed,Nakliye,-,131,Stratejik ağır nakliye uçağı
+36,Ukrayna,1988,An-225 Mriya,Antonov,Nakliye,-,1,"Tarihin en ağır uçağı, tek örnek üretildi"
+37,Türkiye,2023,KAAN,TUSAŞ,Jet avcı,-,-,Türkiye'nin milli muharip uçak programı
+38,Türkiye,2018,Hürkuş,TUSAŞ,Eğitim,-,-,Türkiye'nin yerli eğitim uçağı
+39,Türkiye,2014,Bayraktar TB2,Baykar,İHA,-,500,İhracat başarısıyla tanınan silahlı İHA
+40,Türkiye,2022,Bayraktar Akıncı,Baykar,İHA,-,-,Yüksek irtifa uzun havada kalışlı Türk İHA'sı
+41,ABD,1995,MQ-1 Predator,General Atomics,İHA,-,360,Silahlı İHA çağını başlatan platform
+42,ABD,2007,MQ-9 Reaper,General Atomics,İHA,-,-,Predator'ün ağır silahlı halefi
+43,SSCB,1968,Tu-144,Tupolev,Süpersonik yolcu,-,16,İlk uçan süpersonik yolcu uçağı
+44,Fransa/İngiltere,1976,Concorde,Aerospatiale/BAC,Süpersonik yolcu,-,20,Ticari süpersonik uçuşun simgesi
+45,ABD,1970,Boeing 747,Boeing,Yolcu,-,1.574,Geniş gövdeli jumbo jet çağını açtı
+46,Avrupa,2007,Airbus A380,Airbus,Yolcu,-,251,Tarihin en büyük yolcu uçağı
+47,ABD,1936,DC-3,Douglas,Yolcu/Nakliye,-,16.079,Sivil havacılığı kârlı hale getiren uçak
+48,ABD,1967,Boeing 737,Boeing,Yolcu,-,11.000,En çok üretilen ticari jet ailesi
+49,Almanya,1935,Ju 87 Stuka,Junkers,Dalış bombardımanı,-,6.500,Dalış bombardıman taktiğinin simgesi
+50,İngiltere,1941,Avro Lancaster,Avro,Bombardıman,-,7.377,İngiliz gece bombardıman kampanyasının aracı
