@@ -7,9 +7,12 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.CheckCircle
+import androidx.compose.material.icons.filled.Clear
 import androidx.compose.material.icons.filled.Info
+import androidx.compose.material.icons.filled.Search
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
@@ -29,6 +32,11 @@ fun HazirListelerScreen(
     viewModel: HazirListelerViewModel = viewModel()
 ) {
     val importState by viewModel.importState.collectAsState()
+
+    // ARAMA (2026-09-02): kütüphane 100+ listeye çıkınca kategori kategori
+    // kaydırarak liste bulmak imkânsız hale geldi. Arama; liste adında,
+    // açıklamada ve kategori adında geçen kelimeyi süzer.
+    var aramaMetni by rememberSaveable { mutableStateOf("") }
 
     // İçe aktarma sonucu dialoglarını yönet
     when (val state = importState) {
@@ -114,7 +122,52 @@ fun HazirListelerScreen(
                 }
             }
 
-            HazirListeler.kategoriler.forEach { kategori ->
+            item(key = "arama") {
+                OutlinedTextField(
+                    value = aramaMetni,
+                    onValueChange = { aramaMetni = it },
+                    modifier = Modifier.fillMaxWidth(),
+                    singleLine = true,
+                    label = { Text("Liste ara") },
+                    placeholder = { Text("ör. film, bitki, Türk, matematik") },
+                    leadingIcon = { Icon(Icons.Default.Search, contentDescription = null) },
+                    trailingIcon = {
+                        if (aramaMetni.isNotEmpty()) {
+                            IconButton(onClick = { aramaMetni = "" }) {
+                                Icon(Icons.Default.Clear, contentDescription = "Temizle")
+                            }
+                        }
+                    }
+                )
+            }
+
+            val sorgu = aramaMetni.trim()
+            val suzulmus = if (sorgu.isEmpty()) HazirListeler.kategoriler
+            else HazirListeler.kategoriler.mapNotNull { kategori ->
+                val kategoriEsliyor = kategori.ad.contains(sorgu, ignoreCase = true)
+                val eslesenler = if (kategoriEsliyor) kategori.liste
+                else kategori.liste.filter {
+                    it.ad.contains(sorgu, ignoreCase = true) ||
+                        it.aciklama.contains(sorgu, ignoreCase = true) ||
+                        it.dosya.contains(sorgu, ignoreCase = true)
+                }
+                if (eslesenler.isEmpty()) null else kategori.copy(liste = eslesenler)
+            }
+
+            if (sorgu.isNotEmpty()) {
+                item(key = "sonuc_sayisi") {
+                    val bulunan = suzulmus.sumOf { it.liste.size }
+                    Text(
+                        text = if (bulunan == 0) "Eşleşen liste yok"
+                        else "$bulunan liste bulundu",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.padding(vertical = 4.dp)
+                    )
+                }
+            }
+
+            suzulmus.forEach { kategori ->
                 item(key = "kat_${kategori.ad}") {
                     Text(
                         text = kategori.ad,

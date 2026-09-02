@@ -240,6 +240,45 @@ object EmreSiralamaSistemi {
         return kanitli * 100 / (sira.size - 1)
     }
 
+
+    /**
+     * İLK N MODU — kısmi sıralama kesinliği (2026-09-02).
+     *
+     * Kullanıcıların çoğu tam sıralama istemez: "en sevdiğim 10 şarkı" yeter.
+     * Tam sıralama 100 öğede 605 oy isterken ilk 10'un KESİNLEŞMESİ çok daha
+     * erken gerçekleşir. Bu fonksiyon "ilk N kesinleşti mi" sorusunu cevaplar.
+     *
+     * İlk N kesinleşmiştir ancak ve ancak:
+     *  ① İlk N'in kendi iç sırası tamamen bilinir (her komşuluk kanıtlı) VE
+     *  ② N. sıradaki öğenin, dışarıda kalan HER öğeden üstünlüğü bilinir.
+     * İkisi de sağlanınca kalan oylar ilk N'i değiştiremez.
+     *
+     * @return kesinleşen ön ek uzunluğu (0 = hiçbir sıra kesin değil)
+     */
+    fun kesinlesenOnEkUzunlugu(songs: List<Song>, completedMatches: List<Match>): Int {
+        if (songs.size < 2) return songs.size
+        val agac = Agac(songs)
+        agac.kur(
+            completedMatches.filter { it.isCompleted }
+                .sortedWith(compareBy({ it.round }, { it.id }))
+        )
+        val sira = agac.siralama()
+        var n = 0
+        while (n < sira.size) {
+            // n. öğe (0 tabanlı) bir öncekiyle kanıtlı komşu olmalı
+            if (n > 0 && !agac.biliniyor(sira[n - 1], sira[n])) break
+            // ve kalan HER öğeden üstün olduğu bilinmeli
+            val kalanlaraUstun = (n + 1 until sira.size).all { j -> agac.alt[sira[n]].get(sira[j]) }
+            if (!kalanlaraUstun) break
+            n++
+        }
+        return n
+    }
+
+    /** İlk N kesinleşti mi (UI kısayolu). */
+    fun ilkNKesinlestiMi(songs: List<Song>, completedMatches: List<Match>, n: Int): Boolean =
+        kesinlesenOnEkUzunlugu(songs, completedMatches) >= n
+
     /**
      * Final sonuçları. Turnuva bitmeden çağrılırsa (erken durum) ağacın o
      * ana kadarki bilgisine göre en iyi tahmini sıralamayı verir.

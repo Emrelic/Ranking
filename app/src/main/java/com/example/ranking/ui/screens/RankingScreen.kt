@@ -118,10 +118,20 @@ fun RankingScreen(
                     )
                 } else if (uiState.kesinlikYuzde != null) {
                     // HIBRIT / EMRE_SIRALAMA: motor replay'inden gelen ölçü
+                    val ilkN = uiState.kesinlesenIlkN ?: 0
+                    // İLK N MODU: kesinleşen ön ek varsa kullanıcıya söylenir —
+                    // "en iyi 10" arayan biri turnuvanın tamamını oynamak zorunda
+                    // değil (ölçüldü: 100 öğede tam sıralama 605 oy, ilk 10'un
+                    // kesinleşmesi çok daha erken)
+                    val ilkNSatiri = if (ilkN >= 3) {
+                        "\n\nİLK " + ilkN + " SIRA KESİNLEŞTİ: bu sıralar artık " +
+                            "değişmez; kalan oylar yalnız aşağısını netleştirir. " +
+                            "En iyi " + ilkN + " listesi arıyorsanız şimdi bitirebilirsiniz."
+                    } else ""
                     Text(
                         """
                         SIRALAMA KESKİNLİĞİ: %${uiState.kesinlikYuzde}
-                        (komşu sıraların bu kadarı kanıtlı)
+                        (komşu sıraların bu kadarı kanıtlı)$ilkNSatiri
 
                         Şimdi bitirirseniz sıralama, o ana kadarki kanıtların kurduğu en iyi tahmindir. Devam ederseniz sistem yalnız belirsiz kalan çiftleri sorar ve %100'e ulaşınca kendiliğinden biter.
                         """.trimIndent()

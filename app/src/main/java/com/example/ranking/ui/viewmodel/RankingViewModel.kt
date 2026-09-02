@@ -75,6 +75,10 @@ class RankingViewModel(application: Application) : AndroidViewModel(application)
         // HIBRIT/EMRE_SIRALAMA erken bitirme dialogu: komşulukların yüzde
         // kaçı kanıtlı (her tur başında motor replay'inden güncellenir)
         val kesinlikYuzde: Int? = null,
+        // İLK N MODU: sıralamanın baştan kaç öğesi KESİNLEŞTİ (kalan oylar
+        // onu değiştiremez). Kullanıcı "ilk 10 bana yeter" diyerek erken
+        // bitirebilsin diye BİTİR dialogunda gösterilir.
+        val kesinlesenIlkN: Int? = null,
         // Sonuçlar dialogu: tamamlanmış maçlar + hangileri düzenlenebilir
         val macSonuclari: List<MacSonucSatiri> = emptyList()
     )
@@ -456,14 +460,17 @@ class RankingViewModel(application: Application) : AndroidViewModel(application)
             // Tur kapandı: sonraki turun eşleşmeleri bu sonuçlara dayanır
             undoYigini.clear()
             val kayitliMaclar = createMatchesForTournament(yeniMaclar)
-            val keskinlik = withContext(Dispatchers.Default) {
-                EmreSiralamaSistemi.kesinlikYuzdesi(songs, allMatches.filter { it.isCompleted })
+            val tamamlananlar = allMatches.filter { it.isCompleted }
+            val (keskinlik, ilkN) = withContext(Dispatchers.Default) {
+                EmreSiralamaSistemi.kesinlikYuzdesi(songs, tamamlananlar) to
+                    EmreSiralamaSistemi.kesinlesenOnEkUzunlugu(songs, tamamlananlar)
             }
             _uiState.value = _uiState.value.copy(
                 currentRound = yeniMaclar.first().round,
                 matchingsList = kayitliMaclar.sortedBy { it.matchNumber },
                 canUndo = false,
-                kesinlikYuzde = keskinlik
+                kesinlikYuzde = keskinlik,
+                kesinlesenIlkN = ilkN
             )
             loadNextMatch()
         } catch (e: Exception) {
