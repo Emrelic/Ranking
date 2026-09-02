@@ -1,36 +1,51 @@
-No,Tür,Çap (km),Gök Cismi,Yörüngesinde Olduğu,Keşif Yılı,Bilinen Uydu Sayısı,Güneş'e Ortalama Uzaklık (milyon km),Kâşifi
-1,Yıldız,1392700,Güneş,-,Antik çağ,-,0,-
-2,Gezegen,4879,Merkür,Güneş,Antik çağ,0,57.9,-
-3,Gezegen,12104,Venüs,Güneş,Antik çağ,0,108.2,-
-4,Gezegen,12742,Dünya,Güneş,-,1,149.6,-
-5,Gezegen,6779,Mars,Güneş,Antik çağ,2,227.9,-
-6,Gezegen,139820,Jüpiter,Güneş,Antik çağ,95,778.5,-
-7,Gezegen,116460,Satürn,Güneş,Antik çağ,146,1434,-
-8,Gezegen,50724,Uranüs,Güneş,1781,28,2871,William Herschel
-9,Gezegen,49244,Neptün,Güneş,1846,16,4495,Johann Galle
-10,Uydu,3475,Ay,Dünya,Antik çağ,-,149.6,-
-11,Cüce gezegen,940,Ceres,Güneş,1801,0,414,Giuseppe Piazzi
-12,Cüce gezegen,2377,Plüton,Güneş,1930,5,5906,Clyde Tombaugh
-13,Cüce gezegen,2326,Eris,Güneş,2005,1,10120,Michael Brown
-14,Cüce gezegen,1544,Haumea,Güneş,2004,2,6452,Michael Brown
-15,Cüce gezegen,1430,Makemake,Güneş,2005,1,6850,Michael Brown
-16,Uydu,3643,Io,Jüpiter,1610,-,778.5,Galileo Galilei
-17,Uydu,3122,Europa,Jüpiter,1610,-,778.5,Galileo Galilei
-18,Uydu,5268,Ganymede,Jüpiter,1610,-,778.5,Galileo Galilei
-19,Uydu,4821,Callisto,Jüpiter,1610,-,778.5,Galileo Galilei
-20,Uydu,5150,Titan,Satürn,1655,-,1434,Christiaan Huygens
-21,Uydu,1527,Rhea,Satürn,1672,-,1434,Giovanni Cassini
-22,Uydu,1469,Iapetus,Satürn,1671,-,1434,Giovanni Cassini
-23,Uydu,1123,Dione,Satürn,1684,-,1434,Giovanni Cassini
-24,Uydu,1062,Tethys,Satürn,1684,-,1434,Giovanni Cassini
-25,Uydu,504,Enceladus,Satürn,1789,-,1434,William Herschel
-26,Uydu,396,Mimas,Satürn,1789,-,1434,William Herschel
-27,Uydu,471,Miranda,Uranüs,1948,-,2871,Gerard Kuiper
-28,Uydu,1158,Ariel,Uranüs,1851,-,2871,William Lassell
-29,Uydu,1169,Umbriel,Uranüs,1851,-,2871,William Lassell
-30,Uydu,1578,Titania,Uranüs,1787,-,2871,William Herschel
-31,Uydu,1523,Oberon,Uranüs,1787,-,2871,William Herschel
-32,Uydu,2707,Triton,Neptün,1846,-,4495,William Lassell
-33,Uydu,1212,Charon,Plüton,1978,-,5906,James Christy
-34,Uydu,22,Phobos,Mars,1877,-,227.9,Asaph Hall
-35,Uydu,12,Deimos,Mars,1877,-,227.9,Asaph Hall
+No,Tür,Çap (km),Gök Cismi,Yörüngesinde Olduğu,Keşif Yılı,Bilinen Uydu Sayısı,Güneş'e Ortalama Uzaklık (milyon km),Kâşifi,Görsel
+1,Yıldız,1392700,Güneş,-,Antik çağ,-,0,-,https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/The_Sun_in_white_light.jpg/330px-The_Sun_in_white_light.jpg
+2,Gezegen,4879,Merkür,Güneş,Antik çağ,0,57.9,-,https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Mercury_in_true_color.jpg/330px-Mercury_in_true_color.jpg
+3,Gezegen,12104,Venüs,Güneş,Antik çağ,0,108.2,-,https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Venus_from_Mariner_10.jpg/330px-Venus_from_Mariner_10.jpg
+4,Gezegen,12742,Dünya,Güneş,-,1,149.6,-,https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Meteosat-12-fci-march-equinox-2025-noon.jpg/330px-Meteosat-12-fci-march-equinox-2025-noon.jpg
+5,Gezegen,6779,Mars,Güneş,Antik çağ,2,227.9,-,https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png/330px-Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png
+6,Gezegen,139820,Jüpiter,Güneş,Antik çağ,95,778.5,-,https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Jupiter_OPAL_2024.png/330px-Jupiter_OPAL_2024.png
+7,Gezegen,116460,Satürn,Güneş,Antik çağ,146,1434,-,https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Saturn_global_view_from_Cassini%2C_rings_open_Better_Colour.png/330px-Saturn_global_view_from_Cassini%2C_rings_open_Better_Colour.png
+8,Gezegen,50724,Uranüs,Güneş,1781,28,2871,William Herschel,https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Uranus_Voyager2_color_calibrated.png/330px-Uranus_Voyager2_color_calibrated.png
+9,Gezegen,49244,Neptün,Güneş,1846,16,4495,Johann Galle,https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Neptune_Voyager2_color_calibrated.png/330px-Neptune_Voyager2_color_calibrated.png
+10,Uydu,3475,Ay,Dünya,Antik çağ,-,149.6,-,https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/FullMoon2010.jpg/330px-FullMoon2010.jpg
+11,Cüce gezegen,940,Ceres,Güneş,1801,0,414,Giuseppe Piazzi,https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Ceres_-_RC3_-_Haulani_Crater_%2822381131691%29_%28cropped%29.jpg/330px-Ceres_-_RC3_-_Haulani_Crater_%2822381131691%29_%28cropped%29.jpg
+12,Cüce gezegen,2377,Plüton,Güneş,1930,5,5906,Clyde Tombaugh,https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Pluto_in_True_Color_-_High-Res.png/330px-Pluto_in_True_Color_-_High-Res.png
+13,Cüce gezegen,2326,Eris,Güneş,2005,1,10120,Michael Brown,https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Eris_and_moon_Dysnomia_JWST_NIRCam.jpg/330px-Eris_and_moon_Dysnomia_JWST_NIRCam.jpg
+14,Cüce gezegen,1544,Haumea,Güneş,2004,2,6452,Michael Brown,https://upload.wikimedia.org/wikipedia/commons/2/2b/Haumea_Hubble.png
+15,Cüce gezegen,1430,Makemake,Güneş,2005,1,6850,Michael Brown,https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Makemake_and_its_moon.jpg/330px-Makemake_and_its_moon.jpg
+16,Uydu,3643,Io,Jüpiter,1610,-,778.5,Galileo Galilei,https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Io_highest_resolution_true_color.jpg/330px-Io_highest_resolution_true_color.jpg
+17,Uydu,3122,Europa,Jüpiter,1610,-,778.5,Galileo Galilei,https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Europa_-_Perijove_45_%28cropped%29.png/330px-Europa_-_Perijove_45_%28cropped%29.png
+18,Uydu,5268,Ganymede,Jüpiter,1610,-,778.5,Galileo Galilei,https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Ganymede_-_Perijove_34_Composite.png/330px-Ganymede_-_Perijove_34_Composite.png
+19,Uydu,4821,Callisto,Jüpiter,1610,-,778.5,Galileo Galilei,https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Callisto_VGR2_C2060635_OGB.png/330px-Callisto_VGR2_C2060635_OGB.png
+20,Uydu,5150,Titan,Satürn,1655,-,1434,Christiaan Huygens,https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Titan_in_true_color_by_Kevin_M._Gill.jpg/330px-Titan_in_true_color_by_Kevin_M._Gill.jpg
+21,Uydu,1527,Rhea,Satürn,1672,-,1434,Giovanni Cassini,https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/PIA07763_Rhea_full_globe5.jpg/330px-PIA07763_Rhea_full_globe5.jpg
+22,Uydu,1469,Iapetus,Satürn,1671,-,1434,Giovanni Cassini,https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Iapetus_trailing_natural_color.jpg/330px-Iapetus_trailing_natural_color.jpg
+23,Uydu,1123,Dione,Satürn,1684,-,1434,Giovanni Cassini,https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Dione_in_natural_light.jpg/330px-Dione_in_natural_light.jpg
+24,Uydu,1062,Tethys,Satürn,1684,-,1434,Giovanni Cassini,https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Global_view_of_Tethys_from_Cassini.jpg/330px-Global_view_of_Tethys_from_Cassini.jpg
+25,Uydu,504,Enceladus,Satürn,1789,-,1434,William Herschel,https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/PIA17202_-_Approaching_Enceladus.jpg/330px-PIA17202_-_Approaching_Enceladus.jpg
+26,Uydu,396,Mimas,Satürn,1789,-,1434,William Herschel,https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Mimas_Masked.jpg/330px-Mimas_Masked.jpg
+27,Uydu,471,Miranda,Uranüs,1948,-,2871,Gerard Kuiper,https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Miranda_mosaic_in_color_-_Voyager_2.png/330px-Miranda_mosaic_in_color_-_Voyager_2.png
+28,Uydu,1158,Ariel,Uranüs,1851,-,2871,William Lassell,https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Ariel_in_monochrome.jpg/330px-Ariel_in_monochrome.jpg
+29,Uydu,1169,Umbriel,Uranüs,1851,-,2871,William Lassell,https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/PIA00040_Umbrielx2.47.jpg/330px-PIA00040_Umbrielx2.47.jpg
+30,Uydu,1578,Titania,Uranüs,1787,-,2871,William Herschel,https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Titania_VGR2_C2684315.png/330px-Titania_VGR2_C2684315.png
+31,Uydu,1523,Oberon,Uranüs,1787,-,2871,William Herschel,https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Oberon_in_true_color_by_Kevin_M._Gill.jpg/330px-Oberon_in_true_color_by_Kevin_M._Gill.jpg
+32,Uydu,2707,Triton,Neptün,1846,-,4495,William Lassell,https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Triton-usgs23-with-frame.jpg/330px-Triton-usgs23-with-frame.jpg
+33,Uydu,1212,Charon,Plüton,1978,-,5906,James Christy,https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Charon_in_True_Color_-_High-Res.png/330px-Charon_in_True_Color_-_High-Res.png
+34,Uydu,22,Phobos,Mars,1877,-,227.9,Asaph Hall,https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Phobos_colour_2008.jpg/330px-Phobos_colour_2008.jpg
+35,Uydu,12,Deimos,Mars,1877,-,227.9,Asaph Hall,https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/NASA-Deimos-MarsMoon-20090221.jpg/330px-NASA-Deimos-MarsMoon-20090221.jpg
+36,Asteroit,525,Vesta,Güneş,1807,-,353,Heinrich Wilhelm Olbers,https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Vesta_in_natural_color.jpg/330px-Vesta_in_natural_color.jpg
+37,Asteroit,511,Pallas,Güneş,1802,-,414,Heinrich Wilhelm Olbers,https://upload.wikimedia.org/wikipedia/commons/d/d4/Potw1749a_Pallas_crop.png
+38,Asteroit,433,Hygiea,Güneş,1849,-,470,Annibale de Gasparis,https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/SPHERE_image_of_Hygiea.jpg/330px-SPHERE_image_of_Hygiea.jpg
+39,Cüce Gezegen Adayı,906-1025,Sedna,Güneş,2003,-,75698,Michael Brown/Chad Trujillo/David Rabinowitz,https://upload.wikimedia.org/wikipedia/commons/0/02/Sedna_PRC2004-14d.jpg
+40,Cüce Gezegen Adayı,1098,Quaoar,Güneş,2002,1,6537,Chad Trujillo/Michael Brown,https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Quaoar_as_taken_by_NIRCam.png/330px-Quaoar_as_taken_by_NIRCam.png
+41,Cüce Gezegen Adayı,910,Orcus,Güneş,2004,1,5860,Michael Brown/Chad Trujillo/David Rabinowitz,https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Orcus-Vanth_orbit.gif/330px-Orcus-Vanth_orbit.gif
+42,Cüce Gezegen Adayı,1230,Gonggong,Güneş,2007,1,10007,Megan Schwamb/Michael Brown/David Rabinowitz,https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Xiangliu_orbiting_225088_Gonggong_%282010%2C_cropped%29.jpg/330px-Xiangliu_orbiting_225088_Gonggong_%282010%2C_cropped%29.jpg
+43,Uydu,267,Hyperion,Satürn,1848,-,1434,W.C. Bond/G.P. Bond/William Lassell,https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Hyperion_true.jpg/330px-Hyperion_true.jpg
+44,Uydu,86,Prometheus,Satürn,1980,-,1434,Stewart Collins (Voyager 1),https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Prometheus_12-26-09b.jpg/330px-Prometheus_12-26-09b.jpg
+45,Uydu,80,Pandora,Satürn,1980,-,1434,Stewart Collins (Voyager 1),https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/PIA21055_-_Pandora_Up_Close.jpg/330px-PIA21055_-_Pandora_Up_Close.jpg
+46,Uydu,167,Amalthea,Jüpiter,1892,-,778,E. E. Barnard,https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Amalthea_PIA02532.png/330px-Amalthea_PIA02532.png
+47,Uydu,140,Himalia,Jüpiter,1904,-,778,Charles D. Perrine,https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Himalia.png/330px-Himalia.png
+48,Uydu,340,Nereid,Neptün,1949,-,4495,Gerard P. Kuiper,https://upload.wikimedia.org/wikipedia/commons/b/b0/Nereid-Voyager2.jpg
+49,Uydu,400,Proteus,Neptün,1989,-,4495,Stephen P. Synnott (Voyager 2),https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Proteus_%28Voyager_2%29.jpg/330px-Proteus_%28Voyager_2%29.jpg
+50,Uydu,194,Larissa,Neptün,1981,-,4495,Reitsema/Hubbard/Lebofsky/Tholen,https://upload.wikimedia.org/wikipedia/commons/5/5b/Larissa_1.jpg

@@ -1,0 +1,35 @@
+No,Araştırmacısı,Yılı,Deney,Yürütüldüğü Kurum,Temel Bulgusu,Etik Tartışma,Alanı
+1,Hermann Ebbinghaus,1885,Unutma Eğrisi Çalışması,Berlin Üniversitesi,Öğrenilen bilgi ilk saatlerde hızla unutulur,Yok,Bellek
+2,Norman Triplett,1898,Bisikletçi Hız Çalışması,Indiana Üniversitesi,Başkalarının varlığı performansı hızlandırır,Yok,Sosyal psikoloji
+3,Ivan Pavlov,1901,Köpeklerde Koşullu Refleks,Askeri Tıp Akademisi,Nötr uyaran öğrenmeyle tepki doğurur,Hayvan refahı tartışması,Öğrenme
+4,Edward Thorndike,1898,Problem Kutusu Deneyi,Columbia Üniversitesi,Etki yasası: ödül davranışı pekiştirir,Hayvan refahı tartışması,Öğrenme
+5,Wolfgang Köhler,1917,Şempanze Sultan'ın Kavrayışı,Tenerife Antropoid İstasyonu,Hayvanlarda ani kavrayışla problem çözme,Yok,Biliş
+6,John B. Watson,1920,Küçük Albert Deneyi,Johns Hopkins Üniversitesi,Korku koşullanmayla öğretilebilir,Bebeğe korku koşullanması ve duyarsızlaştırmama,Öğrenme
+7,Bluma Zeigarnik,1927,Yarım Kalan İşler Çalışması,Berlin Üniversitesi,Tamamlanmamış işler daha iyi hatırlanır,Yok,Bellek
+8,Elton Mayo ekibi,1924-1932,Hawthorne Çalışmaları,Western Electric Hawthorne Fabrikası,Gözlenmek başlı başına verimi değiştirir,Katılımcı bilgilendirmesinin sınırlılığı,Örgüt psikolojisi
+9,John Ridley Stroop,1935,Stroop Etkisi Deneyi,George Peabody Koleji,Otomatik okuma renk adlandırmayı yavaşlatır,Yok,Dikkat
+10,Muzafer Sherif,1935,Otokinetik Etki ve Norm Oluşumu,Columbia Üniversitesi,Belirsizlikte grup normu kendiliğinden doğar,Yok,Sosyal psikoloji
+11,B. F. Skinner,1938,Skinner Kutusu Çalışmaları,Harvard Üniversitesi,Pekiştirme takvimleri davranışı biçimlendirir,Hayvan refahı tartışması,Öğrenme
+12,Edward Tolman,1948,Farelerde Bilişsel Harita,California Üniversitesi Berkeley,Öğrenme pekiştirme olmadan da gizli sürer,Yok,Biliş
+13,Solomon Asch,1951,Çizgi Uzunluğu Uyum Deneyi,Swarthmore Koleji,Kişi açık yanlışta bile gruba uyabilir,Katılımcıların yanıltılması,Sosyal psikoloji
+14,Muzafer Sherif,1954,Hırsızlar Mağarası Deneyi,Oklahoma yaz kampı,Ortak üstün hedef gruplar arası düşmanlığı azaltır,Çocukların bilgisi olmadan çatışma üretilmesi,Sosyal psikoloji
+15,Brenda Milner,1957,H.M. Vaka Çalışması,McGill Üniversitesi,Hipokampüs yeni anıların oluşumunda kritik,Hasta mahremiyeti,Nöropsikoloji
+16,Harry Harlow,1958,Rhesus Maymunlarında Bağlanma,Wisconsin Üniversitesi,Bağlanmada temas beslenmeden önce gelir,Yavruların anneden ayrılması,Gelişim
+17,Leon Festinger ve James Carlsmith,1959,Bir Dolar-Yirmi Dolar Deneyi,Stanford Üniversitesi,Düşük ödül tutum değişimini artırır,Katılımcıların yanıltılması,Sosyal psikoloji
+18,Roger Sperry ve Michael Gazzaniga,1960'lar,Ayrık Beyin Çalışmaları,Caltech,İki yarıküre bağımsız işleyebilir,Hasta seçimi ve rıza,Nöropsikoloji
+19,Albert Bandura,1961,Bobo Bebeği Deneyi,Stanford Üniversitesi,Çocuklar saldırganlığı model alarak öğrenir,Çocuklara saldırganlık modeli gösterilmesi,Gelişim
+20,Stanley Milgram,1961,İtaat Deneyi,Yale Üniversitesi,Sıradan kişiler otoriteye zarar verecek ölçüde itaat eder,Ağır psikolojik stres ve yanıltma,Sosyal psikoloji
+21,Robert Rosenthal ve Lenore Jacobson,1968,Pygmalion Sınıf Deneyi,San Francisco ilkokulu,Öğretmen beklentisi öğrenci başarısını etkiler,Öğretmenlerin yanıltılması,Eğitim psikolojisi
+22,John Darley ve Bibb Latané,1968,Seyirci Etkisi Deneyleri,New York Üniversitesi,Tanık sayısı arttıkça yardım olasılığı azalır,Katılımcılara sahte acil durum yaşatılması,Sosyal psikoloji
+23,Peter Wason,1966,Dört Kart Seçme Görevi,University College London,İnsanlar hipotezi çürütmek yerine doğrulamaya çalışır,Yok,Biliş
+24,Martin Seligman ve Steven Maier,1967,Öğrenilmiş Çaresizlik Deneyi,Pennsylvania Üniversitesi,Kaçınılamaz olumsuzluk girişimi söndürür,Hayvanlara elektrik şoku,Öğrenme
+25,Mary Ainsworth,1970,Yabancı Ortam Deneyi,Johns Hopkins Üniversitesi,Bağlanma güvenli ve güvensiz örüntülere ayrılır,Bebeklerde kısa süreli stres,Gelişim
+26,Philip Zimbardo,1971,Stanford Hapishane Deneyi,Stanford Üniversitesi,Rol ve ortam davranışı hızla dönüştürebilir,Deneyin erken durdurulması ve katılımcı zararı,Sosyal psikoloji
+27,Walter Mischel,1972,Marshmallow Testi,Stanford Üniversitesi,Doyumu erteleme sonraki ölçümlerle ilişkilendi,Çocuk katılımcılara baskı tartışması,Gelişim
+28,David Rosenhan,1973,Akıl Hastanesinde Sağlıklı Olmak,ABD'de sekiz psikiyatri hastanesi,Tanı etiketleri gözlemi yönlendirir,Kurumların yanıltılması,Klinik psikoloji
+29,Elizabeth Loftus ve John Palmer,1974,Otomobil Kazası ve Yönlendirici Soru,Washington Üniversitesi,Soru kalıbı tanıklık belleğini değiştirir,Yok,Bellek
+30,Amos Tversky ve Daniel Kahneman,1981,Asya Hastalığı Çerçeveleme Deneyi,Stanford Üniversitesi,Aynı seçenek farklı çerçevelenince tercih değişir,Yok,Karar verme
+31,Daniel Simons ve Christopher Chabris,1999,Görünmez Goril Deneyi,Harvard Üniversitesi,Dikkat yoğunlaşınca bariz uyaran fark edilmez,Yok,Dikkat
+32,Justin Kruger ve David Dunning,1999,Yetersizlik ve Öz Değerlendirme Çalışması,Cornell Üniversitesi,Yetersizlik kendini değerlendirme becerisini de bozar,Yok,Sosyal biliş
+33,Jean Piaget,1941,Miktarın Korunumu Deneyleri,Cenevre Üniversitesi,Çocuk belli bir yaştan önce miktarı korumaz,Yok,Gelişim
+34,Konrad Lorenz,1935,Kazlarda Damgalanma Çalışması,Altenberg araştırma istasyonu,Erken dönemde damgalanma kalıcı bağ kurar,Hayvan refahı tartışması,Etoloji

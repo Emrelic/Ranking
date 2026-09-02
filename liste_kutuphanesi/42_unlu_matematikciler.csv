@@ -1,0 +1,51 @@
+No,Ülke,Yaşadığı Yıllar,Matematikçi,Doğum Yılı,Başlıca Katkısı,Çalışma Alanı,Öne Çıkan Eseri
+1,Antik Yunan,MÖ 624-546,Thales,-624,Geometrik teoremlerin ilk kanıtları,Geometri,-
+2,Antik Yunan,MÖ 570-495,Pythagoras,-570,Pisagor teoremi ve sayı mistisizmi,Geometri,-
+3,Antik Yunan,MÖ 408-355,Eudoxus,-408,Oranlar kuramı ve tüketme yöntemi,Geometri,-
+4,Antik Yunan,MÖ 325-265,Öklid,-325,Aksiyomatik geometrinin kurulması,Geometri,Elementler
+5,Antik Yunan,MÖ 287-212,Arşimet,-287,Alan-hacim hesapları ve pi yaklaşımı,Geometri,Kürenin ve Silindirin Üzerine
+6,Antik Yunan,MÖ 262-190,Apollonius,-262,Konik kesitler kuramı,Geometri,Konikler
+7,Antik Yunan,200-284,Diophantus,200,Cebirsel denklemler ve sayı teorisi,Sayı teorisi,Arithmetica
+8,İskenderiye,350-415,Hypatia,350,Konikler ve Almagest üzerine yorumlar,Geometri,-
+9,Hindistan,476-550,Aryabhata,476,Ondalık sistem ve trigonometri tabloları,Trigonometri,Aryabhatiya
+10,Hindistan,598-668,Brahmagupta,598,Sıfırın ve negatif sayıların kuralları,Cebir,Brahmasphutasiddhanta
+11,Harezm,780-850,Harezmî,780,Cebirin sistemleştirilmesi ve algoritma kavramı,Cebir,el-Kitâbü'l-muhtasar fî hisâbi'l-cebr
+12,İran,1048-1131,Ömer Hayyam,1048,Kübik denklemlerin geometrik çözümü,Cebir,Cebir Üzerine Risale
+13,İtalya,1170-1250,Fibonacci,1170,Hint-Arap rakamlarının Avrupa'ya taşınması,Sayı teorisi,Liber Abaci
+14,İran,1201-1274,Nasîrüddin Tûsî,1201,Trigonometrinin bağımsız bir dal olması,Trigonometri,Şeklü'l-kıta
+15,Semerkant,1380-1429,Gıyâseddin Cemşîd el-Kâşî,1380,Pi'nin 16 haneye kadar hesabı,Sayısal analiz,Miftâhu'l-hisâb
+16,Fransa,1596-1650,René Descartes,1596,Analitik geometrinin kurulması,Geometri,Yöntem Üzerine Konuşma
+17,Fransa,1601-1665,Pierre de Fermat,1601,Modern sayı teorisinin temelleri,Sayı teorisi,-
+18,Fransa,1623-1662,Blaise Pascal,1623,Olasılık kuramının doğuşu,Olasılık,Pensées
+19,İngiltere,1643-1727,Isaac Newton,1643,Diferansiyel ve integral hesabın kurulması,Analiz,Principia Mathematica
+20,Almanya,1646-1716,Gottfried Leibniz,1646,Kalkülüs ve modern gösterimi,Analiz,-
+21,İsviçre,1667-1748,Johann Bernoulli,1667,Varyasyon hesabı ve üstel fonksiyonlar,Analiz,-
+22,İsviçre,1707-1783,Leonhard Euler,1707,Matematiğin hemen her dalına katkı,Analiz,Introductio in analysin infinitorum
+23,Fransa,1736-1813,Joseph-Louis Lagrange,1736,Analitik mekanik ve grup kuramına zemin,Analiz,Mécanique analytique
+24,Fransa,1749-1827,Pierre-Simon Laplace,1749,Olasılık kuramı ve gök mekaniği,Olasılık,Théorie analytique des probabilités
+25,Almanya,1777-1855,Carl Friedrich Gauss,1777,Sayı teorisi ve diferansiyel geometri,Sayı teorisi,Disquisitiones Arithmeticae
+26,Fransa,1789-1857,Augustin-Louis Cauchy,1789,Analizin kesin temellendirilmesi,Analiz,Cours d'Analyse
+27,Norveç,1802-1829,Niels Henrik Abel,1802,Beşinci derece denklemin çözümsüzlüğü,Cebir,-
+28,Macaristan,1802-1860,János Bolyai,1802,Öklid dışı geometrinin kuruluşu,Geometri,Appendix
+29,Fransa,1811-1832,Évariste Galois,1811,Grup kuramı ve denklem çözülebilirliği,Cebir,-
+30,İngiltere,1815-1864,George Boole,1815,Mantığın cebirselleştirilmesi,Mantık,The Laws of Thought
+31,İngiltere,1815-1852,Ada Lovelace,1815,İlk bilgisayar algoritması,Hesaplama,-
+32,Almanya,1826-1866,Bernhard Riemann,1826,Riemann geometrisi ve zeta fonksiyonu,Analiz,-
+33,Almanya,1845-1918,Georg Cantor,1845,Kümeler kuramı ve sonsuzluk mertebeleri,Kümeler kuramı,-
+34,Fransa,1854-1912,Henri Poincaré,1854,Topoloji ve kaos kuramının doğuşu,Topoloji,Science et Méthode
+35,Almanya,1862-1943,David Hilbert,1862,Aksiyomatik yöntem ve 23 problem,Mantık,Grundlagen der Geometrie
+36,Almanya,1882-1935,Emmy Noether,1882,Soyut cebir ve Noether teoremi,Cebir,-
+37,Hindistan,1887-1920,Srinivasa Ramanujan,1887,Sayı teorisinde binlerce özdeşlik,Sayı teorisi,-
+38,Avusturya,1906-1978,Kurt Gödel,1906,Eksiklik teoremleri,Mantık,-
+39,İngiltere,1912-1954,Alan Turing,1912,Hesaplanabilirlik ve Turing makinesi,Hesaplama,-
+40,Macaristan,1913-1996,Paul Erdős,1913,Kombinatorik ve 1500'den fazla ortak makale,Kombinatorik,-
+41,Macaristan,1903-1957,John von Neumann,1903,Oyun kuramı ve bilgisayar mimarisi,Oyun kuramı,Theory of Games and Economic Behavior
+42,Fransa,1906-1998,André Weil,1906,Cebirsel geometri ve Weil varsayımları,Cebirsel geometri,-
+43,Rusya,1903-1987,Andrey Kolmogorov,1903,Olasılığın aksiyomatik temeli,Olasılık,-
+44,ABD,1916-2001,Claude Shannon,1916,Bilgi kuramının kuruluşu,Bilgi kuramı,A Mathematical Theory of Communication
+45,Fransa,1928-2014,Alexander Grothendieck,1928,Modern cebirsel geometrinin yeniden kurulması,Cebirsel geometri,Éléments de géométrie algébrique
+46,İngiltere,1953-,Andrew Wiles,1953,Fermat'nın Son Teoremi'nin kanıtı,Sayı teorisi,-
+47,Rusya,1966-,Grigori Perelman,1966,Poincaré sanısının kanıtı,Topoloji,-
+48,İran,1977-2017,Maryam Mirzakhani,1977,Riemann yüzeylerinin modüli uzayları,Geometri,-
+49,İngiltere,1931-,Roger Penrose,1931,Uzay-zaman geometrisi ve döşemeler,Geometri,The Road to Reality
+50,Avustralya,1975-,Terence Tao,1975,Asal sayılar ve harmonik analiz,Sayı teorisi,-

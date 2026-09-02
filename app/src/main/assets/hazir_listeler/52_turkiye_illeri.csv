@@ -1,0 +1,82 @@
+No,Coğrafi Bölge,Plaka Kodu,İl,Nüfus (2025),Yüzölçümü (km²),Nüfus Yoğunluğu (kişi/km²),Öne Çıkan Özelliği
+1,Akdeniz,1,Adana,2283609,13844,165,"Çukurova'nın merkezi, tarım ve kebap kültürü"
+2,Güneydoğu Anadolu,2,Adıyaman,617821,7337,84,Nemrut Dağı'ndaki dev heykeller
+3,Ege,3,Afyonkarahisar,751808,14016,54,Mermer ve sucuğuyla anılan iç Ege kenti
+4,Doğu Anadolu,4,Ağrı,491489,11099,44,"Ağrı Dağı, Türkiye'nin en yüksek zirvesi"
+5,Karadeniz,5,Amasya,342242,5628,61,Yeşilırmak kıyısındaki tarihî konaklar
+6,İç Anadolu,6,Ankara,5910320,25632,231,Türkiye'nin başkenti
+7,Akdeniz,7,Antalya,2777677,20177,138,"Turizmin başkenti, antik kentler ve kıyılar"
+8,Karadeniz,8,Artvin,167531,7393,23,Kaçkarlar ve derin vadileriyle yeşil il
+9,Ege,9,Aydın,1172107,8116,144,İncir ve zeytin üretiminin merkezi
+10,Marmara,10,Balıkesir,1284517,14583,88,İki denize kıyısı olan geniş yüzölçümlü il
+11,Marmara,11,Bilecik,228995,4179,55,Osmanlı'nın ilk başkenti Söğüt'ün ili
+12,Doğu Anadolu,12,Bingöl,282299,8003,35,Dağlık coğrafya ve Kral Kızı yaylaları
+13,Doğu Anadolu,13,Bitlis,360423,8294,43,Nemrut Krater Gölü ve Ahlat mezar taşları
+14,Karadeniz,14,Bolu,327173,8313,39,Yedigöller ve ormanlık yaylalar
+15,Akdeniz,15,Burdur,277226,7175,39,Salda Gölü ve gül yetiştiriciliği
+16,Marmara,16,Bursa,3263011,10813,302,"Osmanlı'nın ilk büyük başkenti, Uludağ"
+17,Marmara,17,Çanakkale,573976,9817,58,Çanakkale Boğazı ve Truva antik kenti
+18,İç Anadolu,18,Çankırı,200549,7542,27,Tuz mağarası ve Ilgaz Dağı
+19,Karadeniz,19,Çorum,519590,12428,42,Hitit başkenti Hattuşa'nın ili
+20,Ege,20,Denizli,1060975,12134,87,Pamukkale travertenleri ve Hierapolis
+21,Güneydoğu Anadolu,21,Diyarbakır,1852356,15101,123,Surları ve Ulu Cami'siyle tarihî merkez
+22,Marmara,22,Edirne,422438,6145,69,Selimiye Camii ve Kırkpınar güreşleri
+23,Doğu Anadolu,23,Elazığ,605678,9383,65,Harput kalesi ve Hazar Gölü
+24,Doğu Anadolu,24,Erzincan,239625,11815,20,Kemaliye (Eğin) kanyon yolu
+25,Doğu Anadolu,25,Erzurum,736877,25006,29,"Palandöken kayak merkezi, Çifte Minareli Medrese"
+26,İç Anadolu,26,Eskişehir,927956,13960,66,"Öğrenci kenti, Frigya bölgesi"
+27,Güneydoğu Anadolu,27,Gaziantep,2222415,6803,327,Zeugma mozaikleri ve mutfak kültürü
+28,Karadeniz,28,Giresun,455074,6972,65,Fındık üretimi ve Giresun Adası
+29,Karadeniz,29,Gümüşhane,138807,6668,21,Zigana ve Karaca Mağarası
+30,Doğu Anadolu,30,Hakkâri,279681,7095,39,Cilo-Sat Dağları ve yüksek yaylalar
+31,Akdeniz,31,Hatay,1577531,5524,286,"Antakya, çok kültürlü tarihî kent"
+32,Akdeniz,32,Isparta,445303,8946,50,Gül yağı üretimi ve Eğirdir Gölü
+33,Akdeniz,33,Mersin,1956428,16010,122,Uzun kıyı şeridi ve Kızkalesi
+34,Marmara,34,İstanbul,15754053,5461,2885,"Türkiye'nin en kalabalık kenti, iki kıtada"
+35,Ege,35,İzmir,4504185,11891,379,Efes antik kenti ve liman kenti
+36,Doğu Anadolu,36,Kars,268991,10193,26,Ani harabeleri ve kaşar peyniri
+37,Karadeniz,37,Kastamonu,379934,13064,29,Ahşap konakları ve Ilgaz ormanları
+38,İç Anadolu,38,Kayseri,1458991,16970,86,Erciyes Dağı ve sanayi kenti
+39,Marmara,39,Kırklareli,379595,6459,59,Kıyıköy ve Istranca ormanları
+40,İç Anadolu,40,Kırşehir,242777,6584,37,"Ahi Evran'ın ili, Cacabey Medresesi"
+41,Marmara,41,Kocaeli,2161171,3397,636,"Sanayi ve liman merkezi, İzmit Körfezi"
+42,İç Anadolu,42,Konya,2343409,40838,57,"Yüzölçümü en büyük il, Mevlânâ'nın şehri"
+43,Ege,43,Kütahya,570478,11634,49,Çini sanatı ve termal kaynaklar
+44,Doğu Anadolu,44,Malatya,755854,12259,62,"Kayısı üretiminin merkezi, Aslantepe"
+45,Ege,45,Manisa,1477756,13339,111,Bağcılık ve mesir macunu geleneği
+46,Akdeniz,46,Kahramanmaraş,1146278,14520,79,Dondurması ve Ahır Dağı
+47,Güneydoğu Anadolu,47,Mardin,903576,8780,103,Taş işçiliğiyle ünlü eski şehir dokusu
+48,Ege,48,Muğla,1099547,12654,87,"Bodrum, Fethiye, Marmaris kıyıları"
+49,Doğu Anadolu,49,Muş,389127,8718,45,Malazgirt Ovası ve yüksek rakım
+50,İç Anadolu,50,Nevşehir,320150,5485,58,Kapadokya peribacaları ve yeraltı şehirleri
+51,İç Anadolu,51,Niğde,374492,7234,52,Aladağlar ve Gümüşler Manastırı
+52,Karadeniz,52,Ordu,768087,5914,130,Boztepe ve fındık bahçeleri
+53,Karadeniz,53,Rize,346947,3835,90,"Çay üretiminin merkezi, Ayder Yaylası"
+54,Marmara,54,Sakarya,1123693,4824,233,Sapanca Gölü ve otomotiv sanayii
+55,Karadeniz,55,Samsun,1392403,9725,143,Kurtuluş Savaşı'nın başladığı liman kenti
+56,Güneydoğu Anadolu,56,Siirt,332369,5717,58,Botan Vadisi ve büryan kebabı
+57,Karadeniz,57,Sinop,225848,5717,40,Türkiye'nin en kuzey noktası İnceburun
+58,İç Anadolu,58,Sivas,631401,28164,22,Selçuklu medreseleri ve kaplıcalar
+59,Marmara,59,Tekirdağ,1208441,6190,195,Ayçiçeği tarımı ve Ganos Dağı
+60,Karadeniz,60,Tokat,614141,10042,61,Ballıca Mağarası ve yeşil erik
+61,Karadeniz,61,Trabzon,823323,4628,178,Sümela Manastırı ve Uzungöl
+62,Doğu Anadolu,62,Tunceli,85083,7582,11,Munzur Vadisi Milli Parkı
+63,Güneydoğu Anadolu,63,Şanlıurfa,2265800,19242,118,Göbeklitepe ve Balıklıgöl
+64,Ege,64,Uşak,374405,5555,67,Dokuma sanayii ve Ulubey Kanyonu
+65,Doğu Anadolu,65,Van,1112013,20921,53,"Van Gölü, Akdamar Kilisesi ve Van kedisi"
+66,İç Anadolu,66,Yozgat,413208,13690,30,Çamlık Milli Parkı ve tarihî çeşmeler
+67,Karadeniz,67,Zonguldak,585203,3342,175,Taşkömürü havzası ve Gökgöl Mağarası
+68,İç Anadolu,68,Aksaray,441136,7659,58,Ihlara Vadisi ve Hasan Dağı
+69,Karadeniz,69,Bayburt,82836,3746,22,"Nüfusu en az il, yüksek yaylalar"
+70,İç Anadolu,70,Karaman,262355,8678,30,Binbir Kilise ve elma üretimi
+71,İç Anadolu,71,Kırıkkale,282830,4791,59,Kapulukaya Barajı ve sanayi tesisleri
+72,Güneydoğu Anadolu,72,Batman,662626,4477,148,"Hasankeyf'e komşu, petrol sahaları"
+73,Güneydoğu Anadolu,73,Şırnak,573666,7078,81,Cudi ve Gabar dağları
+74,Karadeniz,74,Bartın,206663,2330,89,Amasra ve Küre Dağları
+75,Doğu Anadolu,75,Ardahan,90392,4934,18,Çıldır Gölü ve yüksek rakımlı platolar
+76,Doğu Anadolu,76,Iğdır,205071,3664,56,Aras Nehri ve Ağrı Dağı manzarası
+77,Marmara,77,Yalova,311635,798,391,"Yüzölçümü en küçük il, termal turizm"
+78,Karadeniz,78,Karabük,249614,4142,60,"Safranbolu evleri, UNESCO mirası"
+79,Güneydoğu Anadolu,79,Kilis,157363,1412,111,Zeytin bahçeleri ve sınır kapısı
+80,Akdeniz,80,Osmaniye,564123,3320,170,Karatepe Aslantaş ve Kastabala antik kenti
+81,Karadeniz,81,Düzce,415622,2492,167,Efteni Gölü ve fındık üretimi

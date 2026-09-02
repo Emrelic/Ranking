@@ -1,0 +1,56 @@
+No,Tür,Olimpiyata Giriş Yılı,Spor Dalı,Kategori,Katılım Biçimi,Kazanan Nasıl Belirlenir,Yarışma Ortamı
+1,Yaz,1896,Atletizm,Atletizm,Bireysel ve takım,Süre veya mesafe,Stadyum
+2,Yaz,1896,Yüzme,Su sporları,Bireysel ve takım,Süre,Havuz
+3,Yaz,1896,Artistik Cimnastik,Cimnastik,Bireysel ve takım,Hakem puanı,Salon
+4,Yaz,1896,Eskrim,Dövüş,Bireysel ve takım,Dokunuş sayısı,Salon
+5,Yaz,1896,Halter,Kuvvet,Bireysel,Kaldırılan ağırlık,Salon
+6,Yaz,1896,Bisiklet,Bisiklet,Bireysel ve takım,Süre,Pist ve yol
+7,Yaz,1896,Atıcılık,Nişancılık,Bireysel ve takım,İsabet puanı,Poligon
+8,Yaz,1896,Tenis,Raket,Bireysel ve çiftler,Set kazanma,Kort
+9,Yaz,1900,Okçuluk,Nişancılık,Bireysel ve takım,İsabet puanı,Açık alan
+10,Yaz,1900,Kürek,Su sporları,Bireysel ve takım,Süre,Durgun su
+11,Yaz,1900,Yelken,Su sporları,Bireysel ve takım,Sıralama puanı,Deniz
+12,Yaz,1900,Futbol,Top oyunu,Takım,Gol sayısı,Saha
+13,Yaz,1900,Golf,Top oyunu,Bireysel ve takım,Vuruş sayısı,Golf sahası
+14,Yaz,1900,Binicilik,Binicilik,Bireysel ve takım,Hakem puanı ve süre,Manej
+15,Yaz,1900,Su Topu,Su sporları,Takım,Gol sayısı,Havuz
+16,Yaz,1904,Boks,Dövüş,Bireysel,Hakem puanı veya nakavt,Ring
+17,Yaz,1904,Serbest Güreş,Dövüş,Bireysel,Tuş veya puan,Minder
+18,Yaz,1908,Grekoromen Güreş,Dövüş,Bireysel,Tuş veya puan,Minder
+19,Yaz,1904,Su Atlama,Su sporları,Bireysel ve çiftler,Hakem puanı,Havuz
+20,Yaz,1912,Modern Pentatlon,Çok branşlı,Bireysel,Toplam puan,Karma
+21,Yaz,1936,Basketbol,Top oyunu,Takım,Sayı,Salon
+22,Yaz,1936,Kano-Kayak,Su sporları,Bireysel ve takım,Süre,Durgun ve akarsu
+23,Yaz,1936,Hentbol,Top oyunu,Takım,Gol sayısı,Salon
+24,Yaz,1964,Voleybol,Top oyunu,Takım,Set kazanma,Salon
+25,Yaz,1964,Judo,Dövüş,Bireysel ve takım,Ippon veya puan,Minder
+26,Yaz,1908,Çim Hokeyi,Top oyunu,Takım,Gol sayısı,Saha
+27,Yaz,1988,Masa Tenisi,Raket,Bireysel ve takım,Set kazanma,Salon
+28,Yaz,1992,Badminton,Raket,Bireysel ve çiftler,Set kazanma,Salon
+29,Yaz,1996,Plaj Voleybolu,Top oyunu,Çiftler,Set kazanma,Kum saha
+30,Yaz,1996,Dağ Bisikleti,Bisiklet,Bireysel,Süre,Arazi
+31,Yaz,2000,Taekwondo,Dövüş,Bireysel,Puan,Minder
+32,Yaz,2000,Triatlon,Çok branşlı,Bireysel ve takım,Süre,Karma
+33,Yaz,2000,Trampolin,Cimnastik,Bireysel,Hakem puanı,Salon
+34,Yaz,2008,BMX Yarış,Bisiklet,Bireysel,Süre,Pist
+35,Yaz,2016,Ragbi Yedili,Top oyunu,Takım,Sayı,Saha
+36,Yaz,2020,Karate,Dövüş,Bireysel,Puan,Minder
+37,Yaz,2020,Kaykay,Kaykay ve tırmanış,Bireysel,Hakem puanı,Park ve cadde
+38,Yaz,2020,Spor Tırmanışı,Kaykay ve tırmanış,Bireysel,Süre ve hakem puanı,Tırmanma duvarı
+39,Yaz,2020,Sörf,Su sporları,Bireysel,Hakem puanı,Okyanus
+40,Yaz,2024,Breaking,Dans,Bireysel,Hakem puanı,Sahne
+41,Kış,1924,Artistik Buz Pateni,Buz sporları,Bireysel ve çiftler,Hakem puanı,Buz pisti
+42,Kış,1924,Buz Hokeyi,Buz sporları,Takım,Gol sayısı,Buz pisti
+43,Kış,1924,Kayaklı Koşu,Kayak,Bireysel ve takım,Süre,Kar parkuru
+44,Kış,1924,Kayakla Atlama,Kayak,Bireysel ve takım,Mesafe ve hakem puanı,Atlama kulesi
+45,Kış,1924,Sürat Pateni,Buz sporları,Bireysel ve takım,Süre,Buz pisti
+46,Kış,1924,Bobsled,Kızak,Takım,Süre,Buz oluğu
+47,Kış,1924,Curling,Buz sporları,Takım,Taş yakınlığı puanı,Buz pisti
+48,Kış,1924,Kuzey Kombine,Kayak,Bireysel ve takım,Toplam puan,Karma
+49,Kış,1936,Alp Disiplini Kayak,Kayak,Bireysel ve takım,Süre,Kar pisti
+50,Kış,1960,Biatlon,Kayak,Bireysel ve takım,Süre ve isabet,Kar parkuru
+51,Kış,1964,Luge,Kızak,Bireysel ve çiftler,Süre,Buz oluğu
+52,Kış,1992,Kısa Kulvar Sürat Pateni,Buz sporları,Bireysel ve takım,Sıralama,Buz pisti
+53,Kış,1992,Serbest Stil Kayak,Kayak,Bireysel,Hakem puanı ve süre,Kar parkuru
+54,Kış,1998,Snowboard,Kayak,Bireysel,Hakem puanı ve süre,Kar parkuru
+55,Kış,2002,Skeleton,Kızak,Bireysel,Süre,Buz oluğu

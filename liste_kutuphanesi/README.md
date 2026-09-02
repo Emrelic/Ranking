@@ -24,7 +24,7 @@ Bu klasör, Ranking uygulaması için hazırlanmış **eğitici CSV liste kütü
 | 6 | 06_sehirler.csv | 90 | No, Ülke, Nüfus (milyon), **Şehir**, Kıta, Bilinen Özelliği, Ülkenin Başkenti mi, Öne Çıkan Sektör |
 | 7 | 07_goller.csv | 45 | No, Ülke/Bölge, Yüzölçümü (km²), **Göl**, Tür, Maks Derinlik (m), Yükseklik (m), Beslenme Kaynağı |
 | 8 | 08_nehirler.csv | 55 | No, Kıta, Uzunluk (km), **Nehir**, Döküldüğü Yer, Geçtiği Ülkeler, Kaynağı, Havza Alanı (bin km²) |
-| 9 | 09_ovalar.csv | 30 | No, Bölge, İl, **Ova**, Sulayan Akarsu, Başlıca Ürünler, İklim, Tarım Tipi |
+| 9 | 09_ovalar.csv | 45 | No, Bölge, İl, **Ova**, Sulayan Akarsu, Başlıca Ürünler, İklim, Tarım Tipi |
 | 10 | 10_bilim_insanlari.csv | 65 | No, Alan, Yaşadığı Yıllar, **Bilim İnsanı**, Ülke, Önemli Katkısı, Önemli Ödül, Çalıştığı Kurum |
 | 11 | 11_ressamlar.csv | 56 | No, Akım, Yaşadığı Yıllar, **Ressam**, Ülke, Ünlü Eseri, Doğum Yeri, Tarz Özelliği |
 | 12 | 12_filozoflar.csv | 56 | No, Akım, Yaşadığı Yıllar, **Filozof**, Ülke/Şehir, Önemli Eseri, Dönem, Temel Kavram |
@@ -44,20 +44,44 @@ Bu klasör, Ranking uygulaması için hazırlanmış **eğitici CSV liste kütü
 | 26 | 26_filmler.csv | 55 | No, Yıl, Yönetmen, **Film**, Ülke, Tür, Süre (dk), Önemi, IMDb, Başrol, Görsel 🖼 |
 | 27 | 27_resimler.csv | 50 | No, Ressam, Yıl, **Tablo**, Akım, Bulunduğu Müze, Teknik, Konusu, İlginç Bilgi, Görsel 🖼 |
 | 28 | 28_fotograflar.csv | 40 | No, Fotoğrafçı, Yıl, **Fotoğraf**, Konu/Olay, Önemi, Çekim Yeri, Renk, Görsel 🖼 |
-| 29 | 29_heykeller.csv | 27 | No, Heykeltıraş, Yıl, **Heykel**, Ülke/Şehir, Malzeme, Yükseklik (m), Dönem, İlginç Bilgi, Görsel 🖼 |
+| 29 | 29_heykeller.csv | 40 | No, Heykeltıraş, Yıl, **Heykel**, Ülke/Şehir, Malzeme, Yükseklik (m), Dönem, İlginç Bilgi, Görsel 🖼 |
 | 30 | 30_yapilar.csv | 70 | No, Yapım Yılı, Şehir, **Yapı**, Ülke, Mimar, Mimari Üslup, Kullanım Amacı, Yükseklik/Ölçü, UNESCO Mirası, İlginç Bilgi, Görsel 🖼 |
-| 31 | 31_muzik_aletleri.csv | 35 | No, Tür, Çalınış Şekli, **Müzik Aleti**, Anavatan/Kültür, Tel/Perde Sayısı, Malzeme, Kullanıldığı Müzik, Ünlü İcracı, Ses Karakteri, Görsel 🖼 |
+| 31 | 31_muzik_aletleri.csv | 50 | No, Tür, Çalınış Şekli, **Müzik Aleti**, Anavatan/Kültür, Tel/Perde Sayısı, Malzeme, Kullanıldığı Müzik, Ünlü İcracı, Ses Karakteri, Görsel 🖼 |
 | 32 | 32_sebnem_ferah_sozleriyle.csv | 80 | No, Sanatçı, Albüm, **Şarkı Adı**, Şarkı Sözleri |
 | 33 | 33_sayilar_1_100_test.csv | 100 | No, Grup, Beklenen Sıra, **Sayı**, Basamak — *sıralama sınavı için* |
 | 34 | 34_sayilar_1_200_test.csv | 200 | No, Grup, Beklenen Sıra, **Sayı**, Basamak — *İsviçre varyantı kıyası* |
-| 35 | 35_dunya_kupasi_turnuvalari.csv | 23 | No, Şampiyon, Yıl, **Turnuva**, Ev Sahibi, Finalist, Final Skoru, Takım Sayısı, Gol Kralı, Kıta |
-| 36 | 36_nobel_edebiyat_odulleri.csv | 51 | No, Ülke, Yıl, **Yazar**, Yazdığı Dil, Öne Çıkan Eseri, Başlıca Türü |
-| 37 | 37_gunes_sistemi.csv | 35 | No, Tür, Çap (km), **Gök Cismi**, Yörüngesinde Olduğu, Keşif Yılı, Bilinen Uydu Sayısı, Güneş'e Ortalama Uzaklık (milyon km), Kâşifi |
-| 38 | 38_klasik_besteciler.csv | 52 | No, Dönem, Yaşadığı Yıllar, **Besteci**, Ülke, Ünlü Eseri, Başlıca Türü, Doğum Yeri |
-| 39 | 39_yaz_olimpiyatlari.csv | 30 | No, Ev Sahibi Ülke, Yıl, **Olimpiyat**, Şehir, Katılan Ülke Sayısı, Madalya Sıralaması Lideri, Kıta, Öne Çıkan Özelliği |
-| 40 | 40_programlama_dilleri.csv | 50 | No, Paradigma, Çıkış Yılı, **Dil**, Tasarımcı, Tipleme, Başlıca Kullanım Alanı, Çalışma Biçimi |
+| 35 | 35_dunya_kupasi_turnuvalari.csv | 23 | No, Şampiyon, Yıl, **Turnuva**, Ev Sahibi, Finalist, Final Skoru, Takım Sayısı, Gol Kralı, Kıta, Görsel 🖼 |
+| 36 | 36_nobel_edebiyat_odulleri.csv | 51 | No, Ülke, Yıl, **Yazar**, Yazdığı Dil, Öne Çıkan Eseri, Başlıca Türü, Görsel 🖼 |
+| 37 | 37_gunes_sistemi.csv | 50 | No, Tür, Çap (km), **Gök Cismi**, Yörüngesinde Olduğu, Keşif Yılı, Bilinen Uydu Sayısı, Güneş'e Ortalama Uzaklık (milyon km), Kâşifi, Görsel 🖼 |
+| 38 | 38_klasik_besteciler.csv | 52 | No, Dönem, Yaşadığı Yıllar, **Besteci**, Ülke, Ünlü Eseri, Başlıca Türü, Doğum Yeri, Görsel 🖼 |
+| 39 | 39_yaz_olimpiyatlari.csv | 30 | No, Ev Sahibi Ülke, Yıl, **Olimpiyat**, Şehir, Katılan Ülke Sayısı, Madalya Sıralaması Lideri, Kıta, Öne Çıkan Özelliği, Görsel (29/30 — bkz. rapor) |
+| 40 | 40_programlama_dilleri.csv | 50 | No, Paradigma, Çıkış Yılı, **Dil**, Tasarımcı, Tipleme, Başlıca Kullanım Alanı, Çalışma Biçimi, Görsel (34/50 — bkz. rapor) |
+| 41 | 41_matematik_sabitleri.csv | 40 | No, Alan, Yaklaşık Değer, **Sabit**, Simge, Sayı Türü, Bilinen/Adlandırma Yılı, Adını Aldığı Kişi, Başlıca Kullanım Alanı |
+| 42 | 42_unlu_matematikciler.csv | 50 | No, Ülke, Yaşadığı Yıllar, **Matematikçi**, Doğum Yılı, Başlıca Katkısı, Çalışma Alanı, Öne Çıkan Eseri |
+| 43 | 43_fizik_yasalari.csv | 42 | No, Alan, Bulunuş Yılı, **Yasa/Denklem**, Bulan, Formül, Ölçek, Günlük Hayattaki Karşılığı |
+| 44 | 44_kimyasal_bilesikler.csv | 45 | No, Bileşik Türü, Molekül Ağırlığı (g/mol), **Bileşik**, Formül, Hâli (oda sıcaklığı), Erime Noktası (°C), Başlıca Kullanım Alanı, Tehlike Sınıfı |
+| 45 | 45_insan_vucudu.csv | 40 | No, Sistem, Ortalama Ağırlık (g), **Organ/Yapı**, Bulunduğu Bölge, Başlıca Görevi, Hayati mi, Yenilenme Yeteneği |
+| 46 | 46_hucre_ve_biyomolekuller.csv | 40 | No, Tür, Keşif/Tanımlanma Yılı, **Yapı**, Bulunduğu Hücre, Başlıca Görevi, Zar Yapısı, Yaklaşık Boyut |
+| 47 | 47_unlu_bilimsel_deneyler.csv | 42 | No, Alan, Yıl, **Deney**, Bilim İnsanı, Ne Gösterdi, Ülke, Sonucun Etkisi |
+| 48 | 48_matematik_teoremleri.csv | 40 | No, Alan, Kanıt Yılı, **Teorem**, Kanıtlayan, Ne Söyler, Kanıt Zorluğu, Önemi |
+| 49 | 49_dunya_dilleri.csv | 31 | No, Dil Ailesi, Ana Dili Konuşan (milyon), **Dil**, Kol, Toplam Konuşan (milyon), Yazı Sistemi, Başlıca Konuşulduğu Ülkeler |
+| 50 | 50_psikoloji_akimlari.csv | 34 | No, Öncüsü, Doğuş Dönemi, **Akım**, Temel Kavramı, Yöntemi, Öne Çıkan Eseri, Etkilediği Alan |
+| 51 | 51_sosyoloji_kuramcilari.csv | 38 | No, Ülkesi, Yaşadığı Dönem, **Kuramcı**, Başlıca Kuramı, Temel Eseri, Anahtar Kavramı, Etkilediği Alan |
+| 52 | 52_turkiye_illeri.csv | 81 | No, Coğrafi Bölge, Plaka Kodu, **İl**, Nüfus (2025), Yüzölçümü (km²), Nüfus Yoğunluğu (kişi/km²), Öne Çıkan Özelliği |
+| 53 | 53_antik_uygarliklar.csv | 40 | No, Bölge, Dönem, **Uygarlık**, Merkez Kenti, Yazı Sistemi, Öne Çıkan Katkısı, Sona Erişi |
+| 54 | 54_dunya_dinleri.csv | 32 | No, Doğduğu Bölge, Doğuş Dönemi, **Din veya İnanç Sistemi**, Kurucusu ya da Öncüsü, Kutsal Metni, Tahmini İnanan Sayısı, İbadet Yeri, Rakam Kaynağı |
+| 55 | 55_ekonomi_kuramcilari.csv | 36 | No, Ülkesi, Yaşadığı Dönem, **İktisatçı**, Ekolü, Temel Eseri, Anahtar Katkısı, Nobel Yılı |
+| 56 | 56_unlu_psikoloji_deneyleri.csv | 34 | No, Araştırmacısı, Yılı, **Deney**, Yürütüldüğü Kurum, Temel Bulgusu, Etik Tartışma, Alanı |
+| 65 | 65_olimpik_spor_dallari.csv | 55 | No, Tür, Olimpiyata Giriş Yılı, **Spor Dalı**, Kategori, Katılım Biçimi, Kazanan Nasıl Belirlenir, Yarışma Ortamı |
+| 66 | 66_efsane_sporcular.csv | 55 | No, Branş, Zirve Dönemi, **Sporcu**, Ülke, Öne Çıkan Başarısı, Başlıca Ünvan Sayısı, Stil veya Mevki |
+| 67 | 67_bilgisayar_oyunlari.csv | 61 | No, Tür, Çıkış Yılı, **Oyun**, Geliştirici, İlk Platform, Geliştirici Ülkesi, Öne Çıkan Özelliği |
+| 68 | 68_tv_dizileri.csv | 64 | No, Ülke, Başlangıç Yılı, **Dizi**, Tür, Sezon Sayısı, Bitiş Yılı, Kanal veya Platform |
+| 69 | 69_animasyon_filmleri.csv | 68 | No, Stüdyo, Yıl, **Film**, Ülke, Yönetmen, Teknik, Öne Çıkan Özelliği |
+| 70 | 70_teknoloji_sirketleri.csv | 59 | No, Ülke, Kuruluş Yılı, **Şirket**, Kurucular, Ana Faaliyet Alanı, Merkez, Öne Çıkan Ürünü |
+| 71 | 71_icatlar_ve_mucitleri.csv | 58 | No, Alan, Yıl, **İcat**, Mucit, Ülke, Kullanım Alanı, Etkisi |
+| 72 | 72_uzay_gorevleri.csv | 58 | No, Ajans, Fırlatma Yılı, **Görev**, Ülke, Görev Tipi, Hedef, Öne Çıkan Başarısı |
 
-Toplam **40 liste**, **2475 öğe** — bunların **742 tanesi görselli** (🖼 işaretli listeler).
+Toplam **64 liste**, **3676 öğe** — bunların **946 tanesi görselli** (🖼 işaretli listeler).
 
 ## Senkron Kuralı ve Bekçi Testi
 

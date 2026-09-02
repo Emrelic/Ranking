@@ -1,52 +1,52 @@
-No,Ülke,Yıl,Yazar,Yazdığı Dil,Öne Çıkan Eseri,Başlıca Türü
-1,İtalya,1975,Eugenio Montale,İtalyanca,Mürekkep Balığı Kemikleri,Şiir
-2,ABD,1976,Saul Bellow,İngilizce,Herzog,Roman
-3,İspanya,1977,Vicente Aleixandre,İspanyolca,Yıkım ya da Aşk,Şiir
-4,ABD,1978,Isaac Bashevis Singer,Yidiş,Köle,Roman
-5,Yunanistan,1979,Odysseas Elytis,Yunanca,Aksiyon Esti,Şiir
-6,Polonya,1980,Czeslaw Milosz,Lehçe,Tutsak Edilmiş Akıl,Şiir ve deneme
-7,Birleşik Krallık,1981,Elias Canetti,Almanca,Körleşme,Roman
-8,Kolombiya,1982,Gabriel Garcia Marquez,İspanyolca,Yüzyıllık Yalnızlık,Roman
-9,Birleşik Krallık,1983,William Golding,İngilizce,Sineklerin Tanrısı,Roman
-10,Çekoslovakya,1984,Jaroslav Seifert,Çekçe,Dünyanın Bütün Güzellikleri,Şiir
-11,Fransa,1985,Claude Simon,Fransızca,Flander Yolu,Roman
-12,Nijerya,1986,Wole Soyinka,İngilizce,Ölüm ve Kralın Atlısı,Tiyatro
-13,ABD,1987,Joseph Brodsky,Rusça ve İngilizce,Bir Buçuk Odada,Şiir ve deneme
-14,Mısır,1988,Necib Mahfuz,Arapça,Midak Sokağı,Roman
-15,İspanya,1989,Camilo Jose Cela,İspanyolca,Pascual Duarte'nin Ailesi,Roman
-16,Meksika,1990,Octavio Paz,İspanyolca,Yalnızlık Dolambacı,Şiir ve deneme
-17,Güney Afrika,1991,Nadine Gordimer,İngilizce,Koruyucu,Roman
-18,Saint Lucia,1992,Derek Walcott,İngilizce,Omeros,Şiir
-19,ABD,1993,Toni Morrison,İngilizce,Sevilen,Roman
-20,Japonya,1994,Kenzaburo Oe,Japonca,Kişisel Bir Sorun,Roman
-21,İrlanda,1995,Seamus Heaney,İngilizce,Bir Doğabilimcinin Ölümü,Şiir
-22,Polonya,1996,Wislawa Szymborska,Lehçe,Bitti Başlıyor,Şiir
-23,İtalya,1997,Dario Fo,İtalyanca,Bir Anarşistin Kaza Sonucu Ölümü,Tiyatro
-24,Portekiz,1998,Jose Saramago,Portekizce,Körlük,Roman
-25,Almanya,1999,Günter Grass,Almanca,Teneke Trampet,Roman
-26,Fransa,2000,Gao Xingjian,Çince,Ruh Dağı,Roman
-27,Birleşik Krallık,2001,V. S. Naipaul,İngilizce,Bir Nehir Dönemeci,Roman
-28,Macaristan,2002,Imre Kertesz,Macarca,Kadersizlik,Roman
-29,Güney Afrika,2003,J. M. Coetzee,İngilizce,Utanç,Roman
-30,Avusturya,2004,Elfriede Jelinek,Almanca,Piyanist,Roman
-31,Birleşik Krallık,2005,Harold Pinter,İngilizce,Doğum Günü Partisi,Tiyatro
-32,Türkiye,2006,Orhan Pamuk,Türkçe,Benim Adım Kırmızı,Roman
-33,Birleşik Krallık,2007,Doris Lessing,İngilizce,Altın Defter,Roman
-34,Fransa,2008,J. M. G. Le Clezio,Fransızca,Tutanak,Roman
-35,Almanya,2009,Herta Müller,Almanca,Nefes Salıncağı,Roman
-36,Peru,2010,Mario Vargas Llosa,İspanyolca,Teke Şenliği,Roman
-37,İsveç,2011,Tomas Transtromer,İsveççe,Yarım Kalmış Gökyüzü,Şiir
-38,Çin,2012,Mo Yan,Çince,Kızıl Darı Tarlaları,Roman
-39,Kanada,2013,Alice Munro,İngilizce,Firar,Öykü
-40,Fransa,2014,Patrick Modiano,Fransızca,Karanlık Dükkanlar Sokağı,Roman
-41,Belarus,2015,Svetlana Aleksiyeviç,Rusça,Çernobil Duası,Belgesel anlatı
-42,ABD,2016,Bob Dylan,İngilizce,Blowin' in the Wind,Şarkı sözü
-43,Birleşik Krallık,2017,Kazuo Ishiguro,İngilizce,Günden Kalanlar,Roman
-44,Polonya,2018,Olga Tokarczuk,Lehçe,Koşucular,Roman
-45,Avusturya,2019,Peter Handke,Almanca,Kalecinin Penaltı Anındaki Endişesi,Roman
-46,ABD,2020,Louise Glück,İngilizce,Yaban Süseni,Şiir
-47,Tanzanya,2021,Abdulrazak Gurnah,İngilizce,Cennet,Roman
-48,Fransa,2022,Annie Ernaux,Fransızca,Seneler,Otobiyografik anlatı
-49,Norveç,2023,Jon Fosse,Norveççe,Septology,Roman ve tiyatro
-50,Güney Kore,2024,Han Kang,Korece,Vejetaryen,Roman
-51,Macaristan,2025,Laszlo Krasznahorkai,Macarca,Şeytan Tangosu,Roman
+No,Ülke,Yıl,Yazar,Yazdığı Dil,Öne Çıkan Eseri,Başlıca Türü,Görsel
+1,İtalya,1975,Eugenio Montale,İtalyanca,Mürekkep Balığı Kemikleri,Şiir,https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Eugenio_Montale.jpg/330px-Eugenio_Montale.jpg
+2,ABD,1976,Saul Bellow,İngilizce,Herzog,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Saul_Bellow_%28Herzog_portrait%29.jpg/330px-Saul_Bellow_%28Herzog_portrait%29.jpg
+3,İspanya,1977,Vicente Aleixandre,İspanyolca,Yıkım ya da Aşk,Şiir,https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Spaanse_dichter_en_nobelprijswinnaar_Vicente_Alexandre%2C_Bestanddeelnr_929-3851.jpg/330px-Spaanse_dichter_en_nobelprijswinnaar_Vicente_Alexandre%2C_Bestanddeelnr_929-3851.jpg
+4,ABD,1978,Isaac Bashevis Singer,Yidiş,Köle,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Isaac_Bashevis_Singer_%28Gotfryd%29.jpg/330px-Isaac_Bashevis_Singer_%28Gotfryd%29.jpg
+5,Yunanistan,1979,Odysseas Elytis,Yunanca,Aksiyon Esti,Şiir,https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Odysseas_Elytis_1974.jpg/330px-Odysseas_Elytis_1974.jpg
+6,Polonya,1980,Czeslaw Milosz,Lehçe,Tutsak Edilmiş Akıl,Şiir ve deneme,https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Czeslaw_Milosz_3_ap.tif/lossy-page1-330px-Czeslaw_Milosz_3_ap.tif.jpg
+7,Birleşik Krallık,1981,Elias Canetti,Almanca,Körleşme,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Elias_Canetti_2.jpg/330px-Elias_Canetti_2.jpg
+8,Kolombiya,1982,Gabriel Garcia Marquez,İspanyolca,Yüzyıllık Yalnızlık,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Gabriel_Garcia_Marquez.jpg/330px-Gabriel_Garcia_Marquez.jpg
+9,Birleşik Krallık,1983,William Golding,İngilizce,Sineklerin Tanrısı,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/William_Golding_1983.jpg/330px-William_Golding_1983.jpg
+10,Çekoslovakya,1984,Jaroslav Seifert,Çekçe,Dünyanın Bütün Güzellikleri,Şiir,https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Jaroslav_Seifert_1981_foto_Hana_Hamplov%C3%A1.jpg/330px-Jaroslav_Seifert_1981_foto_Hana_Hamplov%C3%A1.jpg
+11,Fransa,1985,Claude Simon,Fransızca,Flander Yolu,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Claude_Simon_1967.jpg/330px-Claude_Simon_1967.jpg
+12,Nijerya,1986,Wole Soyinka,İngilizce,Ölüm ve Kralın Atlısı,Tiyatro,https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Wole_Soyinka_in_2018_%283x4_cropped%29.jpg/330px-Wole_Soyinka_in_2018_%283x4_cropped%29.jpg
+13,ABD,1987,Joseph Brodsky,Rusça ve İngilizce,Bir Buçuk Odada,Şiir ve deneme,https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Joseph_Brodsky_1988.jpg/330px-Joseph_Brodsky_1988.jpg
+14,Mısır,1988,Necib Mahfuz,Arapça,Midak Sokağı,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Naguib_Mahfouz_HR.jpg/330px-Naguib_Mahfouz_HR.jpg
+15,İspanya,1989,Camilo Jose Cela,İspanyolca,Pascual Duarte'nin Ailesi,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Camilo_Jos%C3%A9_Cela._Fototeca._Biblioteca_Virtual_del_Patrimonio_Bibliogr%C3%A1fico.jpg/330px-Camilo_Jos%C3%A9_Cela._Fototeca._Biblioteca_Virtual_del_Patrimonio_Bibliogr%C3%A1fico.jpg
+16,Meksika,1990,Octavio Paz,İspanyolca,Yalnızlık Dolambacı,Şiir ve deneme,https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Octavio_Paz_-_1988_Malm%C3%B6.jpg/330px-Octavio_Paz_-_1988_Malm%C3%B6.jpg
+17,Güney Afrika,1991,Nadine Gordimer,İngilizce,Koruyucu,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Nadine_Gordimer_01.JPG/330px-Nadine_Gordimer_01.JPG
+18,Saint Lucia,1992,Derek Walcott,İngilizce,Omeros,Şiir,https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Derek_Walcott.jpg/330px-Derek_Walcott.jpg
+19,ABD,1993,Toni Morrison,İngilizce,Sevilen,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Toni_Morrison.jpg/330px-Toni_Morrison.jpg
+20,Japonya,1994,Kenzaburo Oe,Japonca,Kişisel Bir Sorun,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Paris_-_Salon_du_livre_2012_-_Kenzabur%C5%8D_%C5%8Ce_-_003.jpg/330px-Paris_-_Salon_du_livre_2012_-_Kenzabur%C5%8D_%C5%8Ce_-_003.jpg
+21,İrlanda,1995,Seamus Heaney,İngilizce,Bir Doğabilimcinin Ölümü,Şiir,https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Seamus_Heaney%2C_Irish_poet%2C_brightened_%28cropped%29.jpg/330px-Seamus_Heaney%2C_Irish_poet%2C_brightened_%28cropped%29.jpg
+22,Polonya,1996,Wislawa Szymborska,Lehçe,Bitti Başlıyor,Şiir,https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Wis%C5%82awa_Szymborska_2009.10.23_%281%29.jpg/330px-Wis%C5%82awa_Szymborska_2009.10.23_%281%29.jpg
+23,İtalya,1997,Dario Fo,İtalyanca,Bir Anarşistin Kaza Sonucu Ölümü,Tiyatro,https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Dario_Fo_in_Venice_Film_Festival_02_%28cropped%29.jpg/330px-Dario_Fo_in_Venice_Film_Festival_02_%28cropped%29.jpg
+24,Portekiz,1998,Jose Saramago,Portekizce,Körlük,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/1999-Saramago_a_Siena.jpg/330px-1999-Saramago_a_Siena.jpg
+25,Almanya,1999,Günter Grass,Almanca,Teneke Trampet,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Europese_conferentie_van_schrijvers_Haagse_Treffen_in_Kurhaus_te_Scheveningen%2C_Bestanddeelnr_932-1798.jpg/330px-Europese_conferentie_van_schrijvers_Haagse_Treffen_in_Kurhaus_te_Scheveningen%2C_Bestanddeelnr_932-1798.jpg
+26,Fransa,2000,Gao Xingjian,Çince,Ruh Dağı,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Gao_Xingjian_%282012%2C_cropped%29.jpg/330px-Gao_Xingjian_%282012%2C_cropped%29.jpg
+27,Birleşik Krallık,2001,V. S. Naipaul,İngilizce,Bir Nehir Dönemeci,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/VS_Naipaul_2016_Dhaka.jpg/330px-VS_Naipaul_2016_Dhaka.jpg
+28,Macaristan,2002,Imre Kertesz,Macarca,Kadersizlik,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Oliver_Mark_-_Imre_Kert%C3%A9sz%2C_Berlin_2005.jpg/330px-Oliver_Mark_-_Imre_Kert%C3%A9sz%2C_Berlin_2005.jpg
+29,Güney Afrika,2003,J. M. Coetzee,İngilizce,Utanç,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/J._M._Coetzee_Nov_2023_headshot.jpg/330px-J._M._Coetzee_Nov_2023_headshot.jpg
+30,Avusturya,2004,Elfriede Jelinek,Almanca,Piyanist,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Elfriede_jelinek_2004_small.jpg/330px-Elfriede_jelinek_2004_small.jpg
+31,Birleşik Krallık,2005,Harold Pinter,İngilizce,Doğum Günü Partisi,Tiyatro,https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Harold_Pinter_1962.jpg/330px-Harold_Pinter_1962.jpg
+32,Türkiye,2006,Orhan Pamuk,Türkçe,Benim Adım Kırmızı,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Orhan_Pamuk_2009_Shankbone.jpg/330px-Orhan_Pamuk_2009_Shankbone.jpg
+33,Birleşik Krallık,2007,Doris Lessing,İngilizce,Altın Defter,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Doris_Lessing_3.jpg/330px-Doris_Lessing_3.jpg
+34,Fransa,2008,J. M. G. Le Clezio,Fransızca,Tutanak,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Jean-Marie_Gustave_Le_Cl%C3%A9zio-press_conference_Dec_06th%2C_2008-9_%28cropped%29.jpg/330px-Jean-Marie_Gustave_Le_Cl%C3%A9zio-press_conference_Dec_06th%2C_2008-9_%28cropped%29.jpg
+35,Almanya,2009,Herta Müller,Almanca,Nefes Salıncağı,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Herta_M%C3%BCller_Brucknerhaus_Linz_2025_BHO-4188.jpg/330px-Herta_M%C3%BCller_Brucknerhaus_Linz_2025_BHO-4188.jpg
+36,Peru,2010,Mario Vargas Llosa,İspanyolca,Teke Şenliği,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Mario_Vargas_Llosa_LCCN2020733847_%28cropped%29.png/330px-Mario_Vargas_Llosa_LCCN2020733847_%28cropped%29.png
+37,İsveç,2011,Tomas Transtromer,İsveççe,Yarım Kalmış Gökyüzü,Şiir,https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Tomas_Transtr%C3%B6mer_2012-05-04_001_%28cropped%29.jpg/330px-Tomas_Transtr%C3%B6mer_2012-05-04_001_%28cropped%29.jpg
+38,Çin,2012,Mo Yan,Çince,Kızıl Darı Tarlaları,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/MoYan_Hamburg_2008.jpg/330px-MoYan_Hamburg_2008.jpg
+39,Kanada,2013,Alice Munro,İngilizce,Firar,Öykü,https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Alice_Munro_2006_%28cropped%29.jpg/330px-Alice_Munro_2006_%28cropped%29.jpg
+40,Fransa,2014,Patrick Modiano,Fransızca,Karanlık Dükkanlar Sokağı,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Patrick_Modiano_6_dec_2014_-_22.jpg/330px-Patrick_Modiano_6_dec_2014_-_22.jpg
+41,Belarus,2015,Svetlana Aleksiyeviç,Rusça,Çernobil Duası,Belgesel anlatı,https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Svetlana_Alexievich_asv2024-01.jpg/330px-Svetlana_Alexievich_asv2024-01.jpg
+42,ABD,2016,Bob Dylan,İngilizce,Blowin' in the Wind,Şarkı sözü,https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/DylanYoungKilkenny140719v2_%2850_of_52%29_%2852246124397%29_%28cropped%29.jpg/330px-DylanYoungKilkenny140719v2_%2850_of_52%29_%2852246124397%29_%28cropped%29.jpg
+43,Birleşik Krallık,2017,Kazuo Ishiguro,İngilizce,Günden Kalanlar,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/MKr377543_Kazuo_Ishiguro_%28A_Pale_View_of_Hills%2C_Cannes_2025%29.jpg/330px-MKr377543_Kazuo_Ishiguro_%28A_Pale_View_of_Hills%2C_Cannes_2025%29.jpg
+44,Polonya,2018,Olga Tokarczuk,Lehçe,Koşucular,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Olga_Tokarczuk-9739.jpg/330px-Olga_Tokarczuk-9739.jpg
+45,Avusturya,2019,Peter Handke,Almanca,Kalecinin Penaltı Anındaki Endişesi,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Peter-handke.jpg/330px-Peter-handke.jpg
+46,ABD,2020,Louise Glück,İngilizce,Yaban Süseni,Şiir,https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Louise_Gl%C3%BCck_circa_1977.jpg/330px-Louise_Gl%C3%BCck_circa_1977.jpg
+47,Tanzanya,2021,Abdulrazak Gurnah,İngilizce,Cennet,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Abdulrazak_Gurnah_2024_%28cropped%29.jpg/330px-Abdulrazak_Gurnah_2024_%28cropped%29.jpg
+48,Fransa,2022,Annie Ernaux,Fransızca,Seneler,Otobiyografik anlatı,https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Annie_Ernaux_in_2022_%284_av_11%29.jpg/330px-Annie_Ernaux_in_2022_%284_av_11%29.jpg
+49,Norveç,2023,Jon Fosse,Norveççe,Septology,Roman ve tiyatro,https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Writer_Jon_Fosse_%28cropped%29.jpg/330px-Writer_Jon_Fosse_%28cropped%29.jpg
+50,Güney Kore,2024,Han Kang,Korece,Vejetaryen,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Han_Kang%2C_2024_Nobel_Prize_Laureate_in_Literature_%28cropped%29.jpg/330px-Han_Kang%2C_2024_Nobel_Prize_Laureate_in_Literature_%28cropped%29.jpg
+51,Macaristan,2025,Laszlo Krasznahorkai,Macarca,Şeytan Tangosu,Roman,https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Krasznahorkai_L%C3%A1szl%C3%B3_%28D%C3%A9ri_Mikl%C3%B3s%29_%283x4_cropped%29.jpg/330px-Krasznahorkai_L%C3%A1szl%C3%B3_%28D%C3%A9ri_Mikl%C3%B3s%29_%283x4_cropped%29.jpg

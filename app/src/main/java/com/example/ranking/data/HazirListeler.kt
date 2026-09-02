@@ -30,7 +30,8 @@ object HazirListeler {
                 HazirListe("22_imparatorluklar.csv", "İmparatorluklar", 52, false, "Kuruluş, başkent ve sınırlarıyla imparatorluklar"),
                 HazirListe("23_savaslar.csv", "Savaşlar", 55, false, "Taraflar ve sonuçlarıyla önemli savaşlar"),
                 HazirListe("24_kumandanlar.csv", "Kumandanlar", 50, true, "Ünlü zaferleriyle askeri komutanlar"),
-                HazirListe("25_devlet_adamlari.csv", "Devlet Adamları", 50, true, "Görev ve icraatlarıyla devlet adamları")
+                HazirListe("25_devlet_adamlari.csv", "Devlet Adamları", 50, true, "Görev ve icraatlarıyla devlet adamları"),
+                HazirListe("53_antik_uygarliklar.csv", "Antik Uygarlıklar", 40, false, "Merkez, yazı sistemi ve sona erişleriyle uygarlıklar")
             )
         ),
         HazirListeKategorisi(
@@ -42,7 +43,19 @@ object HazirListeler {
                 HazirListe("06_sehirler.csv", "Şehirler", 90, false, "Nüfus ve özellikleriyle dünya şehirleri"),
                 HazirListe("07_goller.csv", "Göller", 45, false, "Yüzölçümü ve derinlikleriyle göller"),
                 HazirListe("08_nehirler.csv", "Nehirler", 55, false, "Uzunluk ve güzergâhlarıyla nehirler"),
-                HazirListe("09_ovalar.csv", "Ovalar", 30, false, "Türkiye'nin önemli ovaları")
+                HazirListe("09_ovalar.csv", "Ovalar", 45, false, "Türkiye'nin önemli ovaları"),
+                HazirListe("52_turkiye_illeri.csv", "Türkiye İlleri", 81, false, "Plaka, bölge, nüfus ve yüzölçümüyle 81 il")
+            )
+        ),
+        HazirListeKategorisi(
+            "Toplum ve İnsan",
+            listOf(
+                HazirListe("49_dunya_dilleri.csv", "Dünya Dilleri", 31, false, "Konuşan sayısı, dil ailesi ve alfabesiyle diller"),
+                HazirListe("50_psikoloji_akimlari.csv", "Psikoloji Akımları", 34, false, "Öncüsü, temel kavramı ve eseriyle akımlar"),
+                HazirListe("51_sosyoloji_kuramcilari.csv", "Sosyoloji Kuramcıları", 38, false, "İbn Haldun'dan Castells'e kuram ve kavramlar"),
+                HazirListe("54_dunya_dinleri.csv", "Dünya Dinleri", 32, false, "Kurucusu, kutsal metni ve inanan sayısıyla inanç sistemleri"),
+                HazirListe("55_ekonomi_kuramcilari.csv", "Ekonomi Kuramcıları", 36, false, "Ekol, temel eser ve Nobel yılıyla iktisatçılar"),
+                HazirListe("56_unlu_psikoloji_deneyleri.csv", "Ünlü Psikoloji Deneyleri", 34, false, "Bulgusu ve etik tartışmasıyla klasik deneyler")
             )
         ),
         HazirListeKategorisi(
@@ -56,12 +69,21 @@ object HazirListeler {
                 HazirListe("20_bitkiler.csv", "Bitkiler", 55, true, "Familya, tip ve kullanımlarıyla bitkiler"),
                 HazirListe("21_mikroplar_hastaliklar.csv", "Mikroplar ve Hastalıklar", 45, false, "Etken, bulaşma ve belirtileriyle hastalıklar"),
                 HazirListe("15_yiyecekler.csv", "Yiyecekler", 60, false, "Kalori, protein ve lif değerleriyle yiyecekler"),
-                HazirListe("37_gunes_sistemi.csv", "Güneş Sistemi", 35, false, "Çap, keşif yılı ve uzaklıklarıyla gök cisimleri"),
+                HazirListe("37_gunes_sistemi.csv", "Güneş Sistemi", 50, true, "Çap, keşif yılı ve uzaklıklarıyla gök cisimleri"),
+                HazirListe("41_matematik_sabitleri.csv", "Matematik Sabitleri", 40, false, "Değer, tür ve kullanım alanlarıyla ünlü sayılar"),
+                HazirListe("42_unlu_matematikciler.csv", "Ünlü Matematikçiler", 50, false, "Thales'ten Tao'ya katkılarıyla matematikçiler"),
+                HazirListe("43_fizik_yasalari.csv", "Fizik Yasaları", 42, false, "Formül, bulan ve günlük hayattaki karşılığıyla yasalar"),
+                HazirListe("44_kimyasal_bilesikler.csv", "Kimyasal Bileşikler", 45, false, "Formül, molekül ağırlığı ve kullanımıyla bileşikler"),
+                HazirListe("45_insan_vucudu.csv", "İnsan Vücudu", 40, false, "Sistem, ağırlık ve görevleriyle organlar"),
+                HazirListe("46_hucre_ve_biyomolekuller.csv", "Hücre ve Biyomoleküller", 40, false, "Organeller ve yaşamın yapı taşları"),
+                HazirListe("47_unlu_bilimsel_deneyler.csv", "Ünlü Bilimsel Deneyler", 42, false, "Eratosthenes'ten kara delik görüntüsüne deneyler"),
+                HazirListe("48_matematik_teoremleri.csv", "Matematik Teoremleri", 40, false, "Kanıt yılı ve zorluğuyla ünlü teoremler"),
                 // Sıralama sistemini sınamak için: 1-100 karışık. Büyük sayıyı
                 // seçerek oynanır, sonuç 100'den 1'e sıralı çıkmalı.
                 HazirListe("33_sayilar_1_100_test.csv", "Sayılar 1-100 (Test)", 100, false, "Sistemi sınamak için karışık 100 sayı"),
                 // İki İsviçre varyantını kıyaslamak için: aynı dizilişin
                 // simülasyon eşi SiralamaKalitesiKarsilastirmaTest.n200'de
+                HazirListe("72_uzay_gorevleri.csv", "Uzay Görevleri", 58, false, "Sputnik'ten Chandrayaan'a ajans, hedef ve başarılarıyla görevler"),
                 HazirListe("34_sayilar_1_200_test.csv", "Sayılar 1-200 (Test)", 200, false, "İsviçre varyantlarını kıyaslamak için 200 sayı")
             )
         ),
@@ -73,13 +95,15 @@ object HazirListeler {
                 HazirListe("26_filmler.csv", "Filmler", 55, true, "Sinema tarihinin önemli filmleri"),
                 HazirListe("27_resimler.csv", "Tablolar", 50, true, "Dünyaca ünlü tablolar"),
                 HazirListe("28_fotograflar.csv", "Fotoğraflar", 40, true, "Tarihe geçen fotoğraflar"),
-                HazirListe("29_heykeller.csv", "Heykeller", 27, true, "Ünlü heykeller ve anıtlar"),
+                HazirListe("29_heykeller.csv", "Heykeller", 40, true, "Ünlü heykeller ve anıtlar"),
                 HazirListe("30_yapilar.csv", "Yapılar", 70, true, "Mimari açıdan önemli yapılar"),
-                HazirListe("31_muzik_aletleri.csv", "Müzik Aletleri", 35, true, "Türk ve dünya müzik aletleri"),
+                HazirListe("31_muzik_aletleri.csv", "Müzik Aletleri", 50, true, "Türk ve dünya müzik aletleri"),
                 HazirListe("02_sebnem_ferah_sarkilari.csv", "Şebnem Ferah Şarkıları", 85, false, "Albümleriyle Şebnem Ferah şarkıları"),
                 HazirListe("32_sebnem_ferah_sozleriyle.csv", "Şebnem Ferah — Sözleriyle", 80, false, "Şarkı sözleri okunabilir 80 şarkı"),
-                HazirListe("38_klasik_besteciler.csv", "Klasik Besteciler", 52, false, "Dönem, ülke ve ünlü eserleriyle besteciler"),
-                HazirListe("36_nobel_edebiyat_odulleri.csv", "Nobel Edebiyat Ödülleri", 51, false, "1975-2025 arası Nobel Edebiyat ödüllü yazarlar")
+                HazirListe("38_klasik_besteciler.csv", "Klasik Besteciler", 52, true, "Dönem, ülke ve ünlü eserleriyle besteciler"),
+                HazirListe("36_nobel_edebiyat_odulleri.csv", "Nobel Edebiyat Ödülleri", 51, true, "1975-2025 arası Nobel Edebiyat ödüllü yazarlar"),
+                HazirListe("68_tv_dizileri.csv", "TV Dizileri", 64, false, "Ülke, yıl ve kanallarıyla dünya ve Türkiye dizileri"),
+                HazirListe("69_animasyon_filmleri.csv", "Animasyon Filmleri", 68, false, "Stüdyo, yönetmen ve tekniğiyle animasyon sineması")
             )
         ),
         HazirListeKategorisi(
@@ -88,8 +112,13 @@ object HazirListeler {
                 HazirListe("17_otomobil_markalari.csv", "Otomobil Markaları", 50, false, "Kuruluş ve grup bilgileriyle markalar"),
                 HazirListe("16_avrupa_futbol_kulupleri.csv", "Avrupa Futbol Kulüpleri", 55, true, "Kuruluş ve kupalarıyla kulüpler"),
                 HazirListe("40_programlama_dilleri.csv", "Programlama Dilleri", 50, false, "Çıkış yılı, tasarımcı ve paradigmalarıyla diller"),
-                HazirListe("35_dunya_kupasi_turnuvalari.csv", "Dünya Kupası Turnuvaları", 23, false, "1930-2026 arası bütün Dünya Kupaları"),
-                HazirListe("39_yaz_olimpiyatlari.csv", "Yaz Olimpiyatları", 30, false, "1896-2024 arası bütün yaz olimpiyatları")
+                HazirListe("35_dunya_kupasi_turnuvalari.csv", "Dünya Kupası Turnuvaları", 23, true, "1930-2026 arası bütün Dünya Kupaları"),
+                HazirListe("39_yaz_olimpiyatlari.csv", "Yaz Olimpiyatları", 30, false, "1896-2024 arası bütün yaz olimpiyatları"),
+                HazirListe("65_olimpik_spor_dallari.csv", "Olimpik Spor Dalları", 55, false, "Olimpiyata giriş yılı ve yarışma biçimleriyle branşlar"),
+                HazirListe("66_efsane_sporcular.csv", "Efsane Sporcular", 55, false, "Branş, dönem ve ünvanlarıyla çok branşlı sporcular"),
+                HazirListe("67_bilgisayar_oyunlari.csv", "Bilgisayar Oyunları", 61, false, "Çıkış yılı, geliştirici ve platformlarıyla oyunlar"),
+                HazirListe("70_teknoloji_sirketleri.csv", "Teknoloji Şirketleri", 59, false, "Kuruluş yılı, kurucu ve ürünleriyle şirketler"),
+                HazirListe("71_icatlar_ve_mucitleri.csv", "İcatlar ve Mucitleri", 58, false, "Matbaadan CRISPR'a yıl, mucit ve etkileriyle icatlar")
             )
         )
     )

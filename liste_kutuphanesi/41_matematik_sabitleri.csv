@@ -1,0 +1,41 @@
+No,Alan,Yaklaşık Değer,Sabit,Simge,Sayı Türü,Bilinen/Adlandırma Yılı,Adını Aldığı Kişi,Başlıca Kullanım Alanı
+1,Geometri,3.14159265,Pi,π,Aşkın,Antik çağ,-,Çember ve küre hesapları
+2,Analiz,2.71828183,Euler sayısı,e,Aşkın,1683,Leonhard Euler,Üstel büyüme ve logaritma
+3,Geometri,1.61803399,Altın oran,φ,İrrasyonel cebirsel,Antik çağ,-,Oran ve estetik geometri
+4,Sayı teorisi,1.41421356,İki'nin karekökü,√2,İrrasyonel cebirsel,Antik çağ,-,Kare köşegeni ve A serisi kâğıt
+5,Sayı teorisi,1.73205081,Üç'ün karekökü,√3,İrrasyonel cebirsel,Antik çağ,-,Eşkenar üçgen yüksekliği
+6,Sayı teorisi,2.23606798,Beş'in karekökü,√5,İrrasyonel cebirsel,Antik çağ,-,Altın oranın tanımında
+7,Analiz,0.57721566,Euler-Mascheroni sabiti,γ,Bilinmiyor,1734,Leonhard Euler,Harmonik seri ve logaritma farkı
+8,Geometri,6.28318531,Tau,τ,Aşkın,2010,-,Tam çember açısı (2π)
+9,Analiz,1.64493407,Basel sabiti,ζ(2),Aşkın,1735,Leonhard Euler,Zeta fonksiyonu ve olasılık
+10,Sayı teorisi,1.20205690,Apéry sabiti,ζ(3),İrrasyonel,1979,Roger Apéry,Zeta fonksiyonu ve kuantum elektrodinamiği
+11,Kaos teorisi,4.66920161,Feigenbaum delta,δ,Bilinmiyor,1975,Mitchell Feigenbaum,Periyot katlanması ve kaosa geçiş
+12,Kaos teorisi,2.50290787,Feigenbaum alfa,α,Bilinmiyor,1975,Mitchell Feigenbaum,Kaotik sistemlerin ölçeklenmesi
+13,Analiz,0.91596559,Catalan sabiti,G,Bilinmiyor,1864,Eugène Catalan,Kombinatorik ve integral hesapları
+14,Sayı teorisi,2.68545200,Khinchin sabiti,K,Bilinmiyor,1934,Aleksandr Khinchin,Sürekli kesirlerin geometrik ortalaması
+15,Geometri,2.41421356,Gümüş oran,δs,İrrasyonel cebirsel,-,-,Sekizgen geometrisi ve Pell dizisi
+16,Geometri,1.32471796,Plastik sayı,ρ,İrrasyonel cebirsel,1928,Hans van der Laan,Mimari oranlar ve Padovan dizisi
+17,Analiz,23.14069263,Gelfond sabiti,e^π,Aşkın,1929,Aleksandr Gelfond,Aşkınlık teorisi
+18,Analiz,2.66514414,Gelfond-Schneider sabiti,2^√2,Aşkın,1934,Gelfond ve Schneider,Hilbert'in 7. probleminin çözümü
+19,Sayı teorisi,1.60669515,Erdős-Borwein sabiti,E,İrrasyonel,1948,Paul Erdős,Mersenne sayılarının ters toplamı
+20,Sayı teorisi,1.30357727,Conway sabiti,λ,İrrasyonel cebirsel,1987,John Conway,Bak-ve-söyle dizisinin büyüme hızı
+21,Sayı teorisi,1.45136924,Ramanujan-Soldner sabiti,μ,Bilinmiyor,1809,Johann von Soldner,Logaritmik integralin sıfırı
+22,Analiz,1.28242713,Glaisher-Kinkelin sabiti,A,Bilinmiyor,-,Glaisher ve Kinkelin,Hiperfaktöriyel asimptotiği
+23,Sayı teorisi,1.30637789,Mills sabiti,θ,Bilinmiyor,1947,William Mills,Asal üreten formül
+24,Analiz,0.56714329,Omega sabiti,Ω,Aşkın,-,-,Lambert W fonksiyonu
+25,Sayı teorisi,1.90216058,Brun sabiti,B2,Bilinmiyor,1919,Viggo Brun,İkiz asalların ters toplamı
+26,Sayı teorisi,0.26149721,Meissel-Mertens sabiti,M,Bilinmiyor,1874,Meissel ve Mertens,Asalların ters toplamının asimptotiği
+27,Sayı teorisi,0.76422365,Landau-Ramanujan sabiti,b,Bilinmiyor,1908,Landau ve Ramanujan,İki kare toplamı olan sayıların yoğunluğu
+28,Sayı teorisi,2.58498175,Sierpiński sabiti,K,Bilinmiyor,-,Wacław Sierpiński,Gauss tam sayı problemi
+29,Analiz,1.45607494,Backhouse sabiti,B,Bilinmiyor,1995,Nigel Backhouse,Asal katsayılı kuvvet serileri
+30,Analiz,2.62205755,Lemniskat sabiti,ϖ,Aşkın,-,-,Lemniskat eğrisinin çevresi
+31,Olasılık,0.62432999,Golomb-Dickman sabiti,λ,Bilinmiyor,-,Golomb ve Dickman,Rastgele permütasyonların en uzun döngüsü
+32,Sayı teorisi,0.12345678,Champernowne sayısı,C10,Aşkın,1933,David Champernowne,Normal sayıların ilk açık örneği
+33,Sayı teorisi,0.11000100,Liouville sayısı,L,Aşkın,1844,Joseph Liouville,İlk kanıtlanmış aşkın sayı
+34,Analiz,0.83462684,Gauss sabiti,G,Aşkın,-,Carl Friedrich Gauss,Aritmetik-geometrik ortalama
+35,Sayı teorisi,0.66016182,Asal ikiz sabiti,C2,Bilinmiyor,-,-,İkiz asal yoğunluğu tahmini
+36,Analiz,0.69314718,İki'nin doğal logaritması,ln 2,Aşkın,-,-,Yarılanma süresi hesapları
+37,Analiz,1.77245385,Pi'nin karekökü,√π,Aşkın,-,-,Gama fonksiyonu ve Gauss integrali
+38,Sayı teorisi,1.66168794,Somos ikinci dereceden yineleme sabiti,σ,Bilinmiyor,-,Michael Somos,Yinelemeli çarpım limitleri
+39,Kombinatorik,2.29558714,Üniversal parabolik sabit,P,Aşkın,-,-,Parabol yay uzunluğu oranı
+40,Sayı teorisi,0.37395581,Artin sabiti,A,Bilinmiyor,1927,Emil Artin,İlkel kök yoğunluğu varsayımı

@@ -1,0 +1,60 @@
+No,Ülke,Kuruluş Yılı,Şirket,Kurucular,Ana Faaliyet Alanı,Merkez,Öne Çıkan Ürünü
+1,ABD,1911,IBM,Charles Ranlett Flint,Bilişim ve danışmanlık,Armonk,Ana bilgisayarlar
+2,ABD,1939,Hewlett-Packard,Bill Hewlett ve Dave Packard,Bilgisayar donanımı,Palo Alto,Yazıcılar ve kişisel bilgisayarlar
+3,Japonya,1946,Sony,Masaru Ibuka ve Akio Morita,Tüketici elektroniği,Tokyo,Walkman ve PlayStation
+4,Japonya,1937,Toyota,Kiichiro Toyoda,Otomotiv,Toyota,Hibrit otomobiller
+5,Güney Kore,1938,Samsung,Lee Byung-chul,Elektronik ve yarı iletken,Suwon,Akıllı telefonlar ve bellek yongaları
+6,Japonya,1889,Nintendo,Fusajiro Yamauchi,Video oyunları,Kyoto,Oyun konsolları
+7,ABD,1968,Intel,Robert Noyce ve Gordon Moore,Yarı iletken,Santa Clara,Mikroişlemciler
+8,ABD,1969,AMD,Jerry Sanders,Yarı iletken,Santa Clara,İşlemciler ve ekran kartları
+9,ABD,1975,Microsoft,Bill Gates ve Paul Allen,Yazılım ve bulut,Redmond,Windows ve Office
+10,ABD,1976,Apple,Steve Jobs ve Steve Wozniak,Tüketici elektroniği,Cupertino,iPhone ve Mac
+11,ABD,1977,Oracle,Larry Ellison,Veritabanı ve kurumsal yazılım,Austin,İlişkisel veritabanı
+12,ABD,1982,Adobe,John Warnock ve Charles Geschke,Yaratıcı yazılım,San Jose,Photoshop ve PDF
+13,ABD,1984,Cisco,Leonard Bosack ve Sandy Lerner,Ağ donanımı,San Jose,Yönlendiriciler
+14,ABD,1984,Dell,Michael Dell,Bilgisayar donanımı,Round Rock,Kişisel bilgisayarlar
+15,ABD,1993,NVIDIA,Jensen Huang,Grafik ve yapay zeka yongaları,Santa Clara,GPU'lar
+16,Tayvan,1987,TSMC,Morris Chang,Yarı iletken üretimi,Hsinchu,Sözleşmeli yonga üretimi
+17,Hollanda,1984,ASML,-,Yarı iletken üretim ekipmanı,Veldhoven,Litografi makineleri
+18,Güney Kore,1983,SK Hynix,-,Yarı iletken,Icheon,Bellek yongaları
+19,ABD,1994,Amazon,Jeff Bezos,E-ticaret ve bulut,Seattle,Amazon ve AWS
+20,ABD,1995,eBay,Pierre Omidyar,E-ticaret,San Jose,Açık artırma pazaryeri
+21,Çin,1999,Alibaba,Jack Ma,E-ticaret ve bulut,Hangzhou,Taobao ve Alipay
+22,ABD,1998,Google,Larry Page ve Sergey Brin,Arama ve reklam,Mountain View,Arama motoru ve Android
+23,ABD,1998,PayPal,Peter Thiel ve Max Levchin,Dijital ödeme,San Jose,Çevrimiçi ödeme
+24,Çin,1998,Tencent,Ma Huateng,İnternet ve oyun,Shenzhen,WeChat
+25,Çin,1987,Huawei,Ren Zhengfei,Telekomünikasyon,Shenzhen,Ağ altyapısı ve telefonlar
+26,Çin,2010,Xiaomi,Lei Jun,Tüketici elektroniği,Pekin,Akıllı telefonlar
+27,ABD,2004,Facebook,Mark Zuckerberg,Sosyal medya,Menlo Park,Facebook ve Instagram
+28,ABD,2006,Twitter,Jack Dorsey ve Evan Williams,Sosyal medya,San Francisco,Kısa mesaj akışı
+29,ABD,2005,YouTube,Steve Chen ve Chad Hurley,Video paylaşımı,San Bruno,Video platformu
+30,ABD,1997,Netflix,Reed Hastings ve Marc Randolph,Video akış hizmeti,Los Gatos,Akış platformu
+31,İsveç,2006,Spotify,Daniel Ek ve Martin Lorentzon,Müzik akış hizmeti,Stockholm,Müzik platformu
+32,ABD,2008,Airbnb,Brian Chesky ve Joe Gebbia,Konaklama pazaryeri,San Francisco,Kısa dönem kiralama
+33,ABD,2009,Uber,Travis Kalanick ve Garrett Camp,Ulaşım hizmeti,San Francisco,Çağrılı taşımacılık
+34,ABD,2003,Tesla,Martin Eberhard ve Marc Tarpenning,Elektrikli otomobil,Austin,Elektrikli araçlar
+35,ABD,2002,SpaceX,Elon Musk,Uzay ve fırlatma,Hawthorne,Falcon roketleri
+36,ABD,2013,Slack,Stewart Butterfield,Kurumsal iletişim,San Francisco,Ekip mesajlaşması
+37,ABD,2011,Snap,Evan Spiegel ve Bobby Murphy,Sosyal medya,Santa Monica,Snapchat
+38,Çin,2012,ByteDance,Zhang Yiming,Sosyal medya,Pekin,TikTok
+39,ABD,2008,GitHub,Tom Preston-Werner ve Chris Wanstrath,Yazılım geliştirme,San Francisco,Kod barındırma
+40,ABD,2015,OpenAI,Sam Altman ve Greg Brockman,Yapay zeka,San Francisco,Dil modelleri
+41,Birleşik Krallık,2010,DeepMind,Demis Hassabis,Yapay zeka,Londra,AlphaGo
+42,ABD,2021,Anthropic,Dario Amodei ve Daniela Amodei,Yapay zeka,San Francisco,Claude
+43,ABD,2012,Stripe,Patrick ve John Collison,Dijital ödeme,South San Francisco,Ödeme altyapısı
+44,ABD,2009,WhatsApp,Brian Acton ve Jan Koum,Mesajlaşma,Menlo Park,Anlık mesajlaşma
+45,ABD,2011,Zoom,Eric Yuan,Görüntülü iletişim,San Jose,Video konferans
+46,Kanada,2006,Shopify,Tobias Lütke,E-ticaret altyapısı,Ottawa,Çevrimiçi mağaza kurma
+47,ABD,2003,LinkedIn,Reid Hoffman,Profesyonel ağ,Sunnyvale,İş ağı platformu
+48,ABD,1985,Qualcomm,Irwin Jacobs,Kablosuz yonga,San Diego,Mobil işlemciler
+49,Birleşik Krallık,1990,ARM,-,Yonga mimarisi,Cambridge,İşlemci mimarisi lisansı
+50,Finlandiya,1865,Nokia,Fredrik Idestam,Telekomünikasyon,Espoo,Cep telefonları ve ağ altyapısı
+51,İsveç,1876,Ericsson,Lars Magnus Ericsson,Telekomünikasyon,Stockholm,Mobil şebeke altyapısı
+52,Almanya,1972,SAP,-,Kurumsal yazılım,Walldorf,Kurumsal kaynak planlama
+53,Japonya,1935,Fujitsu,-,Bilişim,Tokyo,Süper bilgisayarlar
+54,Japonya,1918,Panasonic,Konosuke Matsushita,Tüketici elektroniği,Kadoma,Pil ve elektronik
+55,Japonya,1917,Canon,-,Görüntüleme,Tokyo,Fotoğraf makineleri
+56,Tayvan,1976,Acer,Stan Shih,Bilgisayar donanımı,Taipei,Dizüstü bilgisayarlar
+57,Çin,1984,Lenovo,Liu Chuanzhi,Bilgisayar donanımı,Pekin,Dizüstü bilgisayarlar
+58,Rusya,1997,Yandex,Arkadi Voloj,Arama ve internet,-,Arama motoru
+59,Güney Kore,1999,Naver,Lee Hae-jin,Arama ve internet,Seongnam,Arama motoru ve Line

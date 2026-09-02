@@ -1,0 +1,43 @@
+No,Alan,Yıl,Deney,Bilim İnsanı,Ne Gösterdi,Ülke,Sonucun Etkisi
+1,Fizik,MÖ 240,Eratosthenes'in dünya ölçümü,Eratosthenes,Dünyanın çevresi gölge açısıyla ölçülebilir,Mısır,İlk gezegen ölçümü
+2,Fizik,MÖ 250,Arşimet ve taç problemi,Arşimet,Suya batan cismin taşırdığı hacim yoğunluğu verir,Sicilya,Kaldırma kuvvetinin keşfi
+3,Fizik,1590,Eğik düzlem deneyi,Galileo Galilei,Düşme hızı kütleden bağımsızdır,İtalya,Aristoteles fiziğinin yıkılması
+4,Fizik,1643,Cıva barometresi,Evangelista Torricelli,Hava basıncı ölçülebilir ve boşluk vardır,İtalya,Basınç kavramının doğuşu
+5,Fizik,1666,Prizma deneyi,Isaac Newton,Beyaz ışık renklerin karışımıdır,İngiltere,Modern optiğin kuruluşu
+6,Fizik,1752,Uçurtma deneyi,Benjamin Franklin,Yıldırım elektriksel bir olaydır,ABD,Paratonerin icadı
+7,Kimya,1774,Oksijenin keşfi,Joseph Priestley,Yanmayı sağlayan ayrı bir gaz vardır,İngiltere,Flojiston kuramının sonu
+8,Kimya,1789,Kütlenin korunumu deneyi,Antoine Lavoisier,Kapalı sistemde kütle değişmez,Fransa,Modern kimyanın kuruluşu
+9,Biyoloji,1796,İlk aşı denemesi,Edward Jenner,İnek çiçeği çiçek hastalığına bağışıklık verir,İngiltere,Aşı biliminin doğuşu
+10,Fizik,1798,Cavendish burulma terazisi,Henry Cavendish,Kütleçekim sabiti ölçülebilir,İngiltere,Dünyanın kütlesinin hesabı
+11,Fizik,1801,Çift yarık deneyi,Thomas Young,Işık dalga gibi girişim yapar,İngiltere,Dalga kuramının kabulü
+12,Kimya,1828,Üre sentezi,Friedrich Wöhler,Organik madde cansızdan üretilebilir,Almanya,Vitalizmin çöküşü
+13,Fizik,1831,Elektromanyetik indüksiyon,Michael Faraday,Değişen manyetik alan akım üretir,İngiltere,Jeneratör ve elektrik çağı
+14,Fizik,1851,Foucault sarkacı,Léon Foucault,Dünya kendi ekseninde döner,Fransa,Dönmenin doğrudan kanıtı
+15,Biyoloji,1856,Bezelye melezleme deneyleri,Gregor Mendel,Kalıtım belirli oranlarla aktarılır,Avusturya,Genetiğin kuruluşu
+16,Biyoloji,1859,Kuğu boyunlu şişe deneyi,Louis Pasteur,Canlı ancak canlıdan doğar,Fransa,Kendiliğinden oluşun reddi
+17,Fizik,1887,Michelson-Morley deneyi,Michelson ve Morley,Esir rüzgârı yoktur,ABD,Özel göreliliğe zemin
+18,Biyoloji,1897,Koşullu refleks deneyleri,Ivan Pavlov,Öğrenilmiş refleksler kurulabilir,Rusya,Davranışçılığın temeli
+19,Fizik,1897,Katot ışını tüpü,J. J. Thomson,Atomdan küçük parçacık vardır,İngiltere,Elektronun keşfi
+20,Fizik,1909,Yağ damlası deneyi,Robert Millikan,Elektrik yükü belirli bir birimin katıdır,ABD,Elektron yükünün ölçümü
+21,Fizik,1911,Altın folyo deneyi,Ernest Rutherford,Atomun kütlesi küçük bir çekirdekte toplanmıştır,İngiltere,Çekirdekli atom modeli
+22,Fizik,1919,Güneş tutulması gözlemi,Arthur Eddington,Kütleçekim ışığı büker,Brezilya ve Afrika,Genel göreliliğin doğrulanması
+23,Biyoloji,1928,Penisilinin keşfi,Alexander Fleming,Küf bakteri üremesini engeller,İngiltere,Antibiyotik çağı
+24,Biyoloji,1928,Griffith dönüşüm deneyi,Frederick Griffith,Bakteriler kalıtsal madde aktarır,İngiltere,DNA'nın işlevine ilk ipucu
+25,Fizik,1932,Nötronun keşfi,James Chadwick,Yüksüz çekirdek parçacığı vardır,İngiltere,Nükleer fizik ve fisyon
+26,Kimya,1953,Miller-Urey deneyi,Miller ve Urey,İlkel koşullarda amino asit oluşur,ABD,Yaşamın kökeni araştırmaları
+27,Biyoloji,1952,Hershey-Chase deneyi,Hershey ve Chase,Kalıtım maddesi DNA'dır protein değil,ABD,DNA'nın rolünün kesinleşmesi
+28,Biyoloji,1953,DNA çift sarmalı,Watson Crick ve Franklin,DNA sarmal bir merdivendir,İngiltere,Moleküler biyolojinin doğuşu
+29,Biyoloji,1958,Meselson-Stahl deneyi,Meselson ve Stahl,DNA yarı korunumlu eşlenir,ABD,Eşlenme mekanizmasının çözümü
+30,Psikoloji,1961,Bobo bebek deneyi,Albert Bandura,Saldırganlık gözlemle öğrenilir,ABD,Sosyal öğrenme kuramı
+31,Psikoloji,1963,Milgram itaat deneyi,Stanley Milgram,Sıradan insanlar otoriteye zarar verecek kadar itaat eder,ABD,Araştırma etiği tartışmaları
+32,Psikoloji,1971,Stanford hapishane deneyi,Philip Zimbardo,Rol ve ortam davranışı hızla değiştirir,ABD,Etik kuralların sıkılaştırılması
+33,Fizik,1964,Kozmik fon ışıması,Penzias ve Wilson,Evren sıcak bir başlangıçtan geldi,ABD,Büyük Patlama'nın kanıtı
+34,Fizik,1982,Aspect deneyi,Alain Aspect,Kuantum dolanıklığı gerçektir,Fransa,Bell eşitsizliğinin ihlali
+35,Biyoloji,1996,Koyun Dolly,Ian Wilmut,Yetişkin hücreden klonlama mümkündür,İskoçya,Klonlama tartışmaları
+36,Fizik,2012,Higgs bozonu gözlemi,CERN ekipleri,Kütle veren alan vardır,İsviçre,Standart Model'in tamamlanması
+37,Fizik,2015,Kütleçekim dalgası gözlemi,LIGO ekibi,Uzay-zaman dalgalanır,ABD,Yeni bir gözlem penceresi
+38,Fizik,2019,Kara delik görüntüsü,Event Horizon Telescope,Kara delik gölgesi görüntülenebilir,Uluslararası,İlk doğrudan kara delik görüntüsü
+39,Biyoloji,1990,İnsan Genom Projesi'nin başlaması,Uluslararası konsorsiyum,İnsan genomu dizilenebilir,Uluslararası,Kişiselleştirilmiş tıp
+40,Kimya,1909,Haber-Bosch sentezi,Fritz Haber,Havadan amonyak üretilebilir,Almanya,Yapay gübre ve nüfus artışı
+41,Fizik,1938,Nükleer fisyonun keşfi,Hahn ve Meitner,Ağır çekirdek bölünebilir,Almanya,Nükleer enerji ve silahlar
+42,Biyoloji,1861,Broca alanının keşfi,Paul Broca,Konuşma beynin belirli bir bölgesindedir,Fransa,Beyin işlev haritalaması

@@ -1,53 +1,53 @@
-No,Dönem,Yaşadığı Yıllar,Besteci,Ülke,Ünlü Eseri,Başlıca Türü,Doğum Yeri
-1,Erken Barok,1567-1643,Claudio Monteverdi,İtalya,Orfeo,Opera,Cremona
-2,Barok,1659-1695,Henry Purcell,İngiltere,Dido ve Aeneas,Opera,Londra
-3,Barok,1678-1741,Antonio Vivaldi,İtalya,Dört Mevsim,Konçerto,Venedik
-4,Barok,1681-1767,Georg Philipp Telemann,Almanya,Tafelmusik,Süit,Magdeburg
-5,Barok,1685-1750,Johann Sebastian Bach,Almanya,Brandenburg Konçertoları,Kantat ve füg,Eisenach
-6,Barok,1685-1759,Georg Friedrich Händel,Almanya-İngiltere,Mesih,Oratoryo,Halle
-7,Barok,1685-1757,Domenico Scarlatti,İtalya,Klavsen Sonatları,Sonat,Napoli
-8,Klasik (öncü),1714-1787,Christoph Willibald Gluck,Almanya,Orfeo ed Euridice,Opera,Erasbach
-9,Klasik,1732-1809,Joseph Haydn,Avusturya,Sürpriz Senfonisi,Senfoni,Rohrau
-10,Klasik,1756-1791,Wolfgang Amadeus Mozart,Avusturya,Sihirli Flüt,Opera,Salzburg
-11,Klasik-Romantik,1770-1827,Ludwig van Beethoven,Almanya,9. Senfoni,Senfoni,Bonn
-12,Romantik,1792-1868,Gioachino Rossini,İtalya,Sevil Berberi,Opera,Pesaro
-13,Romantik,1797-1828,Franz Schubert,Avusturya,Bitmemiş Senfoni,Lied,Viyana
-14,Romantik,1803-1869,Hector Berlioz,Fransa,Fantastik Senfoni,Senfoni,La Cote-Saint-Andre
-15,Romantik,1809-1847,Felix Mendelssohn,Almanya,Bir Yaz Gecesi Rüyası,Senfoni,Hamburg
-16,Romantik,1810-1849,Frederic Chopin,Polonya,Piyano Baladları,Piyano,Zelazowa Wola
-17,Romantik,1810-1856,Robert Schumann,Almanya,Kinderszenen,Piyano ve lied,Zwickau
-18,Romantik,1811-1886,Franz Liszt,Macaristan,Macar Rapsodileri,Piyano,Raiding
-19,Romantik,1813-1883,Richard Wagner,Almanya,Nibelungen Yüzüğü,Opera,Leipzig
-20,Romantik,1813-1901,Giuseppe Verdi,İtalya,Aida,Opera,Le Roncole
-21,Romantik,1818-1893,Charles Gounod,Fransa,Faust,Opera,Paris
-22,Romantik,1819-1880,Jacques Offenbach,Fransa,Hoffmann'ın Masalları,Operet,Köln
-23,Romantik,1822-1890,Cesar Franck,Belçika-Fransa,Re minör Senfoni,Senfoni,Liege
-24,Milliyetçi Romantik,1824-1884,Bedrich Smetana,Çekya,Vltava,Senfonik şiir,Litomysl
-25,Romantik,1824-1896,Anton Bruckner,Avusturya,7. Senfoni,Senfoni,Ansfelden
-26,Romantik,1825-1899,Johann Strauss II,Avusturya,Mavi Tuna,Vals,Viyana
-27,Romantik,1833-1897,Johannes Brahms,Almanya,Alman Requiemi,Senfoni,Hamburg
-28,Romantik,1835-1921,Camille Saint-Saens,Fransa,Hayvanlar Karnavalı,Süit,Paris
-29,Romantik,1838-1875,Georges Bizet,Fransa,Carmen,Opera,Paris
-30,Milliyetçi Romantik,1839-1881,Modest Mussorgsky,Rusya,Bir Sergiden Tablolar,Piyano,Karevo
-31,Romantik,1840-1893,Piyotr İlyiç Çaykovski,Rusya,Kuğu Gölü,Bale,Votkinsk
-32,Milliyetçi Romantik,1841-1904,Antonin Dvorak,Çekya,Yeni Dünya Senfonisi,Senfoni,Nelahozeves
-33,Milliyetçi Romantik,1843-1907,Edvard Grieg,Norveç,Peer Gynt,Süit,Bergen
-34,Milliyetçi Romantik,1844-1908,Nikolay Rimski-Korsakov,Rusya,Şehrazat,Senfonik süit,Tihvin
-35,Romantik,1845-1924,Gabriel Faure,Fransa,Requiem,Oda müziği,Pamiers
-36,Romantik,1857-1934,Edward Elgar,İngiltere,Enigma Varyasyonları,Orkestra,Broadheath
-37,Romantik,1858-1924,Giacomo Puccini,İtalya,Turandot,Opera,Lucca
-38,Geç Romantik,1860-1911,Gustav Mahler,Avusturya,5. Senfoni,Senfoni,Kalischt
-39,İzlenimci,1862-1918,Claude Debussy,Fransa,Ay Işığı,Piyano,Saint-Germain-en-Laye
-40,Geç Romantik,1864-1949,Richard Strauss,Almanya,Böyle Buyurdu Zerdüşt,Senfonik şiir,Münih
-41,Geç Romantik,1865-1957,Jean Sibelius,Finlandiya,Finlandia,Senfonik şiir,Hameenlinna
-42,Modern,1866-1925,Erik Satie,Fransa,Gymnopedies,Piyano,Honfleur
-43,Modern,1872-1958,Ralph Vaughan Williams,İngiltere,Tallis Fantezisi,Orkestra,Down Ampney
-44,Geç Romantik,1873-1943,Sergey Rahmaninov,Rusya,2. Piyano Konçertosu,Piyano,Semyonovo
-45,Atonal Modern,1874-1951,Arnold Schoenberg,Avusturya,Arınmış Gece,Oda müziği,Viyana
-46,İzlenimci,1875-1937,Maurice Ravel,Fransa,Bolero,Orkestra,Ciboure
-47,Modern,1881-1945,Bela Bartok,Macaristan,Mikrokosmos,Piyano,Nagyszentmiklos
-48,Modern,1882-1971,Igor Stravinski,Rusya,Bahar Ayini,Bale,Oranienbaum
-49,Modern,1891-1953,Sergey Prokofyev,Rusya,Peter ve Kurt,Orkestra,Sontsivka
-50,Modern,1898-1937,George Gershwin,ABD,Mavi Rapsodi,Orkestra,New York
-51,Modern,1906-1975,Dmitri Şostakoviç,Rusya,7. Senfoni (Leningrad),Senfoni,Saint Petersburg
-52,Modern,1913-1976,Benjamin Britten,İngiltere,Savaş Requiemi,Opera,Lowestoft
+No,Dönem,Yaşadığı Yıllar,Besteci,Ülke,Ünlü Eseri,Başlıca Türü,Doğum Yeri,Görsel
+1,Erken Barok,1567-1643,Claudio Monteverdi,İtalya,Orfeo,Opera,Cremona,https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Bernardo_Strozzi_-_Claudio_Monteverdi_%28c.1630%29.jpg/330px-Bernardo_Strozzi_-_Claudio_Monteverdi_%28c.1630%29.jpg
+2,Barok,1659-1695,Henry Purcell,İngiltere,Dido ve Aeneas,Opera,Londra,https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Portrait_of_Henry_Purcell_%28cropped%29.png/330px-Portrait_of_Henry_Purcell_%28cropped%29.png
+3,Barok,1678-1741,Antonio Vivaldi,İtalya,Dört Mevsim,Konçerto,Venedik,https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Vivaldi.jpg/330px-Vivaldi.jpg
+4,Barok,1681-1767,Georg Philipp Telemann,Almanya,Tafelmusik,Süit,Magdeburg,https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Telemann.jpg/330px-Telemann.jpg
+5,Barok,1685-1750,Johann Sebastian Bach,Almanya,Brandenburg Konçertoları,Kantat ve füg,Eisenach,https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Johann_Sebastian_Bach.jpg/330px-Johann_Sebastian_Bach.jpg
+6,Barok,1685-1759,Georg Friedrich Händel,Almanya-İngiltere,Mesih,Oratoryo,Halle,https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/George_Frideric_Handel_by_Balthasar_Denner.jpg/330px-George_Frideric_Handel_by_Balthasar_Denner.jpg
+7,Barok,1685-1757,Domenico Scarlatti,İtalya,Klavsen Sonatları,Sonat,Napoli,https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Retrato_de_Domenico_Scarlatti.jpg/330px-Retrato_de_Domenico_Scarlatti.jpg
+8,Klasik (öncü),1714-1787,Christoph Willibald Gluck,Almanya,Orfeo ed Euridice,Opera,Erasbach,https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Joseph_Siffred_Duplessis_-_Christoph_Willibald_Gluck_-_Google_Art_Project.jpg/330px-Joseph_Siffred_Duplessis_-_Christoph_Willibald_Gluck_-_Google_Art_Project.jpg
+9,Klasik,1732-1809,Joseph Haydn,Avusturya,Sürpriz Senfonisi,Senfoni,Rohrau,https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Joseph_Haydn.jpg/330px-Joseph_Haydn.jpg
+10,Klasik,1756-1791,Wolfgang Amadeus Mozart,Avusturya,Sihirli Flüt,Opera,Salzburg,https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg/330px-The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg
+11,Klasik-Romantik,1770-1827,Ludwig van Beethoven,Almanya,9. Senfoni,Senfoni,Bonn,https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg/330px-Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg
+12,Romantik,1792-1868,Gioachino Rossini,İtalya,Sevil Berberi,Opera,Pesaro,https://upload.wikimedia.org/wikipedia/commons/9/90/Rossini_young-circa-1815.jpg
+13,Romantik,1797-1828,Franz Schubert,Avusturya,Bitmemiş Senfoni,Lied,Viyana,https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Franz_Schubert_by_Wilhelm_August_Rieder_1875.jpg/330px-Franz_Schubert_by_Wilhelm_August_Rieder_1875.jpg
+14,Romantik,1803-1869,Hector Berlioz,Fransa,Fantastik Senfoni,Senfoni,La Cote-Saint-Andre,https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Hector-Berlioz-1845.png/330px-Hector-Berlioz-1845.png
+15,Romantik,1809-1847,Felix Mendelssohn,Almanya,Bir Yaz Gecesi Rüyası,Senfoni,Hamburg,https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Felix_Mendelssohn_Bartholdy_by_Eduard_Magnus_%281833%29.jpg/330px-Felix_Mendelssohn_Bartholdy_by_Eduard_Magnus_%281833%29.jpg
+16,Romantik,1810-1849,Frederic Chopin,Polonya,Piyano Baladları,Piyano,Zelazowa Wola,https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Frederic_Chopin_photo.jpeg/330px-Frederic_Chopin_photo.jpeg
+17,Romantik,1810-1856,Robert Schumann,Almanya,Kinderszenen,Piyano ve lied,Zwickau,https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Robert_Schumann_1839.jpg/330px-Robert_Schumann_1839.jpg
+18,Romantik,1811-1886,Franz Liszt,Macaristan,Macar Rapsodileri,Piyano,Raiding,https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Franz_Liszt_by_Herman_Biow-_1843.png/330px-Franz_Liszt_by_Herman_Biow-_1843.png
+19,Romantik,1813-1883,Richard Wagner,Almanya,Nibelungen Yüzüğü,Opera,Leipzig,https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/RichardWagner.jpg/330px-RichardWagner.jpg
+20,Romantik,1813-1901,Giuseppe Verdi,İtalya,Aida,Opera,Le Roncole,https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Giuseppe_Verdi_by_Ferdinand_Mulnier_BW.jpg/330px-Giuseppe_Verdi_by_Ferdinand_Mulnier_BW.jpg
+21,Romantik,1818-1893,Charles Gounod,Fransa,Faust,Opera,Paris,https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Charles_Gounod_-_photogr._Bayard_%26_Bertall_-_btv1b84542916.jpg/330px-Charles_Gounod_-_photogr._Bayard_%26_Bertall_-_btv1b84542916.jpg
+22,Romantik,1819-1880,Jacques Offenbach,Fransa,Hoffmann'ın Masalları,Operet,Köln,https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Jacques_Offenbach_by_Nadar.jpg/330px-Jacques_Offenbach_by_Nadar.jpg
+23,Romantik,1822-1890,Cesar Franck,Belçika-Fransa,Re minör Senfoni,Senfoni,Liege,https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/C%C3%A9sar_Franck_by_Pierre_Petit.jpg/330px-C%C3%A9sar_Franck_by_Pierre_Petit.jpg
+24,Milliyetçi Romantik,1824-1884,Bedrich Smetana,Çekya,Vltava,Senfonik şiir,Litomysl,https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Smetana_LCCN2014716851_%28cropped%29.jpg/330px-Smetana_LCCN2014716851_%28cropped%29.jpg
+25,Romantik,1824-1896,Anton Bruckner,Avusturya,7. Senfoni,Senfoni,Ansfelden,https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Anton_Bruckner.jpg/330px-Anton_Bruckner.jpg
+26,Romantik,1825-1899,Johann Strauss II,Avusturya,Mavi Tuna,Vals,Viyana,https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Johann_Strauss_II_by_Fritz_Luckhardt_3-4_crop.jpg/330px-Johann_Strauss_II_by_Fritz_Luckhardt_3-4_crop.jpg
+27,Romantik,1833-1897,Johannes Brahms,Almanya,Alman Requiemi,Senfoni,Hamburg,https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/JohannesBrahms_%28cropped%29.jpg/330px-JohannesBrahms_%28cropped%29.jpg
+28,Romantik,1835-1921,Camille Saint-Saens,Fransa,Hayvanlar Karnavalı,Süit,Paris,https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Saint-Sa%C3%ABns-circa-1880.jpg/330px-Saint-Sa%C3%ABns-circa-1880.jpg
+29,Romantik,1838-1875,Georges Bizet,Fransa,Carmen,Opera,Paris,https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Georges_bizet.jpg/330px-Georges_bizet.jpg
+30,Milliyetçi Romantik,1839-1881,Modest Mussorgsky,Rusya,Bir Sergiden Tablolar,Piyano,Karevo,https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Ilya_Repin_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B0_%D0%9C.%D0%9F.%D0%9C%D1%83%D1%81%D0%BE%D1%80%D0%B3%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg/330px-Ilya_Repin_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B0_%D0%9C.%D0%9F.%D0%9C%D1%83%D1%81%D0%BE%D1%80%D0%B3%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg
+31,Romantik,1840-1893,Piyotr İlyiç Çaykovski,Rusya,Kuğu Gölü,Bale,Votkinsk,https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Tchaikovsky_by_Reutlinger_%28cropped%29.jpg/330px-Tchaikovsky_by_Reutlinger_%28cropped%29.jpg
+32,Milliyetçi Romantik,1841-1904,Antonin Dvorak,Çekya,Yeni Dünya Senfonisi,Senfoni,Nelahozeves,https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Dvorak.jpg/330px-Dvorak.jpg
+33,Milliyetçi Romantik,1843-1907,Edvard Grieg,Norveç,Peer Gynt,Süit,Bergen,https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Edvard_Grieg_portrait_%28cropped%29.jpg/330px-Edvard_Grieg_portrait_%28cropped%29.jpg
+34,Milliyetçi Romantik,1844-1908,Nikolay Rimski-Korsakov,Rusya,Şehrazat,Senfonik süit,Tihvin,https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Rimsky-Korsakov_Serow_crop.png/330px-Rimsky-Korsakov_Serow_crop.png
+35,Romantik,1845-1924,Gabriel Faure,Fransa,Requiem,Oda müziği,Pamiers,https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Gabriel_Faure.jpg/330px-Gabriel_Faure.jpg
+36,Romantik,1857-1934,Edward Elgar,İngiltere,Enigma Varyasyonları,Orkestra,Broadheath,https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Edward_Elgar.jpg/330px-Edward_Elgar.jpg
+37,Romantik,1858-1924,Giacomo Puccini,İtalya,Turandot,Opera,Lucca,https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Giacomo_Puccini_LCCN2005685154_%281%29_cropped.jpg/330px-Giacomo_Puccini_LCCN2005685154_%281%29_cropped.jpg
+38,Geç Romantik,1860-1911,Gustav Mahler,Avusturya,5. Senfoni,Senfoni,Kalischt,https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Photo_of_Gustav_Mahler_by_Moritz_N%C3%A4hr_01.jpg/330px-Photo_of_Gustav_Mahler_by_Moritz_N%C3%A4hr_01.jpg
+39,İzlenimci,1862-1918,Claude Debussy,Fransa,Ay Işığı,Piyano,Saint-Germain-en-Laye,https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Claude_Debussy_by_Atelier_Nadar.jpg/330px-Claude_Debussy_by_Atelier_Nadar.jpg
+40,Geç Romantik,1864-1949,Richard Strauss,Almanya,Böyle Buyurdu Zerdüşt,Senfonik şiir,Münih,https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/1904_Richard_Strauss_%28cropped%29.jpg/330px-1904_Richard_Strauss_%28cropped%29.jpg
+41,Geç Romantik,1865-1957,Jean Sibelius,Finlandiya,Finlandia,Senfonik şiir,Hameenlinna,https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Jean_Sibelius_circa_1898-1900_%283x4_cropped%29.jpg/330px-Jean_Sibelius_circa_1898-1900_%283x4_cropped%29.jpg
+42,Modern,1866-1925,Erik Satie,Fransa,Gymnopedies,Piyano,Honfleur,https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Ericsatie.jpg/330px-Ericsatie.jpg
+43,Modern,1872-1958,Ralph Vaughan Williams,İngiltere,Tallis Fantezisi,Orkestra,Down Ampney,https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Ralph_Vaughan_Williams_1920s.png/330px-Ralph_Vaughan_Williams_1920s.png
+44,Geç Romantik,1873-1943,Sergey Rahmaninov,Rusya,2. Piyano Konçertosu,Piyano,Semyonovo,https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Sergei_Rachmaninoff_cph.3a40575.jpg/330px-Sergei_Rachmaninoff_cph.3a40575.jpg
+45,Atonal Modern,1874-1951,Arnold Schoenberg,Avusturya,Arınmış Gece,Oda müziği,Viyana,https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/%E9%98%BF%E8%AF%BA%E5%BE%B7%C2%B7%E5%8B%8B%E4%BC%AF%E6%A0%BC%E8%82%96%E5%83%8F.jpg/330px-%E9%98%BF%E8%AF%BA%E5%BE%B7%C2%B7%E5%8B%8B%E4%BC%AF%E6%A0%BC%E8%82%96%E5%83%8F.jpg
+46,İzlenimci,1875-1937,Maurice Ravel,Fransa,Bolero,Orkestra,Ciboure,https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Maurice_Ravel_1925.jpg/330px-Maurice_Ravel_1925.jpg
+47,Modern,1881-1945,Bela Bartok,Macaristan,Mikrokosmos,Piyano,Nagyszentmiklos,https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Bart%C3%B3k_B%C3%A9la_1927.jpg/330px-Bart%C3%B3k_B%C3%A9la_1927.jpg
+48,Modern,1882-1971,Igor Stravinski,Rusya,Bahar Ayini,Bale,Oranienbaum,https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Igor_Stravinsky_LOC_32392u.jpg/330px-Igor_Stravinsky_LOC_32392u.jpg
+49,Modern,1891-1953,Sergey Prokofyev,Rusya,Peter ve Kurt,Orkestra,Sontsivka,https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Sergei_Prokofiev_circa_1918_over_Chair_Bain.jpg/330px-Sergei_Prokofiev_circa_1918_over_Chair_Bain.jpg
+50,Modern,1898-1937,George Gershwin,ABD,Mavi Rapsodi,Orkestra,New York,https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Portrait_of_George_Gershwin_LCCN2004662906.jpg/330px-Portrait_of_George_Gershwin_LCCN2004662906.jpg
+51,Modern,1906-1975,Dmitri Şostakoviç,Rusya,7. Senfoni (Leningrad),Senfoni,Saint Petersburg,https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B5%D0%B2%D0%B8%D1%87_%D0%A8%D0%BE%D1%81%D1%82%D0%B0%D0%BA%D0%BE%D0%B2%D0%B8%D1%87.jpg/330px-%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B5%D0%B2%D0%B8%D1%87_%D0%A8%D0%BE%D1%81%D1%82%D0%B0%D0%BA%D0%BE%D0%B2%D0%B8%D1%87.jpg
+52,Modern,1913-1976,Benjamin Britten,İngiltere,Savaş Requiemi,Opera,Lowestoft,https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Fortepan_137711_%28cropped%29.jpg/330px-Fortepan_137711_%28cropped%29.jpg

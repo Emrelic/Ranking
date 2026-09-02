@@ -29,3 +29,18 @@ No,Bölge,İl,Ova,Sulayan Akarsu,Başlıca Ürünler,İklim,Tarım Tipi
 28,Doğu Anadolu,Elazığ,Uluova,Fırat kolları,Şekerpancarı ve tahıl,Karasal iklim,Sulu tarım
 29,İç Anadolu,Kayseri,Develi Ovası,Zamantı ve kaynaklar,Şekerpancarı ve tahıl,Karasal iklim,Sulu tarım
 30,İç Anadolu,Eskişehir,Eskişehir Ovası,Porsuk,Şekerpancarı ve buğday,Karasal iklim,Sulu ve kuru tarım
+31,Karadeniz (geçiş),Sivas,Suşehri Ovası,Kelkit Çayı,"Sebze, meyve (elma), yem bitkileri",Karasal-Karadeniz geçiş iklimi,Sulu tarım
+32,Marmara,Bursa,İnegöl Ovası,Kocadere,"Buğday, mısır, armut, şeftali",Marmara geçiş iklimi,Sulu tarım
+33,Marmara,Bursa,Karacabey Ovası,"Kocaçay (Susurluk Nehri), Ulubat Gölü","Domates (salçalık), soğan, buğday",Marmara iklimi,Sulu tarım
+34,Marmara,Bursa,Yenişehir Ovası,Kocasu,"Buğday, ayçiçeği, şeker pancarı, mısır",Marmara geçiş iklimi,Sulu ve kuru tarım
+35,Ege (İç Batı Anadolu),Kütahya,Kütahya Ovası,Porsuk Çayı,"Buğday, arpa, şeker pancarı",Karasal-Ege geçiş iklimi,Sulu tarım
+36,Akdeniz (Göller Yöresi),Isparta,Eğirdir Ovası,Eğirdir Gölü,"Elma, gül, kayısı, domates",Karasal-Akdeniz geçiş iklimi,Sulu tarım (meyvecilik)
+37,Akdeniz (Göller Yöresi),Burdur,Burdur Ovası,Burdur Gölü çevresi,"Gül, buğday, arpa, ceviz",Karasal iklim,Sulu ve kuru tarım
+38,Akdeniz,Antalya,Elmalı Ovası,"Karagöl, Avlan Gölü","Elma ve diğer meyveler, tahıl",Karasal-Akdeniz geçiş iklimi,Meyvecilik ve tarla tarımı
+39,Akdeniz,Antalya,Finike Ovası,"Alakır Çayı, Başgöz Çayı","Portakal, sera sebzeciliği, zeytin, nar",Akdeniz iklimi,Sera ve sulu tarım
+40,Doğu Anadolu,Kars,Kars Ovası,"Kars Çayı, Arpaçay","Arpa, buğday, çavdar",Sert karasal iklim,Kuru tarım ve hayvancılık
+41,Doğu Anadolu,Bingöl,Bingöl Ovası,Göynük Çayı,"Tahıl, sebze",Karasal iklim,Sulu ve kuru tarım
+42,Doğu Anadolu,Van,Van Ovası (Erciş),Van Gölü akarsuları,"Buğday, arpa, şeker pancarı, elma",Karasal iklim,Sulu tarım
+43,Doğu Anadolu,Bitlis,Ahlat Ovası,Van Gölü kıyısı dereleri,"Buğday, arpa, şeker pancarı, ceviz, kayısı",Karasal iklim (mikroklima),Sulu tarım
+44,Doğu Anadolu,Ağrı,Patnos Ovası,"Bağdişan Deresi, Murat Nehri kolları","Tahıl, otlak/hayvancılık",Sert karasal iklim,Kuru tarım ve hayvancılık
+45,Karadeniz (Orta),Amasya,Amasya Ovası (Suluova),Yeşilırmak,"Soğan, elma, şeker pancarı, kiraz",Karadeniz-karasal geçiş iklimi,Sulu tarım

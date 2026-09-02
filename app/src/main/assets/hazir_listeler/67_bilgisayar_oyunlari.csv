@@ -1,0 +1,62 @@
+No,Tür,Çıkış Yılı,Oyun,Geliştirici,İlk Platform,Geliştirici Ülkesi,Öne Çıkan Özelliği
+1,Spor,1972,Pong,Atari,Atari arcade,ABD,Ticari başarı kazanan ilk video oyunu
+2,Nişancı,1978,Space Invaders,Taito,Arcade,Japonya,Atari salonlarını yaygınlaştıran oyun
+3,Labirent,1980,Pac-Man,Namco,Arcade,Japonya,Popüler kültürün ilk oyun simgesi
+4,Platform,1981,Donkey Kong,Nintendo,Arcade,Japonya,Mario karakterinin ilk görünüşü
+5,Bulmaca,1984,Tetris,Aleksey Pajitnov,Elektronika 60,Sovyetler Birliği,Blok bulmacasının kurucusu
+6,Platform,1985,Super Mario Bros.,Nintendo,NES,Japonya,Yatay kaydırmalı platformun standardı
+7,Aksiyon-macera,1986,The Legend of Zelda,Nintendo,NES,Japonya,Kayıt yapılabilen ilk açık dünya
+8,Aksiyon-macera,1986,Metroid,Nintendo,NES,Japonya,Metroidvania türünün adını verdi
+9,Rol yapma,1987,Final Fantasy,Square,NES,Japonya,Japon rol yapma oyunlarının simgesi
+10,Platform,1987,Mega Man,Capcom,NES,Japonya,Bölüm sırasını oyuncuya seçtiren tasarım
+11,Simülasyon,1989,SimCity,Maxis,PC,ABD,Şehir kurma simülasyonunun kurucusu
+12,Platform,1989,Prince of Persia,Broderbund,Apple II,ABD,Gerçekçi hareket yakalama animasyonu
+13,Strateji,1991,Civilization,MicroProse,PC,ABD,Sıra tabanlı uygarlık stratejisinin kurucusu
+14,Dövüş,1991,Street Fighter II,Capcom,Arcade,Japonya,Rekabetçi dövüş oyunlarının temeli
+15,Platform,1991,Sonic the Hedgehog,Sega,Mega Drive,Japonya,Hız odaklı platform tasarımı
+16,Dövüş,1992,Mortal Kombat,Midway,Arcade,ABD,Yaş sınırı tartışmasını başlatan şiddet
+17,Nişancı,1992,Wolfenstein 3D,id Software,PC,ABD,Birinci şahıs nişancı türünün öncüsü
+18,Nişancı,1993,Doom,id Software,PC,ABD,Ağ üzerinden çok oyunculu deathmatch
+19,Macera,1993,Myst,Cyan,Macintosh,ABD,CD-ROM döneminin en çok satan oyunu
+20,Aksiyon-macera,1994,Super Metroid,Nintendo,SNES,Japonya,Tür tasarımının olgunlaştığı yapım
+21,Strateji,1994,Warcraft: Orcs & Humans,Blizzard,PC,ABD,Gerçek zamanlı stratejinin yaygınlaşması
+22,Strateji,1995,Command & Conquer,Westwood Studios,PC,ABD,Gerçek zamanlı stratejide çevrimiçi rekabet
+23,Nişancı,1996,Quake,id Software,PC,ABD,Tam üç boyutlu motor ve çevrimiçi oyun
+24,Platform,1996,Super Mario 64,Nintendo,Nintendo 64,Japonya,Üç boyutlu platform kamerasının standardı
+25,Korku,1996,Resident Evil,Capcom,PlayStation,Japonya,Hayatta kalma korkusu türünün adı
+26,Aksiyon-macera,1996,Tomb Raider,Core Design,PlayStation,Birleşik Krallık,Üç boyutlu keşif ve kadın başkarakter
+27,Rol yapma,1996,Diablo,Blizzard,PC,ABD,Aksiyon rol yapma ve rastgele zindanlar
+28,Rol yapma,1997,Final Fantasy VII,Square,PlayStation,Japonya,Japon rol yapma oyunlarının batıda patlaması
+29,Nişancı,1997,GoldenEye 007,Rare,Nintendo 64,Birleşik Krallık,Konsolda birinci şahıs nişancıyı kurdu
+30,Strateji,1998,StarCraft,Blizzard,PC,ABD,Elektronik sporun ilk büyük oyunu
+31,Nişancı,1998,Half-Life,Valve,PC,ABD,Kesintisiz anlatım ve senaryo bütünlüğü
+32,Aksiyon-macera,1998,The Legend of Zelda: Ocarina of Time,Nintendo,Nintendo 64,Japonya,Üç boyutlu hedef kilitleme sistemi
+33,Gizlilik,1998,Metal Gear Solid,Konami,PlayStation,Japonya,Sinematik anlatımlı gizlilik oyunu
+34,Simülasyon,2000,The Sims,Maxis,PC,ABD,En çok satan bilgisayar oyunu serilerinden
+35,Nişancı,2000,Counter-Strike,Valve,PC,ABD,Takım tabanlı rekabetçi nişancının temeli
+36,Aksiyon-macera,2001,Grand Theft Auto III,Rockstar Games,PlayStation 2,Birleşik Krallık,Üç boyutlu açık dünya suç oyunu
+37,Nişancı,2001,Halo: Combat Evolved,Bungie,Xbox,ABD,Xbox'ı taşıyan konsol nişancısı
+38,Rol yapma,2004,World of Warcraft,Blizzard,PC,ABD,Çevrimiçi çok oyunculu rol yapmanın zirvesi
+39,Nişancı,2004,Half-Life 2,Valve,PC,ABD,Fizik motorunun oyun mekaniği olması
+40,Aksiyon-macera,2005,Shadow of the Colossus,Team Ico,PlayStation 2,Japonya,Yalnız dev düşmanlardan oluşan tasarım
+41,Spor,2006,Wii Sports,Nintendo,Wii,Japonya,Hareket kumandasıyla oyunu kitleselleştirdi
+42,Nişancı,2007,BioShock,Irrational Games,PC ve Xbox 360,ABD,Felsefi anlatımlı nişancı
+43,Bulmaca,2007,Portal,Valve,PC,ABD,Portal mekaniğiyle mekân bulmacası
+44,Platform,2007,Super Mario Galaxy,Nintendo,Wii,Japonya,Yerçekimi tabanlı platform tasarımı
+45,Rol yapma,2011,Dark Souls,FromSoftware,PlayStation 3,Japonya,Yüksek zorluk ve dolaylı anlatım
+46,Kum havuzu,2011,Minecraft,Mojang,PC,İsveç,Blok tabanlı üretim ve hayatta kalma
+47,Rol yapma,2011,The Elder Scrolls V: Skyrim,Bethesda,PC ve konsol,ABD,Geniş açık dünya rol yapma
+48,Macera,2012,Journey,thatgamecompany,PlayStation 3,ABD,Sözsüz anlatım ve anonim çok oyunculu
+49,Aksiyon-macera,2013,Grand Theft Auto V,Rockstar Games,PlayStation 3 ve Xbox 360,Birleşik Krallık,Üç oynanabilir karakterli açık dünya
+50,Aksiyon-macera,2013,The Last of Us,Naughty Dog,PlayStation 3,ABD,Karakter odaklı sinematik anlatı
+51,Rol yapma,2015,The Witcher 3: Wild Hunt,CD Projekt Red,PC ve konsol,Polonya,Yan görevlerin ana hikâye kalitesinde olması
+52,Rol yapma,2015,Undertale,Toby Fox,PC,ABD,Savaşmadan bitirilebilen tasarım
+53,Nişancı,2016,Overwatch,Blizzard,PC ve konsol,ABD,Kahraman tabanlı takım nişancısı
+54,Aksiyon-macera,2017,The Legend of Zelda: Breath of the Wild,Nintendo,Nintendo Switch,Japonya,Serbest keşifli açık dünya tasarımı
+55,Nişancı,2017,PUBG: Battlegrounds,PUBG Studios,PC,Güney Kore,Battle royale türünü kitleselleştirdi
+56,Nişancı,2017,Fortnite,Epic Games,PC ve konsol,ABD,Yapı kurma mekaniğiyle battle royale
+57,Aksiyon-macera,2018,Red Dead Redemption 2,Rockstar Games,PlayStation 4 ve Xbox One,Birleşik Krallık,Ayrıntı yoğunluğu yüksek açık dünya
+58,Parti,2018,Among Us,InnerSloth,PC ve mobil,ABD,Sosyal aldatma oyununun kitleselleşmesi
+59,Rol yapma,2020,Hades,Supergiant Games,PC,ABD,Roguelike ile anlatımı birleştirdi
+60,Rol yapma,2022,Elden Ring,FromSoftware,PC ve konsol,Japonya,Açık dünyayla yüksek zorluğun birleşimi
+61,Rol yapma,2023,Baldur's Gate 3,Larian Studios,PC,Belçika,Masaüstü rol yapma kurallarının derinliği

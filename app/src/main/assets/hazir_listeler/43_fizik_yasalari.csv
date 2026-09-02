@@ -1,0 +1,43 @@
+No,Alan,Bulunuş Yılı,Yasa/Denklem,Bulan,Formül,Ölçek,Günlük Hayattaki Karşılığı
+1,Mekanik,1687,Newton'un 1. Yasası,Isaac Newton,ΣF = 0 → v sabit,Makroskopik,Ani frende öne savrulmak
+2,Mekanik,1687,Newton'un 2. Yasası,Isaac Newton,F = m·a,Makroskopik,Ağır arabanın geç hızlanması
+3,Mekanik,1687,Newton'un 3. Yasası,Isaac Newton,F12 = -F21,Makroskopik,Yüzerken suyu geriye itmek
+4,Kütleçekim,1687,Evrensel Kütleçekim Yasası,Isaac Newton,F = G·m1·m2/r²,Astronomik,Gelgitler ve uydu yörüngeleri
+5,Termodinamik,1662,Boyle Yasası,Robert Boyle,P·V = sabit,Makroskopik,Şırınga pistonunu sıkıştırmak
+6,Termodinamik,1802,Charles Yasası,Jacques Charles,V/T = sabit,Makroskopik,Sıcakta şişen balon
+7,Termodinamik,1834,İdeal Gaz Yasası,Émile Clapeyron,P·V = n·R·T,Makroskopik,Lastik basıncının yazın artması
+8,Termodinamik,1850,Termodinamiğin 1. Yasası,Rudolf Clausius,ΔU = Q - W,Evrensel,Enerjinin yoktan var edilememesi
+9,Termodinamik,1850,Termodinamiğin 2. Yasası,Rudolf Clausius,ΔS ≥ 0,Evrensel,Çayın kendiliğinden ısınmaması
+10,Termodinamik,1906,Termodinamiğin 3. Yasası,Walther Nernst,T→0 iken S→0,Mikroskopik,Mutlak sıfıra ulaşılamaması
+11,Elektrik,1827,Ohm Yasası,Georg Ohm,V = I·R,Makroskopik,Ampul parlaklığının gerilimle değişmesi
+12,Elektrik,1785,Coulomb Yasası,Charles-Augustin de Coulomb,F = k·q1·q2/r²,Mikroskopik,Saça sürtülen balonun çekmesi
+13,Elektrik,1841,Joule Yasası,James Prescott Joule,Q = I²·R·t,Makroskopik,Elektrikli ısıtıcının çalışması
+14,Elektromanyetizma,1831,Faraday İndüksiyon Yasası,Michael Faraday,ε = -dΦ/dt,Makroskopik,Jeneratör ve trafo
+15,Elektromanyetizma,1834,Lenz Yasası,Heinrich Lenz,Zıt yönlü indüklenen akım,Makroskopik,İndüksiyonlu frenler
+16,Elektromanyetizma,1865,Maxwell Denklemleri,James Clerk Maxwell,∇·E=ρ/ε0 · ∇×B=μ0J+μ0ε0∂E/∂t,Evrensel,Radyo ve wifi dalgaları
+17,Elektrik,1845,Kirchhoff Akım Yasası,Gustav Kirchhoff,ΣI(giren) = ΣI(çıkan),Makroskopik,Devre tasarımı
+18,Optik,1621,Snell Kırılma Yasası,Willebrord Snellius,n1·sinθ1 = n2·sinθ2,Makroskopik,Suya batan kaşığın kırık görünmesi
+19,Optik,1801,Girişim İlkesi,Thomas Young,Çift yarıkta saçak deseni,Mikroskopik,Sabun köpüğündeki renkler
+20,Dalgalar,1842,Doppler Etkisi,Christian Doppler,f' = f·(v±vo)/(v∓vs),Makroskopik,Yaklaşan ambulans sireninin tizleşmesi
+21,Akışkanlar,MÖ 250,Arşimet İlkesi,Arşimet,Fk = ρ·g·V,Makroskopik,Geminin yüzmesi
+22,Akışkanlar,1738,Bernoulli İlkesi,Daniel Bernoulli,P + ½ρv² + ρgh = sabit,Makroskopik,Uçak kanadının kaldırma kuvveti
+23,Akışkanlar,1653,Pascal İlkesi,Blaise Pascal,Basınç her yöne eşit iletilir,Makroskopik,Hidrolik fren
+24,Mekanik,1660,Hooke Yasası,Robert Hooke,F = -k·x,Makroskopik,Yayın gerilip toplanması
+25,Isı,1701,Newton'un Soğuma Yasası,Isaac Newton,dT/dt = -k(T-Tort),Makroskopik,Çayın oda sıcaklığına inmesi
+26,Modern fizik,1905,Özel Görelilik,Albert Einstein,E = m·c²,Evrensel,GPS uydularının zaman düzeltmesi
+27,Modern fizik,1915,Genel Görelilik,Albert Einstein,Gμν = 8πG/c⁴·Tμν,Astronomik,Kütleçekimsel mercekleme
+28,Kuantum,1900,Planck Işıma Yasası,Max Planck,E = h·f,Mikroskopik,LED ve enerji tasarruflu ampul
+29,Kuantum,1905,Fotoelektrik Etki,Albert Einstein,Kmaks = h·f - φ,Mikroskopik,Güneş paneli
+30,Kuantum,1927,Belirsizlik İlkesi,Werner Heisenberg,Δx·Δp ≥ ħ/2,Mikroskopik,Elektron mikroskobu sınırları
+31,Kuantum,1926,Schrödinger Denklemi,Erwin Schrödinger,iħ∂ψ/∂t = Ĥψ,Mikroskopik,Yarı iletken tasarımı
+32,Kuantum,1925,Pauli Dışarlama İlkesi,Wolfgang Pauli,Aynı kuantum durumu paylaşılamaz,Mikroskopik,Periyodik tablonun yapısı
+33,Kuantum,1924,De Broglie Hipotezi,Louis de Broglie,λ = h/p,Mikroskopik,Elektron mikroskobu
+34,Isı,1879,Stefan-Boltzmann Yasası,Josef Stefan,P = σ·A·T⁴,Makroskopik,Termal kamera ve yıldız sıcaklıkları
+35,Isı,1893,Wien Yer Değiştirme Yasası,Wilhelm Wien,λmaks·T = 2.898×10⁻³ m·K,Makroskopik,Kızgın demirin renk değiştirmesi
+36,Nükleer,1902,Radyoaktif Bozunma Yasası,Rutherford ve Soddy,N = N0·e^(-λt),Mikroskopik,Karbon-14 tarihlemesi
+37,Elektrik,1820,Ampère Yasası,André-Marie Ampère,∮B·dl = μ0·I,Makroskopik,Elektromıknatıs
+38,Elektromanyetizma,1820,Biot-Savart Yasası,Biot ve Savart,dB = μ0·I·dl×r̂/4πr²,Makroskopik,Bobin manyetik alanı
+39,Mekanik,1609,Kepler'in 1. Yasası,Johannes Kepler,Yörüngeler elipstir,Astronomik,Gezegen yörüngeleri
+40,Mekanik,1619,Kepler'in 3. Yasası,Johannes Kepler,T² ∝ a³,Astronomik,Uydu yörünge periyodu hesabı
+41,Termodinamik,1811,Avogadro Yasası,Amedeo Avogadro,V/n = sabit,Mikroskopik,Mol kavramı ve kimyasal hesaplar
+42,Elektrik,1834,Faraday Elektroliz Yasası,Michael Faraday,m = (Q·M)/(F·z),Makroskopik,Kaplama ve pil endüstrisi

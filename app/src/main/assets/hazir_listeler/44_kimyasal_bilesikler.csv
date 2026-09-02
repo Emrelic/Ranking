@@ -1,0 +1,46 @@
+No,Bileşik Türü,Molekül Ağırlığı (g/mol),Bileşik,Formül,Hâli (oda sıcaklığı),Erime Noktası (°C),Başlıca Kullanım Alanı,Tehlike Sınıfı
+1,Oksit,18.02,Su,H2O,Sıvı,0,Yaşamın çözücüsü,Tehlikesiz
+2,Oksit,44.01,Karbondioksit,CO2,Gaz,-56.6,Fotosentez ve gazlı içecek,Boğucu
+3,Oksit,28.01,Karbonmonoksit,CO,Gaz,-205,Metalurjide indirgeyici,Çok zehirli
+4,Tuz,58.44,Sodyum klorür,NaCl,Katı,801,Yemek tuzu ve gıda koruma,Tehlikesiz
+5,Asit,98.08,Sülfürik asit,H2SO4,Sıvı,10,Gübre ve akü üretimi,Aşındırıcı
+6,Asit,36.46,Hidroklorik asit,HCl,Gaz,-114,Mide asidi ve metal temizleme,Aşındırıcı
+7,Asit,63.01,Nitrik asit,HNO3,Sıvı,-42,Gübre ve patlayıcı üretimi,Aşındırıcı
+8,Baz,40.00,Sodyum hidroksit,NaOH,Katı,318,Sabun ve kâğıt üretimi,Aşındırıcı
+9,Baz,17.03,Amonyak,NH3,Gaz,-77.7,Gübre ve temizlik ürünleri,Zehirli
+10,Karbonhidrat,180.16,Glikoz,C6H12O6,Katı,146,Hücresel enerji kaynağı,Tehlikesiz
+11,Karbonhidrat,342.30,Sükroz,C12H22O11,Katı,186,Çay şekeri,Tehlikesiz
+12,Alkol,46.07,Etanol,C2H5OH,Sıvı,-114,Alkollü içecek ve dezenfektan,Yanıcı
+13,Alkol,32.04,Metanol,CH3OH,Sıvı,-98,Çözücü ve biyodizel,Çok zehirli
+14,Hidrokarbon,16.04,Metan,CH4,Gaz,-182,Doğal gaz,Yanıcı
+15,Hidrokarbon,78.11,Benzen,C6H6,Sıvı,5.5,Plastik ve boya hammaddesi,Kanserojen
+16,Hidrokarbon,28.05,Etilen,C2H4,Gaz,-169,Polietilen üretimi ve meyve olgunlaştırma,Yanıcı
+17,Karbonat,100.09,Kalsiyum karbonat,CaCO3,Katı,825,Kireçtaşı ve mermer,Tehlikesiz
+18,Karbonat,84.01,Sodyum bikarbonat,NaHCO3,Katı,50,Kabartma tozu ve mide ilacı,Tehlikesiz
+19,Oksit,60.08,Silisyum dioksit,SiO2,Katı,1710,Cam ve yarı iletken,Solunumda zararlı
+20,Oksit,101.96,Alüminyum oksit,Al2O3,Katı,2072,Alüminyum üretimi ve aşındırıcı,Tehlikesiz
+21,Oksit,159.69,Demir(III) oksit,Fe2O3,Katı,1565,Pas ve kırmızı pigment,Tehlikesiz
+22,Peroksit,34.01,Hidrojen peroksit,H2O2,Sıvı,-0.4,Dezenfektan ve ağartıcı,Oksitleyici
+23,Asit,60.05,Asetik asit,CH3COOH,Sıvı,16.6,Sirke ve kimyasal sentez,Aşındırıcı
+24,Organik,180.16,Aspirin,C9H8O4,Katı,135,Ağrı kesici ve kan sulandırıcı,Düşük
+25,Organik,194.19,Kafein,C8H10N4O2,Katı,238,Uyarıcı,Yüksek dozda zehirli
+26,Tuz,74.55,Potasyum klorür,KCl,Katı,770,Gübre ve tuz ikamesi,Düşük
+27,Nitrat,84.99,Sodyum nitrat,NaNO3,Katı,308,Gübre ve gıda koruyucu,Oksitleyici
+28,Sülfat,136.14,Kalsiyum sülfat,CaSO4,Katı,1460,Alçı ve inşaat,Tehlikesiz
+29,Sülfat,159.61,Bakır(II) sülfat,CuSO4,Katı,-,Tarım ilacı ve elektrokaplama,Zehirli
+30,Oksit,64.07,Kükürt dioksit,SO2,Gaz,-72,Gıda koruyucu ve asit yağmuru kaynağı,Zehirli
+31,Halojenli,119.38,Kloroform,CHCl3,Sıvı,-63.5,Çözücü ve eski anestezik,Kanserojen
+32,Organik,58.08,Aseton,C3H6O,Sıvı,-95,Oje çıkarıcı ve çözücü,Yanıcı
+33,Polimer,-,Polietilen,(C2H4)n,Katı,120,Plastik poşet ve ambalaj,Tehlikesiz
+34,Polimer,-,Politetrafloroetilen,(C2F4)n,Katı,327,Yapışmaz tava kaplaması,Tehlikesiz
+35,Biyomolekül,-,DNA,-,Katı,-,Kalıtsal bilginin taşınması,Tehlikesiz
+36,Oksit,44.01,Diazot monoksit,N2O,Gaz,-91,Güldürücü gaz ve anestezi,Boğucu
+37,Asit,98.00,Fosforik asit,H3PO4,Katı,42.4,Kola içeceği ve gübre,Aşındırıcı
+38,Tuz,142.04,Sodyum sülfat,Na2SO4,Katı,884,Deterjan ve kâğıt üretimi,Tehlikesiz
+39,Organik,92.14,Toluen,C7H8,Sıvı,-95,Tiner ve boya çözücüsü,Zararlı
+40,Organik,46.03,Formik asit,HCOOH,Sıvı,8.4,Karınca salgısı ve deri işleme,Aşındırıcı
+41,Tuz,80.04,Amonyum nitrat,NH4NO3,Katı,169,Gübre ve patlayıcı,Patlayıcı
+42,Oksit,48.00,Ozon,O3,Gaz,-192,Atmosferik kalkan ve dezenfeksiyon,Zehirli
+43,Organik,92.09,Gliserol,C3H8O3,Sıvı,17.8,Kozmetik ve nemlendirici,Tehlikesiz
+44,Organik,60.06,Üre,CH4N2O,Katı,133,Gübre ve idrarın bileşeni,Tehlikesiz
+45,Sülfür,34.08,Hidrojen sülfür,H2S,Gaz,-82,Çürük yumurta kokusu kaynağı,Çok zehirli

@@ -1,0 +1,41 @@
+No,Sistem,Ortalama Ağırlık (g),Organ/Yapı,Bulunduğu Bölge,Başlıca Görevi,Hayati mi,Yenilenme Yeteneği
+1,Sinir sistemi,1400,Beyin,Kafatası,Bilinç ve tüm sistemlerin denetimi,Evet,Çok sınırlı
+2,Sinir sistemi,150,Beyincik,Kafatası arka alt,Denge ve hareket koordinasyonu,Evet,Çok sınırlı
+3,Sinir sistemi,35,Omurilik,Omurga kanalı,Refleks ve sinyal iletimi,Evet,Yok
+4,Dolaşım sistemi,300,Kalp,Göğüs boşluğu,Kanın vücuda pompalanması,Evet,Çok sınırlı
+5,Solunum sistemi,1050,Akciğerler,Göğüs boşluğu,Oksijen-karbondioksit değişimi,Evet,Sınırlı
+6,Sindirim sistemi,1500,Karaciğer,Karın sağ üst,Detoks ve safra üretimi,Evet,Çok yüksek
+7,Boşaltım sistemi,290,Böbrekler,Karın arka duvarı,Kan süzme ve idrar üretimi,Evet,Sınırlı
+8,Sindirim sistemi,80,Pankreas,Mide arkası,İnsülin ve sindirim enzimi üretimi,Evet,Sınırlı
+9,Bağışıklık sistemi,150,Dalak,Karın sol üst,Kan filtreleme ve bağışıklık,Hayır,Sınırlı
+10,Sindirim sistemi,150,Mide,Karın sol üst,Besinin asitle parçalanması,Hayır,Yüksek
+11,Sindirim sistemi,1000,İnce bağırsak,Karın orta,Besin emilimi,Evet,Yüksek
+12,Sindirim sistemi,500,Kalın bağırsak,Karın çevresi,Su emilimi ve dışkı oluşumu,Hayır,Yüksek
+13,Örtü sistemi,4000,Deri,Tüm vücut,Koruma ve ısı düzenleme,Evet,Çok yüksek
+14,Duyu sistemi,7.5,Göz,Göz çukuru,Görme,Hayır,Yok
+15,Duyu sistemi,-,İç kulak,Şakak kemiği,İşitme ve denge,Hayır,Yok
+16,Duyu sistemi,70,Dil,Ağız boşluğu,Tat alma ve konuşma,Hayır,Yüksek
+17,İç salgı sistemi,25,Tiroit bezi,Boyun ön,Metabolizma hızının ayarı,Evet,Sınırlı
+18,İç salgı sistemi,0.6,Hipofiz bezi,Beyin tabanı,Diğer bezlerin yönetimi,Evet,Yok
+19,İç salgı sistemi,8,Böbreküstü bezi,Böbrek üstü,Adrenalin ve kortizol salgısı,Evet,Sınırlı
+20,İç salgı sistemi,20,Timüs,Göğüs üst,T hücrelerinin olgunlaşması,Hayır,Yaşla küçülür
+21,Kas sistemi,-,Diyafram,Göğüs-karın arası,Solunum hareketi,Evet,Sınırlı
+22,Kas sistemi,-,Kalp kası,Kalp duvarı,Ritmik kasılma,Evet,Çok sınırlı
+23,İskelet sistemi,-,Femur,Uyluk,Vücudun en uzun kemiği,Hayır,Yüksek
+24,İskelet sistemi,-,Üzengi kemiği,Orta kulak,Vücudun en küçük kemiği,Hayır,Sınırlı
+25,İskelet sistemi,-,Omurga,Sırt,Gövdenin taşınması ve omurilik koruması,Evet,Sınırlı
+26,Dolaşım sistemi,-,Aort,Kalpten çıkış,Vücudun en büyük atardamarı,Evet,Sınırlı
+27,Dolaşım sistemi,-,Kılcal damarlar,Tüm dokular,Madde alışverişi,Evet,Yüksek
+28,Bağışıklık sistemi,-,Lenf düğümleri,Vücuda yayılmış,Mikropların süzülmesi,Hayır,Yüksek
+29,Sindirim sistemi,50,Safra kesesi,Karaciğer altı,Safranın depolanması,Hayır,Yok
+30,Sindirim sistemi,-,Yemek borusu,Göğüs orta,Besinin mideye taşınması,Evet,Yüksek
+31,Solunum sistemi,-,Soluk borusu,Boyun-göğüs,Havanın akciğere iletimi,Evet,Sınırlı
+32,Solunum sistemi,-,Gırtlak,Boyun ön,Ses üretimi,Hayır,Sınırlı
+33,Boşaltım sistemi,-,İdrar kesesi,Leğen kemiği içi,İdrar depolama,Hayır,Yüksek
+34,Üreme sistemi,-,Rahim,Leğen kemiği içi,Gebeliğin sürdürülmesi,Hayır,Yüksek
+35,İskelet sistemi,-,Kemik iliği,Uzun kemik içi,Kan hücrelerinin üretimi,Evet,Çok yüksek
+36,Sinir sistemi,-,Beyin sapı,Kafatası tabanı,Solunum ve kalp ritminin denetimi,Evet,Yok
+37,Duyu sistemi,-,Burun,Yüz orta,Koku alma ve havanın nemlendirilmesi,Hayır,Yüksek
+38,Kas sistemi,-,Kalça kası,Kalça,Vücudun en büyük kası,Hayır,Yüksek
+39,İç salgı sistemi,0.1,Epifiz bezi,Beyin ortası,Melatonin ve uyku ritmi,Hayır,Yok
+40,Sindirim sistemi,-,Apandis,Karın sağ alt,Bağırsak florası deposu,Hayır,Yok

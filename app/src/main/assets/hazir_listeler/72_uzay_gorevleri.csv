@@ -1,0 +1,59 @@
+No,Ajans,Fırlatma Yılı,Görev,Ülke,Görev Tipi,Hedef,Öne Çıkan Başarısı
+1,OKB-1,1957,Sputnik 1,Sovyetler Birliği,Yörünge uydusu,Dünya yörüngesi,Dünyanın ilk yapay uydusu
+2,OKB-1,1957,Sputnik 2,Sovyetler Birliği,Biyolojik uydu,Dünya yörüngesi,Yörüngeye çıkan ilk canlı
+3,JPL,1958,Explorer 1,ABD,Yörünge uydusu,Dünya yörüngesi,Van Allen kuşaklarının keşfi
+4,OKB-1,1959,Luna 2,Sovyetler Birliği,Çarpma sondası,Ay,Ay yüzeyine ulaşan ilk insan yapımı cisim
+5,OKB-1,1959,Luna 3,Sovyetler Birliği,Geçiş sondası,Ay,Ay'ın uzak yüzünün ilk fotoğrafları
+6,OKB-1,1961,Vostok 1,Sovyetler Birliği,İnsanlı uçuş,Dünya yörüngesi,Uzaya giden ilk insan
+7,NASA,1961,Freedom 7,ABD,İnsanlı uçuş,Alt yörünge,ABD'nin ilk insanlı uzay uçuşu
+8,NASA,1962,Friendship 7,ABD,İnsanlı uçuş,Dünya yörüngesi,Dünya yörüngesine giren ilk Amerikalı
+9,OKB-1,1963,Vostok 6,Sovyetler Birliği,İnsanlı uçuş,Dünya yörüngesi,Uzaya giden ilk kadın
+10,NASA,1964,Mariner 4,ABD,Geçiş sondası,Mars,Mars'ın ilk yakın görüntüleri
+11,OKB-1,1965,Voskhod 2,Sovyetler Birliği,İnsanlı uçuş,Dünya yörüngesi,İlk uzay yürüyüşü
+12,OKB-1,1966,Luna 9,Sovyetler Birliği,İniş aracı,Ay,Ay'a ilk yumuşak iniş
+13,NASA,1967,Apollo 1,ABD,İnsanlı uçuş,Ay programı,Yer testinde çıkan yangınla kayıp mürettebat
+14,NASA,1968,Apollo 8,ABD,İnsanlı uçuş,Ay yörüngesi,Ay yörüngesine giren ilk insanlı görev
+15,NASA,1969,Apollo 11,ABD,İnsanlı iniş,Ay,Ay'a ilk insanlı iniş
+16,NASA,1970,Apollo 13,ABD,İnsanlı iniş,Ay,Patlamaya rağmen mürettebatın sağ dönüşü
+17,Sovyet uzay programı,1970,Venera 7,Sovyetler Birliği,İniş aracı,Venüs,Başka bir gezegene ilk yumuşak iniş
+18,Sovyet uzay programı,1971,Salyut 1,Sovyetler Birliği,Uzay istasyonu,Dünya yörüngesi,Tarihin ilk uzay istasyonu
+19,Sovyet uzay programı,1971,Mars 3,Sovyetler Birliği,İniş aracı,Mars,Mars yüzeyine ilk yumuşak iniş
+20,NASA,1972,Pioneer 10,ABD,Geçiş sondası,Jüpiter,Asteroit kuşağını geçen ilk araç
+21,NASA,1972,Apollo 17,ABD,İnsanlı iniş,Ay,Son insanlı Ay görevi
+22,NASA,1973,Skylab,ABD,Uzay istasyonu,Dünya yörüngesi,ABD'nin ilk uzay istasyonu
+23,NASA,1975,Viking 1,ABD,Yörünge ve iniş,Mars,Mars'ta ilk uzun süreli yüzey çalışması
+24,NASA,1977,Voyager 1,ABD,Geçiş sondası,Dış gezegenler,Yıldızlararası uzaya ulaşan ilk araç
+25,NASA,1977,Voyager 2,ABD,Geçiş sondası,Dış gezegenler,Uranüs ve Neptün'ü ziyaret eden tek araç
+26,NASA,1981,STS-1 Columbia,ABD,İnsanlı uçuş,Dünya yörüngesi,İlk uzay mekiği uçuşu
+27,NASA,1986,STS-51-L Challenger,ABD,İnsanlı uçuş,Dünya yörüngesi,Fırlatmada yaşanan felaket
+28,Sovyet uzay programı,1986,Mir,Sovyetler Birliği,Uzay istasyonu,Dünya yörüngesi,Uzun süreli yaşam rekorları
+29,NASA,1989,Galileo,ABD,Yörünge aracı,Jüpiter,Jüpiter yörüngesine giren ilk araç
+30,NASA ve ESA,1990,Hubble Uzay Teleskobu,ABD ve Avrupa,Uzay teleskobu,Dünya yörüngesi,Evrenin genişleme hızının ölçülmesi
+31,NASA ve ESA,1990,Ulysses,ABD ve Avrupa,Gözlem sondası,Güneş,Güneş'in kutup bölgelerinin incelenmesi
+32,NASA,1996,Mars Pathfinder,ABD,İniş ve gezgin,Mars,Mars'ta çalışan ilk gezgin
+33,NASA ve ESA,1997,Cassini-Huygens,ABD ve Avrupa,Yörünge ve iniş,Satürn,Titan yüzeyine iniş
+34,Roskosmos ve NASA,1998,Uluslararası Uzay İstasyonu,Çok uluslu,Uzay istasyonu,Dünya yörüngesi,Sürekli insan varlığının sürdürülmesi
+35,NASA,2001,Mars Odyssey,ABD,Yörünge aracı,Mars,Mars'ta su buzu haritalaması
+36,JAXA,2003,Hayabusa,Japonya,Örnek getirme,Asteroit,Asteroitten örnek getiren ilk görev
+37,NASA,2003,Spirit ve Opportunity,ABD,Gezgin,Mars,Tasarım ömrünü kat kat aşan çalışma
+38,NASA,2003,STS-107 Columbia,ABD,İnsanlı uçuş,Dünya yörüngesi,Dönüşte yaşanan felaket
+39,ESA,2004,Rosetta,Avrupa,Yörünge ve iniş,Kuyruklu yıldız,Kuyruklu yıldıza inen ilk araç
+40,NASA,2006,New Horizons,ABD,Geçiş sondası,Plüton,Plüton'un ilk yakın görüntüleri
+41,NASA,2009,Kepler Uzay Teleskobu,ABD,Uzay teleskobu,Dünya yörüngesi,Binlerce ötegezegenin keşfi
+42,NASA,2011,Curiosity,ABD,Gezgin,Mars,Mars'ta yaşanabilirlik koşullarının kanıtı
+43,NASA,2011,Juno,ABD,Yörünge aracı,Jüpiter,Jüpiter'in iç yapısının ölçülmesi
+44,ISRO,2013,Mars Orbiter Mission,Hindistan,Yörünge aracı,Mars,İlk denemede Mars yörüngesine ulaşma
+45,CNSA,2013,Chang'e 3,Çin,İniş ve gezgin,Ay,Çin'in Ay'a ilk yumuşak inişi
+46,JAXA,2014,Hayabusa2,Japonya,Örnek getirme,Asteroit,Asteroit yüzey altından örnek alma
+47,NASA,2016,OSIRIS-REx,ABD,Örnek getirme,Asteroit,Bennu asteroitinden örnek getirme
+48,CNSA,2018,Chang'e 4,Çin,İniş ve gezgin,Ay,Ay'ın uzak yüzüne ilk iniş
+49,NASA,2018,Parker Solar Probe,ABD,Gözlem sondası,Güneş,Güneş'e en çok yaklaşan araç
+50,NASA,2018,InSight,ABD,İniş aracı,Mars,Mars'ta deprem ölçümü
+51,NASA,2020,Perseverance,ABD,Gezgin,Mars,Mars'ta örnek toplama ve helikopter uçuşu
+52,CNSA,2020,Tianwen-1,Çin,Yörünge ve gezgin,Mars,İlk denemede yörünge ve iniş
+53,SpaceX ve NASA,2020,Crew Dragon Demo-2,ABD,İnsanlı uçuş,Dünya yörüngesi,Özel şirketin ilk insanlı uçuşu
+54,CNSA,2020,Chang'e 5,Çin,Örnek getirme,Ay,Kırk yıl sonra Ay'dan örnek getirme
+55,NASA ve ESA,2021,James Webb Uzay Teleskobu,ABD ve Avrupa,Uzay teleskobu,Güneş-Dünya L2,Kızılötesinde en derin evren gözlemi
+56,NASA,2021,DART,ABD,Çarpma sondası,Asteroit,Asteroit yörüngesinin değiştirilmesi
+57,NASA,2022,Artemis I,ABD,İnsansız deneme,Ay,Yeni Ay programının ilk uçuşu
+58,ISRO,2023,Chandrayaan-3,Hindistan,İniş ve gezgin,Ay,Ay'ın güney kutbuna ilk iniş

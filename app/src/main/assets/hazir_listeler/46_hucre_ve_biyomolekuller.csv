@@ -1,0 +1,41 @@
+No,Tür,Keşif/Tanımlanma Yılı,Yapı,Bulunduğu Hücre,Başlıca Görevi,Zar Yapısı,Yaklaşık Boyut
+1,Organel,-,Hücre zarı,Tüm hücreler,Madde giriş çıkışının denetimi,Tek katlı,7-10 nm kalınlık
+2,Organel,1831,Çekirdek,Ökaryot,Kalıtsal bilginin saklanması,Çift katlı,5-10 µm
+3,Organel,1857,Mitokondri,Ökaryot,ATP üretimi (hücresel solunum),Çift katlı,0.5-1 µm
+4,Organel,1837,Kloroplast,Bitki hücresi,Fotosentez,Çift katlı,5-10 µm
+5,Organel,1898,Golgi aygıtı,Ökaryot,Protein paketleme ve gönderme,Tek katlı,-
+6,Organel,1945,Endoplazmik retikulum,Ökaryot,Protein ve lipit sentezi,Tek katlı,-
+7,Organel,1955,Ribozom,Tüm hücreler,Protein sentezi,Zarsız,20-30 nm
+8,Organel,1955,Lizozom,Hayvan hücresi,Sindirim ve atık parçalama,Tek katlı,0.1-1.2 µm
+9,Organel,1966,Peroksizom,Ökaryot,Zararlı peroksitlerin parçalanması,Tek katlı,0.1-1 µm
+10,Organel,1875,Sentrozom,Hayvan hücresi,İğ ipliklerinin oluşumu,Zarsız,-
+11,Organel,-,Koful,Bitki hücresi,Su ve madde depolama,Tek katlı,Hücrenin %80'i
+12,Organel,-,Hücre duvarı,Bitki ve mantar,Şekil verme ve koruma,Zarsız,0.1-10 µm
+13,Organel,-,Sitoplazma,Tüm hücreler,Organelleri barındıran sıvı ortam,Zarsız,-
+14,Organel,1963,Sitoiskelet,Ökaryot,Hücre şekli ve iç taşıma,Zarsız,7-25 nm
+15,Organel,-,Çekirdekçik,Ökaryot,Ribozom alt biriminin üretimi,Zarsız,1-3 µm
+16,Organel,-,Kamçı,Bazı hücreler,Hareket,Zar uzantısı,10-200 µm
+17,Organel,-,Sil,Bazı hücreler,Hareket ve madde süpürme,Zar uzantısı,5-10 µm
+18,Biyomolekül,1869,DNA,Tüm hücreler,Kalıtsal bilginin taşınması,-,2 nm çap
+19,Biyomolekül,-,RNA,Tüm hücreler,Bilginin proteine çevrilmesi,-,Tek zincir
+20,Biyomolekül,1838,Protein,Tüm hücreler,Yapı ve enzim görevi,-,Değişken
+21,Biyomolekül,1833,Enzim,Tüm hücreler,Tepkimelerin hızlandırılması,-,Değişken
+22,Biyomolekül,-,Glikoz,Tüm hücreler,Temel enerji kaynağı,-,-
+23,Biyomolekül,-,Nişasta,Bitki hücresi,Bitkilerde enerji deposu,-,-
+24,Biyomolekül,1857,Glikojen,Hayvan hücresi,Hayvanlarda enerji deposu,-,-
+25,Biyomolekül,1838,Selüloz,Bitki hücresi,Hücre duvarının yapı taşı,-,-
+26,Biyomolekül,1811,Kitin,Mantar ve eklembacaklı,Dış iskelet ve mantar duvarı,-,-
+27,Biyomolekül,1929,ATP,Tüm hücreler,Hücrenin enerji para birimi,-,-
+28,Biyomolekül,-,Fosfolipit,Tüm hücreler,Hücre zarının temel yapı taşı,-,-
+29,Biyomolekül,1815,Kolesterol,Hayvan hücresi,Zar akışkanlığı ve hormon öncüsü,-,-
+30,Biyomolekül,-,Amino asit,Tüm hücreler,Proteinlerin yapı birimi,-,-
+31,Biyomolekül,-,Nükleotit,Tüm hücreler,DNA ve RNA'nın yapı birimi,-,-
+32,Biyomolekül,1912,Vitamin,Tüm hücreler,Enzim yardımcı molekülü,-,-
+33,Biyomolekül,1840,Hemoglobin,Alyuvar,Oksijen taşınması,-,64 kDa
+34,Biyomolekül,1902,Hormon,Salgı bezleri,Uzak hücrelere kimyasal mesaj,-,Değişken
+35,Biyomolekül,1890,Antikor,Bağışıklık hücresi,Yabancı maddelerin tanınması,-,150 kDa
+36,Biyomolekül,-,Kollajen,Bağ dokusu,Dokulara dayanıklılık,-,300 nm uzunluk
+37,Hücre yapısı,1888,Kromozom,Ökaryot,DNA'nın paketlenmiş hâli,-,İnsanda 46 adet
+38,Hücre yapısı,-,Gen,Tüm hücreler,Tek bir özelliğin şifresi,-,Değişken
+39,Organel,-,Plazmit,Bakteri,Ek genetik bilgi taşınması,Zarsız,-
+40,Organel,-,Mezozom,Bakteri,Zar kıvrımı ve enerji üretimi,Zar uzantısı,-

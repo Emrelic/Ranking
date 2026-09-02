@@ -1,0 +1,41 @@
+No,Alan,Kanıt Yılı,Teorem,Kanıtlayan,Ne Söyler,Kanıt Zorluğu,Önemi
+1,Geometri,MÖ 500,Pisagor Teoremi,Pythagoras,Dik üçgende a²+b²=c²,Kolay,Geometrinin temel taşı
+2,Sayı teorisi,MÖ 300,Asalların Sonsuzluğu,Öklid,Sonsuz sayıda asal vardır,Kolay,Sayı teorisinin ilk büyük sonucu
+3,Sayı teorisi,MÖ 300,Aritmetiğin Temel Teoremi,Öklid,Her sayı tek biçimde asallara ayrılır,Orta,Sayıların yapı taşı
+4,Geometri,MÖ 300,Thales Teoremi,Thales,Çap gören çevre açısı diktir,Kolay,İlk kanıtlanmış teorem
+5,Sayı teorisi,1640,Fermat'nın Küçük Teoremi,Pierre de Fermat,a^p ≡ a (mod p),Orta,Modern şifrelemenin temeli
+6,Analiz,1668,Kalkülüsün Temel Teoremi,Newton ve Leibniz,Türev ve integral birbirinin tersidir,Orta,Analizin birleştirici sonucu
+7,Cebir,1799,Cebirin Temel Teoremi,Carl Friedrich Gauss,Her polinomun karmaşık kökü vardır,Zor,Karmaşık sayıların gerekliliği
+8,Sayı teorisi,1801,Karesel Karşılıklık Yasası,Carl Friedrich Gauss,İki asalın karesel kalan ilişkisi,Zor,Sayı teorisinin mücevheri
+9,Cebir,1824,Abel-Ruffini Teoremi,Niels Henrik Abel,5. derece denklemin genel kök formülü yoktur,Zor,Grup kuramına giden yol
+10,Analiz,1821,Ara Değer Teoremi,Augustin-Louis Cauchy,Sürekli fonksiyon iki değer arasındaki her değeri alır,Kolay,Süreklilik kavramının gücü
+11,Kümeler kuramı,1891,Cantor Köşegen Argümanı,Georg Cantor,Gerçel sayılar sayılamaz,Orta,Farklı sonsuzluk mertebeleri
+12,Sayı teorisi,1896,Asal Sayı Teoremi,Hadamard ve de la Vallée Poussin,Asalların yoğunluğu 1/ln n'dir,Çok zor,Asalların dağılımının çözümü
+13,Mantık,1931,Gödel Eksiklik Teoremleri,Kurt Gödel,Tutarlı sistemler eksiktir,Çok zor,Matematiğin sınırlarının keşfi
+14,Topoloji,1912,Brouwer Sabit Nokta Teoremi,L. E. J. Brouwer,Her sürekli dönüşümün sabit noktası vardır,Zor,Ekonomi ve oyun kuramında kullanım
+15,Cebir,1918,Noether Teoremi,Emmy Noether,Her simetriye bir korunum yasası eşlik eder,Zor,Modern fiziğin temeli
+16,Olasılık,1713,Büyük Sayılar Yasası,Jacob Bernoulli,Deney sayısı arttıkça ortalama beklenen değere yakınsar,Orta,İstatistiğin dayanağı
+17,Olasılık,1810,Merkezi Limit Teoremi,Pierre-Simon Laplace,Bağımsız toplamlar normal dağılıma yakınsar,Zor,İstatistiğin en kullanışlı sonucu
+18,Olasılık,1763,Bayes Teoremi,Thomas Bayes,Koşullu olasılık tersine çevrilebilir,Kolay,Makine öğrenmesi ve tıbbi tanı
+19,Geometri,1976,Dört Renk Teoremi,Appel ve Haken,Her harita dört renkle boyanabilir,Çok zor,İlk bilgisayar destekli kanıt
+20,Sayı teorisi,1994,Fermat'nın Son Teoremi,Andrew Wiles,n>2 için aⁿ+bⁿ=cⁿ çözümsüzdür,Çok zor,358 yıllık problemin çözümü
+21,Topoloji,2003,Poincaré Sanısı,Grigori Perelman,Basit bağlantılı 3-manifold küredir,Çok zor,Milenyum problemlerinden ilki
+22,Analiz,1885,Weierstrass Yaklaşım Teoremi,Karl Weierstrass,Sürekli fonksiyon polinomla yaklaşılabilir,Zor,Sayısal analizin temeli
+23,Analiz,1817,Bolzano-Weierstrass Teoremi,Bolzano ve Weierstrass,Sınırlı her dizinin yakınsak alt dizisi vardır,Orta,Analizin yapı taşı
+24,Cebir,1771,Lagrange Teoremi,Joseph-Louis Lagrange,Alt grubun mertebesi grubu böler,Kolay,Grup kuramının ilk teoremi
+25,Geometri,1868,Öklid Dışı Geometrinin Tutarlılığı,Beltrami,Paralel aksiyomu zorunlu değildir,Zor,Genel göreliliğe zemin
+26,Sayı teorisi,1737,Euler Çarpım Formülü,Leonhard Euler,Zeta fonksiyonu asallara ayrışır,Orta,Analitik sayı teorisinin doğuşu
+27,Kombinatorik,1930,Ramsey Teoremi,Frank Ramsey,Yeterince büyük yapıda düzen kaçınılmazdır,Zor,Kombinatoriğin temel sonucu
+28,Bilgi kuramı,1948,Shannon Kaynak Kodlama Teoremi,Claude Shannon,Sıkıştırmanın teorik sınırı entropidir,Zor,Tüm veri sıkıştırma teknolojisi
+29,Hesaplama,1936,Durma Probleminin Çözümsüzlüğü,Alan Turing,Her programın duracağını belirleyen algoritma yoktur,Zor,Bilgisayar biliminin sınırı
+30,Geometri,1899,Pick Teoremi,Georg Alexander Pick,Kafes çokgenin alanı nokta sayımıyla bulunur,Kolay,Zarif sayma teoremi
+31,Analiz,1825,Cauchy İntegral Teoremi,Augustin-Louis Cauchy,Kapalı eğri üzerinde analitik integral sıfırdır,Zor,Karmaşık analizin merkezi
+32,Sayı teorisi,1770,Lagrange Dört Kare Teoremi,Joseph-Louis Lagrange,Her doğal sayı dört karenin toplamıdır,Zor,Klasik sayı teorisi sonucu
+33,Geometri,1900,Hilbert'in 3. Problemi,Max Dehn,Eşit hacimli çokyüzlüler her zaman denk değildir,Zor,İlk çözülen Hilbert problemi
+34,Kümeler kuramı,1963,Süreklilik Hipotezinin Bağımsızlığı,Paul Cohen,ZFC ile ne kanıtlanır ne çürütülür,Çok zor,Aksiyom seçiminin önemi
+35,Analiz,1966,Carleson Teoremi,Lennart Carleson,Fourier serisi hemen her yerde yakınsar,Çok zor,Harmonik analizin dönüm noktası
+36,Sayı teorisi,2013,Sınırlı Asal Aralıkları,Yitang Zhang,Sonsuz çok asal çifti sınırlı aralıkta,Çok zor,İkiz asal sanısına ilk adım
+37,Cebir,1981,Sonlu Basit Grupların Sınıflandırılması,Yüzden fazla matematikçi,Tüm sonlu basit gruplar listelenmiştir,Çok zor,10000 sayfalık ortak kanıt
+38,Geometri,1998,Kepler Sanısı,Thomas Hales,Küre paketlemenin en yoğun düzeni,Çok zor,Bilgisayar destekli kanıt tartışması
+39,Kombinatorik,1736,Königsberg Köprüleri,Leonhard Euler,Her köprüden bir kez geçilemez,Kolay,Çizge kuramının doğuşu
+40,Analiz,1734,Basel Problemi,Leonhard Euler,1+1/4+1/9+... = π²/6,Orta,Zeta fonksiyonuna giden yol

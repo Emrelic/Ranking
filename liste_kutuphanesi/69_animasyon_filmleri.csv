@@ -1,0 +1,69 @@
+No,Stüdyo,Yıl,Film,Ülke,Yönetmen,Teknik,Öne Çıkan Özelliği
+1,Disney,1937,Pamuk Prenses ve Yedi Cüceler,ABD,David Hand,Çizgi,İlk uzun metraj çizgi film
+2,Disney,1940,Pinokyo,ABD,Ben Sharpsteen,Çizgi,Teknik olarak dönemin en ileri animasyonu
+3,Disney,1940,Fantasia,ABD,Samuel Armstrong,Çizgi,Klasik müzikle animasyonun birleşimi
+4,Disney,1941,Dumbo,ABD,Ben Sharpsteen,Çizgi,Kısa süresiyle stüdyoyu ayakta tutan yapım
+5,Disney,1942,Bambi,ABD,David Hand,Çizgi,Doğa gözlemine dayalı hayvan animasyonu
+6,Disney,1950,Sindirella,ABD,Clyde Geronimi,Çizgi,Savaş sonrası stüdyonun dönüşü
+7,Disney,1951,Alis Harikalar Diyarında,ABD,Clyde Geronimi,Çizgi,Absürt görsel tasarım
+8,Disney,1953,Peter Pan,ABD,Clyde Geronimi,Çizgi,Uçuş sahnelerinin animasyonu
+9,Disney,1955,Leydi ile Sokak Serserisi,ABD,Clyde Geronimi,Çizgi,Geniş perde formatında ilk çizgi film
+10,Disney,1959,Uyuyan Güzel,ABD,Clyde Geronimi,Çizgi,Ortaçağ minyatürlerinden esinlenen tasarım
+11,Disney,1961,101 Dalmaçyalı,ABD,Wolfgang Reitherman,Çizgi,Kserografi tekniğinin ilk kullanımı
+12,Disney,1967,Orman Kitabı,ABD,Wolfgang Reitherman,Çizgi,Caz esinli müzikleriyle anılır
+13,-,1968,Sarı Denizaltı,Birleşik Krallık,George Dunning,Çizgi,Psikedelik grafik tasarım
+14,-,1978,Watership Down,Birleşik Krallık,Martin Rosen,Çizgi,Yetişkinlere yönelik sert anlatım
+15,Sullivan Bluth,1986,An American Tail,ABD,Don Bluth,Çizgi,Disney dışı stüdyonun yükselişi
+16,Studio Ghibli,1984,Rüzgârlı Vadi,Japonya,Hayao Miyazaki,Çizgi,Ghibli'nin kuruluşuna öncülük etti
+17,Studio Ghibli,1986,Gökteki Kale,Japonya,Hayao Miyazaki,Çizgi,Ghibli'nin ilk resmî yapımı
+18,Studio Ghibli,1988,Komşum Totoro,Japonya,Hayao Miyazaki,Çizgi,Stüdyonun simgesi olan karakter
+19,Studio Ghibli,1988,Ateşböceklerinin Mezarı,Japonya,Isao Takahata,Çizgi,Savaşın sivil bedelini anlatan yapım
+20,Studio Ghibli,1989,Küçük Cadı Kiki,Japonya,Hayao Miyazaki,Çizgi,Büyüme temalı sakin anlatım
+21,Tokyo Movie Shinsha,1988,Akira,Japonya,Katsuhiro Otomo,Çizgi,Anime'yi dünyaya tanıtan siberpunk
+22,Production I.G,1995,Kabuktaki Hayalet,Japonya,Mamoru Oshii,Çizgi,Siberpunk felsefesinin görsel dili
+23,Madhouse,1997,Perfect Blue,Japonya,Satoshi Kon,Çizgi,Psikolojik gerilim animasyonu
+24,Studio Ghibli,1997,Prenses Mononoke,Japonya,Hayao Miyazaki,Çizgi,Doğa ve sanayi çatışması
+25,Studio Ghibli,2001,Ruhların Kaçışı,Japonya,Hayao Miyazaki,Çizgi,En iyi animasyon Oscar'ı kazanan ilk anime
+26,Studio Ghibli,2004,Yürüyen Şato,Japonya,Hayao Miyazaki,Çizgi,Savaş karşıtı fantastik anlatım
+27,Studio Ghibli,2013,Rüzgâr Yükseliyor,Japonya,Hayao Miyazaki,Çizgi,Biyografik anlatı denemesi
+28,Studio Ghibli,2023,Çocuk ve Balıkçıl,Japonya,Hayao Miyazaki,Çizgi,Yönetmenin geç dönem yapıtı
+29,CoMix Wave,2016,Your Name,Japonya,Makoto Shinkai,Çizgi,Japonya'da rekor gişe yapan anime
+30,Disney,1989,Küçük Deniz Kızı,ABD,Ron Clements,Çizgi,Disney Rönesansı'nı başlattı
+31,Disney,1991,Güzel ve Çirkin,ABD,Gary Trousdale,Çizgi,En iyi film Oscar'ına aday ilk animasyon
+32,Disney,1992,Alaaddin,ABD,Ron Clements,Çizgi,Seslendirmenin öne çıktığı yapım
+33,Disney,1994,Aslan Kral,ABD,Roger Allers,Çizgi,Disney Rönesansı'nın gişe zirvesi
+34,Disney,1998,Mulan,ABD,Barry Cook,Çizgi,Çin efsanesinden uyarlama
+35,Pixar,1995,Oyuncak Hikâyesi,ABD,John Lasseter,Bilgisayar,Tamamen bilgisayarla yapılan ilk uzun metraj
+36,Pixar,1998,Böcek Masalı,ABD,John Lasseter,Bilgisayar,Kalabalık sahne teknolojisi
+37,Pixar,2001,Sevimli Canavarlar,ABD,Pete Docter,Bilgisayar,Kürk ve saç simülasyonu
+38,Pixar,2003,Kayıp Balık Nemo,ABD,Andrew Stanton,Bilgisayar,Su altı ışık simülasyonu
+39,Pixar,2004,İnanılmaz Aile,ABD,Brad Bird,Bilgisayar,İnsan karakter animasyonunda sıçrama
+40,Pixar,2007,Ratatuy,ABD,Brad Bird,Bilgisayar,Yemek ve doku animasyonu
+41,Pixar,2008,WALL-E,ABD,Andrew Stanton,Bilgisayar,Diyalogsuz ilk yarım saat
+42,Pixar,2009,Yukarı Bak,ABD,Pete Docter,Bilgisayar,Açılış sekansının anlatım gücü
+43,Pixar,2010,Oyuncak Hikâyesi 3,ABD,Lee Unkrich,Bilgisayar,Seriyi kapatan duygusal final
+44,Pixar,2015,Ters Yüz,ABD,Pete Docter,Bilgisayar,Duyguları karakterleştiren kurgu
+45,Pixar,2017,Coco,ABD,Lee Unkrich,Bilgisayar,Meksika Ölüler Günü kültürü
+46,Pixar,2020,Ruh,ABD,Pete Docter,Bilgisayar,Caz müziği ve varoluş teması
+47,DreamWorks,2001,Şrek,ABD,Andrew Adamson,Bilgisayar,Masal kalıplarını tersine çeviren mizah
+48,DreamWorks,2004,Şrek 2,ABD,Andrew Adamson,Bilgisayar,Serinin gişe zirvesi
+49,DreamWorks,2008,Kung Fu Panda,ABD,Mark Osborne,Bilgisayar,Dövüş sanatları koreografisi
+50,DreamWorks,2010,Ejderhanı Nasıl Eğitirsin,ABD,Dean DeBlois,Bilgisayar,Uçuş sahnelerinin sinematografisi
+51,Illumination,2010,Çılgın Hırsız,ABD,Pierre Coffin,Bilgisayar,Yan karakterlerin markalaşması
+52,Disney,2013,Karlar Ülkesi,ABD,Chris Buck ve Jennifer Lee,Bilgisayar,Şarkısıyla kitlesel etki
+53,Disney,2016,Zootropolis,ABD,Byron Howard,Bilgisayar,Önyargı temalı alegori
+54,Disney,2016,Moana,ABD,Ron Clements,Bilgisayar,Polinezya kültürü ve su animasyonu
+55,Sony Pictures Animation,2018,Örümcek-Adam: Örümcek Evreninde,ABD,Bob Persichetti,Bilgisayar,Çizgi roman estetiğini animasyona taşıdı
+56,Warner Bros.,1999,Demir Dev,ABD,Brad Bird,Çizgi,Soğuk Savaş dönemi alegorisi
+57,Touchstone,1993,Noel Gecesi Kâbusu,ABD,Henry Selick,Stop-motion,Kukla animasyonun yeniden doğuşu
+58,Laika,2009,Coraline,ABD,Henry Selick,Stop-motion,Stop-motion ile üç boyutlu çekim
+59,Aardman,2000,Tavuk Firarı,Birleşik Krallık,Peter Lord ve Nick Park,Stop-motion,Kil animasyonun uzun metraja taşınması
+60,Aardman,2005,Wallace ve Gromit: Yaramaz Tavşanın Laneti,Birleşik Krallık,Nick Park,Stop-motion,Kil animasyonda Oscar
+61,Indian Paintbrush,2009,Yaman Tilki,ABD,Wes Anderson,Stop-motion,Yönetmen üslubunun animasyona uyarlanması
+62,2.4.7. Films,2007,Persepolis,Fransa,Marjane Satrapi,Çizgi,Siyah beyaz otobiyografik anlatım
+63,Bridgit Folman,2008,Beşir'le Vals,İsrail,Ari Folman,Çizgi,Belgesel ile animasyonun birleşimi
+64,Les Armateurs,2003,Belleville Randevu,Fransa,Sylvain Chomet,Çizgi,Neredeyse diyalogsuz karikatür üslubu
+65,Cartoon Saloon,2009,Kells'in Sırrı,İrlanda,Tomm Moore,Çizgi,Ortaçağ el yazması estetiği
+66,Cartoon Saloon,2014,Denizin Şarkısı,İrlanda,Tomm Moore,Çizgi,İrlanda mitolojisi ve düz perspektif
+67,Cartoon Saloon,2020,Kurt Yürüyüşü,İrlanda,Tomm Moore,Çizgi,Elde çizim estetiğinin savunusu
+68,SPA Studios,2019,Klaus,İspanya,Sergio Pablos,Çizgi,Elde çizime hacim veren ışıklandırma

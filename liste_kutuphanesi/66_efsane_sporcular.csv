@@ -1,0 +1,56 @@
+No,Branş,Zirve Dönemi,Sporcu,Ülke,Öne Çıkan Başarısı,Başlıca Ünvan Sayısı,Stil veya Mevki
+1,Boks,1960-1970'ler,Muhammed Ali,ABD,Üç kez dünya ağır sıklet şampiyonu,3,Ağır sıklet
+2,Boks,1980-1990'lar,Mike Tyson,ABD,En genç ağır sıklet dünya şampiyonu,-,Ağır sıklet
+3,Boks,1980-1990'lar,Sugar Ray Leonard,ABD,Beş farklı sıklette dünya şampiyonluğu,5,Orta sıklet
+4,Atletizm,1980-1990'lar,Carl Lewis,ABD,Dört olimpiyatta dokuz altın madalya,9,Sprint ve uzun atlama
+5,Atletizm,2000-2010'lar,Usain Bolt,Jamaika,100 ve 200 metre dünya rekortmeni,8,Sprint
+6,Atletizm,1930'lar,Jesse Owens,ABD,1936 Berlin'de dört altın madalya,4,Sprint ve uzun atlama
+7,Atletizm,1990-2000'ler,Haile Gebrselassie,Etiyopya,İki olimpiyat 10.000 metre altını,2,Uzun mesafe
+8,Atletizm,1990-2000'ler,Hicham El Guerrouj,Fas,1500 metre dünya rekortmeni,2,Orta mesafe
+9,Atletizm,2000-2010'lar,Kenenisa Bekele,Etiyopya,5000 ve 10.000 metre dünya rekortmeni,3,Uzun mesafe
+10,Atletizm,1980-1990'lar,Sergey Bubka,Ukrayna,Sırıkla atlamada otuz beşten çok dünya rekoru,1,Sırıkla atlama
+11,Atletizm,1980-1990'lar,Jan Zelezny,Çekya,Cirit atmada dünya rekortmeni,3,Cirit
+12,Atletizm,1980'ler,Florence Griffith-Joyner,ABD,100 ve 200 metre dünya rekortmeni,3,Sprint
+13,Futbol,1950-1970'ler,Pelé,Brezilya,Üç Dünya Kupası şampiyonluğu,3,Forvet
+14,Futbol,1980-1990'lar,Diego Maradona,Arjantin,1986 Dünya Kupası şampiyonluğu,1,Ofansif orta saha
+15,Futbol,2000-2020'ler,Lionel Messi,Arjantin,2022 Dünya Kupası şampiyonluğu,1,Forvet
+16,Futbol,2000-2020'ler,Cristiano Ronaldo,Portekiz,Beş Şampiyonlar Ligi kupası,5,Forvet
+17,Futbol,1960-1970'ler,Johan Cruyff,Hollanda,Toplam futbolun simge oyuncusu,3,Forvet
+18,Futbol,1960-1970'ler,Franz Beckenbauer,Almanya,Kaptan ve teknik direktör olarak Dünya Kupası,1,Libero
+19,Futbol,1990-2000'ler,Ronaldo Nazário,Brezilya,2002 Dünya Kupası gol kralı,2,Forvet
+20,Futbol,1990-2000'ler,Zinedine Zidane,Fransa,1998 Dünya Kupası şampiyonluğu,1,Ofansif orta saha
+21,Basketbol,1980-1990'lar,Michael Jordan,ABD,Altı NBA şampiyonluğu,6,Şutör guard
+22,Basketbol,2000-2020'ler,LeBron James,ABD,NBA tarihinin en skorer oyuncusu,4,Forvet
+23,Basketbol,1960-1970'ler,Wilt Chamberlain,ABD,Tek maçta yüz sayı rekoru,2,Pivot
+24,Basketbol,1970-1980'ler,Kareem Abdul-Jabbar,ABD,Altı NBA şampiyonluğu,6,Pivot
+25,Basketbol,1980'ler,Magic Johnson,ABD,Beş NBA şampiyonluğu,5,Oyun kurucu
+26,Basketbol,1980'ler,Larry Bird,ABD,Üç NBA şampiyonluğu,3,Forvet
+27,Tenis,2000-2010'lar,Roger Federer,İsviçre,Yirmi Grand Slam tekler şampiyonluğu,20,Tek el backhand
+28,Tenis,2000-2020'ler,Rafael Nadal,İspanya,On dört Fransa Açık şampiyonluğu,22,Solak forehand
+29,Tenis,2010-2020'ler,Novak Djokovic,Sırbistan,Erkeklerde en çok Grand Slam,24,Çift el backhand
+30,Tenis,2000-2010'lar,Serena Williams,ABD,Yirmi üç Grand Slam tekler şampiyonluğu,23,Güçlü servis
+31,Tenis,1980-1990'lar,Steffi Graf,Almanya,1988'de takvim yılı Golden Slam,22,Forehand
+32,Tenis,1970-1980'ler,Björn Borg,İsveç,Üst üste beş Wimbledon şampiyonluğu,11,Baseline
+33,Yüzme,2000-2010'lar,Michael Phelps,ABD,Olimpiyat tarihinin en çok madalyalı sporcusu,23,Kelebek ve karışık
+34,Yüzme,2010-2020'ler,Katie Ledecky,ABD,Uzun mesafe serbestte dünya rekorları,9,Serbest
+35,Yüzme,1970'ler,Mark Spitz,ABD,1972 Münih'te yedi altın madalya,9,Serbest ve kelebek
+36,Cimnastik,1970-1980'ler,Nadia Comăneci,Romanya,Olimpiyat tarihinin ilk tam on puanı,5,Artistik cimnastik
+37,Cimnastik,2010-2020'ler,Simone Biles,ABD,Dünya şampiyonalarında rekor madalya,7,Artistik cimnastik
+38,Cimnastik,1970-1980'ler,Nikolai Andrianov,Sovyetler Birliği,Yedi olimpiyat altın madalyası,7,Artistik cimnastik
+39,Cimnastik,1950-1960'lar,Larisa Latynina,Sovyetler Birliği,Dokuz olimpiyat altın madalyası,9,Artistik cimnastik
+40,Güreş,1960-1970'ler,Aleksandr Medved,Sovyetler Birliği,Üç olimpiyat altın madalyası,3,Serbest güreş
+41,Güreş,1980-1990'lar,Aleksandr Karelin,Rusya,Üç olimpiyat altın madalyası,3,Grekoromen
+42,Güreş,1940-1950'ler,Yaşar Doğu,Türkiye,Olimpiyat ve dünya şampiyonluğu,1,Serbest güreş
+43,Halter,1980-1990'lar,Naim Süleymanoğlu,Türkiye,Üst üste üç olimpiyat altını,3,Halter
+44,Halter,1990-2000'ler,Halil Mutlu,Türkiye,Üç olimpiyat altın madalyası,3,Halter
+45,Formula 1,1980-1990'lar,Ayrton Senna,Brezilya,Üç Formula 1 dünya şampiyonluğu,3,Pilot
+46,Formula 1,1990-2000'ler,Michael Schumacher,Almanya,Yedi Formula 1 dünya şampiyonluğu,7,Pilot
+47,Formula 1,2010-2020'ler,Lewis Hamilton,Birleşik Krallık,Yedi Formula 1 dünya şampiyonluğu,7,Pilot
+48,Buz Hokeyi,1980-1990'lar,Wayne Gretzky,Kanada,NHL tarihinin en skorer oyuncusu,4,Santrfor
+49,Golf,1990-2000'ler,Tiger Woods,ABD,On beş major şampiyonluğu,15,Golfçü
+50,Golf,1960-1970'ler,Jack Nicklaus,ABD,On sekiz major şampiyonluğu,18,Golfçü
+51,Beyzbol,1920-1930'lar,Babe Ruth,ABD,Beyzbolu popülerleştiren vurucu,7,Vurucu
+52,Amerikan Futbolu,2000-2020'ler,Tom Brady,ABD,Yedi Super Bowl şampiyonluğu,7,Oyun kurucu
+53,Bisiklet,1990'lar,Miguel Indurain,İspanya,Üst üste beş Fransa Bisiklet Turu,5,Yol bisikleti
+54,Bisiklet,1960-1970'ler,Eddy Merckx,Belçika,Beş Fransa Bisiklet Turu şampiyonluğu,5,Yol bisikleti
+55,Maraton,2010-2020'ler,Eliud Kipchoge,Kenya,İki olimpiyat maraton altını,2,Maraton

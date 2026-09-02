@@ -1,0 +1,59 @@
+No,Alan,Yıl,İcat,Mucit,Ülke,Kullanım Alanı,Etkisi
+1,Basım,1440,Matbaa,Johannes Gutenberg,Almanya,Bilgi yayımı,Okuryazarlığın kitleselleşmesi
+2,Optik,1608,Teleskop,Hans Lippershey,Hollanda,Gökbilim,Evren anlayışının değişmesi
+3,Optik,1590,Bileşik Mikroskop,Zacharias Janssen,Hollanda,Biyoloji,Mikroorganizmaların keşfi
+4,Ölçüm,1643,Barometre,Evangelista Torricelli,İtalya,Meteoroloji,Hava basıncının ölçülmesi
+5,Ölçüm,1714,Cıvalı Termometre,Daniel Gabriel Fahrenheit,Almanya,Bilim ve tıp,Sıcaklığın standart ölçümü
+6,Enerji,1712,Atmosferik Buhar Makinesi,Thomas Newcomen,Birleşik Krallık,Madencilik,Sanayi Devrimi'nin ilk adımı
+7,Enerji,1769,Ayrı Yoğuşturuculu Buhar Makinesi,James Watt,Birleşik Krallık,Sanayi,Sanayi Devrimi'nin motoru
+8,Tekstil,1764,Eğirme Makinesi,James Hargreaves,Birleşik Krallık,Tekstil,Fabrika üretiminin başlaması
+9,Tıp,1796,Çiçek Aşısı,Edward Jenner,Birleşik Krallık,Tıp,Aşılamanın doğuşu
+10,Enerji,1800,Elektrik Pili,Alessandro Volta,İtalya,Elektrik,Sürekli elektrik akımı
+11,Ulaşım,1804,Buharlı Lokomotif,Richard Trevithick,Birleşik Krallık,Demiryolu,Kara taşımacılığının dönüşümü
+12,Görüntüleme,1826,Fotoğraf,Nicéphore Niépce,Fransa,Görüntü kaydı,Görsel belleğin doğuşu
+13,İletişim,1837,Telgraf,Samuel Morse,ABD,Haberleşme,Anlık uzak mesafe iletişimi
+14,Tıp,1846,Eterle Anestezi,William Morton,ABD,Cerrahi,Ağrısız ameliyat
+15,Enerji,1859,İçten Yanmalı Motor,Étienne Lenoir,Belçika,Ulaşım,Otomobilin önkoşulu
+16,Kimya,1867,Dinamit,Alfred Nobel,İsveç,Madencilik ve inşaat,Güvenli patlayıcı kullanımı
+17,İletişim,1876,Telefon,Alexander Graham Bell,ABD,Haberleşme,Sesli iletişimin yaygınlaşması
+18,Ses,1877,Fonograf,Thomas Edison,ABD,Ses kaydı,Sesin kaydedilip çoğaltılması
+19,Aydınlatma,1879,Kullanışlı Akkor Ampul,Thomas Edison,ABD,Aydınlatma,Gece hayatının dönüşümü
+20,Enerji,1888,Alternatif Akım Motoru,Nikola Tesla,ABD,Elektrik dağıtımı,Uzak mesafe elektrik iletimi
+21,Ulaşım,1885,Benzinli Otomobil,Karl Benz,Almanya,Kişisel ulaşım,Otomobil çağının başlaması
+22,Görüntüleme,1895,Sinematograf,Lumière Kardeşler,Fransa,Sinema,Hareketli görüntü gösterimi
+23,Tıp,1895,Röntgen Işınları,Wilhelm Röntgen,Almanya,Tıbbi görüntüleme,Vücut içinin görüntülenmesi
+24,İletişim,1895,Telsiz Telgraf,Guglielmo Marconi,İtalya,Haberleşme,Kablosuz iletişimin doğuşu
+25,Ulaşım,1903,Motorlu Uçak,Wright Kardeşler,ABD,Havacılık,İnsanlı uçuşun başlaması
+26,Üretim,1913,Hareketli Montaj Hattı,Henry Ford,ABD,Sanayi,Seri üretimin yaygınlaşması
+27,Tıp,1928,Penisilin,Alexander Fleming,Birleşik Krallık,Tıp,Antibiyotik çağının başlaması
+28,Görüntüleme,1927,Elektronik Televizyon,Philo Farnsworth,ABD,Yayıncılık,Kitle iletişiminin dönüşümü
+29,Bilişim,1936,Evrensel Hesap Makinesi Kuramı,Alan Turing,Birleşik Krallık,Bilgisayar bilimi,Modern bilgisayarın kuramsal temeli
+30,Ulaşım,1937,Jet Motoru,Frank Whittle,Birleşik Krallık,Havacılık,Hızlı ve yüksek irtifa uçuşu
+31,Bilişim,1945,Elektronik Sayısal Bilgisayar,John Mauchly ve J. Presper Eckert,ABD,Hesaplama,Elektronik bilgisayar çağı
+32,Elektronik,1947,Transistör,John Bardeen ve Walter Brattain,ABD,Elektronik,Elektroniğin küçülmesi
+33,Tıp,1953,DNA Çift Sarmal Yapısı,James Watson ve Francis Crick,Birleşik Krallık,Genetik,Moleküler biyolojinin doğuşu
+34,Tıp,1955,Çocuk Felci Aşısı,Jonas Salk,ABD,Halk sağlığı,Salgın hastalığın geriletilmesi
+35,Elektronik,1958,Tümleşik Devre,Jack Kilby,ABD,Elektronik,Mikroçip çağının başlaması
+36,Optik,1960,Lazer,Theodore Maiman,ABD,Tıp ve iletişim,Yoğun ışık kaynağı
+37,Bilişim,1969,Paket Anahtarlamalı Ağ,ARPANET ekibi,ABD,Bilgisayar ağları,İnternetin temeli
+38,İletişim,1973,Cep Telefonu,Martin Cooper,ABD,Haberleşme,Kişisel mobil iletişim
+39,Bilişim,1971,Mikroişlemci,Ted Hoff ve Federico Faggin,ABD,Bilgisayar,Kişisel bilgisayarın önkoşulu
+40,Bilişim,1971,Elektronik Posta,Ray Tomlinson,ABD,Haberleşme,Ağ üzerinden yazışma
+41,Konum,1978,GPS Uydu Sistemi,-,ABD,Konum belirleme,Küresel konumlandırma
+42,Tıp,1977,Manyetik Rezonans Görüntüleme,Raymond Damadian,ABD,Tıbbi görüntüleme,Işınsız yumuşak doku görüntüleme
+43,Bilişim,1989,World Wide Web,Tim Berners-Lee,Birleşik Krallık,İnternet,Bilginin herkese açılması
+44,Enerji,1954,Silikon Güneş Pili,Bell Laboratuvarları ekibi,ABD,Yenilenebilir enerji,Güneş enerjisinin kullanımı
+45,Malzeme,1935,Naylon,Wallace Carothers,ABD,Tekstil,Sentetik elyafın doğuşu
+46,Malzeme,1907,Bakalit,Leo Baekeland,Belçika,Sanayi,İlk tümüyle sentetik plastik
+47,Tarım,1909,Amonyak Sentezi,Fritz Haber,Almanya,Gübre üretimi,Gıda üretiminin katlanması
+48,Ev,1876,Karbonlu Mikrofon,Emile Berliner,ABD,Ses,Telefonun kullanışlı hale gelmesi
+49,Ev,1901,Elektrikli Süpürge,Hubert Cecil Booth,Birleşik Krallık,Ev işi,Ev işlerinin makineleşmesi
+50,Ev,1913,Ev Tipi Buzdolabı,Fred Wolf,ABD,Gıda saklama,Gıda güvenliğinin artması
+51,Ev,1946,Mikrodalga Fırın,Percy Spencer,ABD,Mutfak,Hızlı ısıtma
+52,Güvenlik,1959,Üç Noktalı Emniyet Kemeri,Nils Bohlin,İsveç,Otomotiv güvenliği,Trafik ölümlerinin azalması
+53,Bilişim,1980,Sabit Disk Sürücüsü Yaygınlaşması,-,ABD,Veri saklama,Kişisel veri depolama
+54,Görüntüleme,1969,CCD Görüntü Algılayıcı,Willard Boyle ve George Smith,ABD,Dijital fotoğraf,Sayısal görüntülemenin temeli
+55,İletişim,1970,Düşük Kayıplı Fiber Optik Kablo,Corning ekibi,ABD,Veri iletimi,Yüksek hızlı internet altyapısı
+56,Tıp,1982,İnsan İnsülini Üretimi,-,ABD,Tıp,Biyoteknolojik ilaç üretimi
+57,Enerji,1991,Ticari Lityum İyon Pil,Sony ekibi,Japonya,Taşınabilir cihaz,Mobil cihazların yaygınlaşması
+58,Tıp,2012,CRISPR Gen Düzenleme,Jennifer Doudna ve Emmanuelle Charpentier,ABD ve Fransa,Genetik,Hedefli gen düzenleme
