@@ -109,8 +109,9 @@ olarak tanır (`SayisalSutunSiralamaTest`).
 | 76 | 76_bilim_kurgu_filmleri.csv | 50 | No, Yönetmen, Yıl, **Film**, Ülke, Alt Tür, Süre (dk), IMDb, Başrol, Neden Önemli |
 | 77 | 77_aksiyon_macera_filmleri.csv | 50 | No, Yönetmen, Yıl, **Film**, Ülke, Alt Tür, Süre (dk), IMDb, Başrol, Neden Önemli |
 | 88 | 88_araba_modelleri.csv | 213 | No, Marka, Üretim Yılları, **Model**, Ülke, Segment, Gövde Tipi, Motor Tipi, Toplam Satış (milyon), Neden Ünlü |
+| 108 | 108_turk_yemekleri.csv | 60 | No, Kategori, Bölge, **Yemek**, Pişirme Süresi (dk), Zorluk, Porsiyon, Malzemeler, Yapılışı, Görsel 🖼 |
 
-Toplam **71 liste**, **4594 öğe** — bunların **1096 tanesi görselli** (🖼 işaretli listeler).
+Toplam **72 liste**, **4654 öğe** — bunların **1096 tanesi görselli** (🖼 işaretli listeler).
 
 ## Senkron Kuralı ve Bekçi Testi
 

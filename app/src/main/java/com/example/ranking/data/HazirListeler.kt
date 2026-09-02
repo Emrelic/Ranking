@@ -69,6 +69,7 @@ object HazirListeler {
                 HazirListe("20_bitkiler.csv", "Bitkiler", 55, true, "Familya, tip ve kullanımlarıyla bitkiler"),
                 HazirListe("21_mikroplar_hastaliklar.csv", "Mikroplar ve Hastalıklar", 45, false, "Etken, bulaşma ve belirtileriyle hastalıklar"),
                 HazirListe("15_yiyecekler.csv", "Yiyecekler", 60, false, "Kalori, protein ve lif değerleriyle yiyecekler"),
+                HazirListe("108_turk_yemekleri.csv", "Türk Yemekleri (Tarifli)", 60, false, "15 kategori, 8 bölge; gramajlı malzeme ve adım adım yapılışıyla"),
                 HazirListe("37_gunes_sistemi.csv", "Güneş Sistemi", 50, true, "Çap, keşif yılı ve uzaklıklarıyla gök cisimleri"),
                 HazirListe("41_matematik_sabitleri.csv", "Matematik Sabitleri", 40, false, "Değer, tür ve kullanım alanlarıyla ünlü sayılar"),
                 HazirListe("42_unlu_matematikciler.csv", "Ünlü Matematikçiler", 50, false, "Thales'ten Tao'ya katkılarıyla matematikçiler"),
