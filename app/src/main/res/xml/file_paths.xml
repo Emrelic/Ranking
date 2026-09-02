@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SonucKartiUretici.kt tarafından context.cacheDir/paylasim/ altına yazılan
+    PNG'nin FileProvider ile paylaşılabilmesi için gereken yol tanımı.
+-->
+<paths>
+    <cache-path name="paylasim" path="paylasim/" />
+</paths>

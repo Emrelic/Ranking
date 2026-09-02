@@ -29,12 +29,27 @@ fun RankingNavigation(
                 onNavigateToAbout = { navController.navigate("about") },
                 onNavigateToYouTubeAnalysis = { navController.navigate("youtube_analysis") },
                 onNavigateToHazirListeler = { navController.navigate("hazir_listeler") },
-                onNavigateToSistemRehberi = { navController.navigate("sistem_rehberi") }
+                onNavigateToSistemRehberi = { navController.navigate("sistem_rehberi") },
+                onNavigateToQuiz = { navController.navigate("quiz") },
+                onNavigateToIstatistik = { navController.navigate("istatistik") },
+                onNavigateToKarsilastirma = { navController.navigate("siralama_karsilastirma") }
             )
+        }
+
+        composable("istatistik") {
+            IstatistikScreen(onNavigateBack = { navController.popBackStack() })
+        }
+
+        composable("siralama_karsilastirma") {
+            SiralamaKarsilastirmaScreen(onNavigateBack = { navController.popBackStack() })
         }
 
         composable("sistem_rehberi") {
             SistemRehberiScreen(onNavigateBack = { navController.popBackStack() })
+        }
+
+        composable("quiz") {
+            QuizScreen(onNavigateBack = { navController.popBackStack() })
         }
 
         composable("hazir_listeler") {

@@ -6,7 +6,7 @@
 Liste şeklinde içeri atılmış veya teker teker girilmiş çeşitli öğeleri sıralamak, puanlamak, birbiri arasında kıyaslamak veya turnuva şeklinde eşleşmelerini ve karşılaşmalarını sağlamak, puan durumlarını, eşleştirmelerini yönetmek, kriterlere göre değerlendirilmesini sağlamak üzere oluşturulmuş bir sistemdir. (Android: Kotlin + Jetpack Compose + Room)
 
 ### Kullanım Amaçları
-Sportif turnuva/lig yönetimi, sübjektif tercih sıralamaları (şarkı, film, sanatçı...), çok kriterli değerlendirme, eğitim amaçlı sıralamalar (ülkeler, elementler...), matematiksel test sıralamaları, farkındalık ve eğlence. Gömülü hazır liste kütüphanesi: `liste_kutuphanesi/README.md` (40 liste, 2475 öğe, 742 görselli — sayılar `HazirListelerSenkronTest` bekçisiyle mühürlü, elle güncelleme gerekmez ama ayrışırsa test söyler).
+Sportif turnuva/lig yönetimi, sübjektif tercih sıralamaları (şarkı, film, sanatçı...), çok kriterli değerlendirme, eğitim amaçlı sıralamalar (ülkeler, elementler...), matematiksel test sıralamaları, farkındalık ve eğlence. Gömülü hazır liste kütüphanesi: `liste_kutuphanesi/README.md` (101 liste, 6461 öğe, 1151 görselli — sayılar `HazirListelerSenkronTest` bekçisiyle mühürlü, elle güncelleme gerekmez ama ayrışırsa test söyler).
 
 ---
 
@@ -52,9 +52,16 @@ app/src/main/java/com/example/ranking/
   ranking/EmreSystemCorrect.kt      Emre usulü canlı motor (hibrit eşleştirme)
   ranking/PairwiseComparisonSort.kt İkili karşılaştırma (MERGE_SORT)
   ranking/RankingEngine.kt          Lig/eleme fikstür + sonuç hesapları
-  ui/viewmodel/RankingViewModel.kt  Turnuva akışı state yönetimi (~1500 satır, bölünmesi backlog'da)
+  ranking/EmreSiralamaSistemi.kt    Emre Sıralama (üstünlük ağacı, hedefN'li ilk N modu)
+  ranking/HibritKanitSistemi.kt     Hibrit İsviçre (kanıt turları)
+  ranking/SiralamaBirlestirici.kt   Çok hakemli birleştirme (Borda + ayrışma)
+  ui/viewmodel/RankingViewModel.kt  Turnuva akışı state yönetimi (~2170 satır, bölünmesi backlog’da)
   ui/screens/RankingScreen.kt       Puanlama ekranı (alt bileşenler ui/screens/ranking/)
   ui/screens/NewTournamentScreen.kt 5 adımlı turnuva sihirbazı
+  ui/screens/QuizScreen.kt          Bilgi yarışması ("Hangisi Daha Fazla?")
+  ui/screens/IstatistikScreen.kt    İstatistiklerim (mevcut Room verisinden)
+  ui/screens/SistemRehberiScreen.kt Sistem ölçüm karneleri (tur/oy/doğruluk)
+  utils/SonucKartiUretici.kt        Paylaşılabilir PNG sonuç kartı (Canvas)
   repository/RankingRepository.kt   Room erişim katmanı (withTransaction)
   utils/CsvReader.kt                RFC-4180 uyumlu CSV parser (hazır listeler bundan geçer)
   data/RankingDatabase.kt           Room DB v18, migration zinciri eksiksiz (fallback YOK)

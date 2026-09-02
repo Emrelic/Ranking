@@ -59,4 +59,18 @@ interface MatchDao {
     
     @Query("SELECT * FROM matches WHERE listId = :listId AND isCompleted = 1 ORDER BY round ASC, id ASC")
     suspend fun getCompletedMatchesForList(listId: Long): List<Match>
+
+    // ---------------------------------------------------------- İstatistiklerim (SONNET 104.4)
+    // Tüm kütüphane genelinde verilen oy sayısı (liste/yöntem sınırı yok).
+    @Query("SELECT COUNT(*) FROM matches WHERE isCompleted = 1")
+    suspend fun getToplamOySayisi(): Int
+
+    // ---------------------------------------------------------- Çok Hakemli Turnuva (SONNET 104.4)
+    // Bir turnuvanın maç verisi hâlâ duruyor mu (RankingViewModel.initializeRanking
+    // aynı liste+yöntemle YENİ turnuva başlatınca eski maçları (listId,method)
+    // bazında TÜMÜYLE siliyor — tournamentId'ye bakmadan). 0 dönerse o turnuva
+    // artık "hayalet": tournaments tablosunda tamamlanmış görünür ama arkasında
+    // veri kalmamıştır, karşılaştırmaya alınmaz.
+    @Query("SELECT COUNT(*) FROM matches WHERE tournamentId = :tournamentId AND isCompleted = 1")
+    suspend fun getTamamlananMacSayisiTurnuvaIcin(tournamentId: Long): Int
 }

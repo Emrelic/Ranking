@@ -41,6 +41,29 @@
     <string name="main_menu_hazir_listeler_desc">%1$d eğitici hazır liste</string>
     <string name="main_menu_sistem_rehberi">Sistem Rehberi</string>
     <string name="main_menu_sistem_rehberi_desc">Hangi sistem ne kadar oylamayla sıralıyor</string>
+    <string name="main_menu_quiz">Hangisi Daha Fazla?</string>
+    <string name="main_menu_quiz_desc">Sayısal sütunlarla bilgi yarışması</string>
+    <string name="main_menu_istatistik">İstatistiklerim</string>
+    <string name="main_menu_istatistik_desc">Turnuva emeğinin özeti</string>
+    <string name="main_menu_karsilastirma">Sıralama Karşılaştırma</string>
+    <string name="main_menu_karsilastirma_desc">Aynı listenin turnuvalarını karşılaştır</string>
+
+    <!-- Quiz Modu -->
+    <string name="quiz_title">Hangisi Daha Fazla?</string>
+    <string name="quiz_liste_sec_baslik">Bir liste seç</string>
+    <string name="quiz_liste_sec_bilgi">Sayısal kıyas sütunu olan %1$d liste oynanabilir</string>
+    <string name="quiz_sutun_sec_baslik">Hangi sütunla oynamak istersin?</string>
+    <string name="quiz_soru_baslik">Hangisi daha fazla: %1$s?</string>
+    <string name="quiz_skor">%1$d / %2$d doğru</string>
+    <string name="quiz_seri">Seri: %1$d</string>
+    <string name="quiz_en_uzun_seri">En uzun seri: %1$d</string>
+    <string name="quiz_dogru">Doğru!</string>
+    <string name="quiz_yanlis">Yanlış</string>
+    <string name="quiz_sonraki_soru">Sonraki Soru</string>
+    <string name="quiz_yeniden_basla">Yeniden Başla</string>
+    <string name="quiz_liste_degistir">Liste Değiştir</string>
+    <string name="quiz_soru_uretilemedi">Bu listede yeterli farklı değerli öğe bulunamadı.</string>
+    <string name="quiz_bos_kutuphane">Sayısal kıyas sütunu olan liste bulunamadı.</string>
 
     <!-- New Tournament -->
     <string name="new_tournament_title">Yeni Turnuva</string>
@@ -147,6 +170,9 @@
     <string name="ranking_reset_confirm_text">Bu turnuvadaki tüm maç sonuçları ve ilerleme kalıcı olarak silinecek. Bu işlem geri alınamaz. Emin misiniz?</string>
     <string name="ranking_reset">Sıfırla</string>
     <string name="ranking_cancel">Vazgeç</string>
+    <string name="ranking_hayalet_uyari_title">Bu Listeyi Daha Önce Sıraladın</string>
+    <string name="ranking_hayalet_uyari_text">Bu listeyi bu yöntemle daha önce sıralamışsın. Yeni turnuva başlatırsan eski sıralaman ve %1$d maçlık geçmişi SİLİNİR. Devam edilsin mi?</string>
+    <string name="ranking_hayalet_uyari_devam">Devam Et, Sil</string>
     <string name="ranking_pause">Duraklat</string>
     <string name="ranking_vs">VS</string>
     <string name="criteria_dialog_auto_result">KRİTERLERDEN SONUCU İŞLE</string>
@@ -203,6 +229,8 @@
     <string name="results_archive_name_label">Arşiv İsmi</string>
     <string name="results_archive_name_placeholder">Örn: Yılbaşı Listesi 2024</string>
     <string name="results_save">Kaydet</string>
+    <string name="results_share">Paylaş</string>
+    <string name="results_share_error">Paylaşım kartı oluşturulamadı.</string>
 
     <!-- Active Tournaments -->
     <string name="active_tournaments_title">Devam Eden Turnuvalar</string>

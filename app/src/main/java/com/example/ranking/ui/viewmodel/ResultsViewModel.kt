@@ -31,7 +31,17 @@ class ResultsViewModel(application: Application) : AndroidViewModel(application)
     
     private val _archiveStatus = MutableStateFlow<ArchiveStatus?>(null)
     val archiveStatus: StateFlow<ArchiveStatus?> = _archiveStatus.asStateFlow()
-    
+
+    private val _shareInfo = MutableStateFlow<ShareInfo?>(null)
+    val shareInfo: StateFlow<ShareInfo?> = _shareInfo.asStateFlow()
+
+    /** Paylaşılabilir sonuç kartı için liste adı + öğe/oy sayısı özeti. */
+    data class ShareInfo(
+        val listeAdi: String,
+        val toplamOge: Int,
+        val toplamOy: Int
+    )
+
     sealed class ArchiveStatus {
         object Loading : ArchiveStatus()
         data class Success(val archiveName: String) : ArchiveStatus()
@@ -109,6 +119,24 @@ class ResultsViewModel(application: Application) : AndroidViewModel(application)
         }
     }
     
+    /** Paylaşım kartı için: liste adı + toplam öğe + tamamlanmış maç (oy) sayısı. */
+    fun loadShareInfo(listId: Long, method: String) {
+        viewModelScope.launch {
+            try {
+                val songList = repository.getSongListById(listId)
+                val songs = repository.getSongsByListIdSync(listId)
+                val matches = repository.getMatchesByListAndMethodSync(listId, method)
+                _shareInfo.value = ShareInfo(
+                    listeAdi = songList?.name ?: "",
+                    toplamOge = songs.size,
+                    toplamOy = matches.count { it.isCompleted }
+                )
+            } catch (e: Exception) {
+                _shareInfo.value = null
+            }
+        }
+    }
+
     fun loadLeagueTable(listId: Long) {
         viewModelScope.launch {
             try {

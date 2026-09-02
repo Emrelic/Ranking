@@ -192,6 +192,37 @@ fun RankingScreen(
         )
     }
 
+    // 🔴 HAYALET TURNUVA UYARISI — bu liste+yöntemde daha önce tamamlanmış
+    // veri varsa, yeni turnuva onu koşulsuz siler (bkz. RankingViewModel
+    // initializeRanking yorumu). Kullanıcı silmeden ÖNCE haberdar edilir.
+    uiState.hayaletTurnuvaUyarisi?.let { uyari ->
+        AlertDialog(
+            onDismissRequest = { /* dışa tıklayarak kapatılamaz — açık karar gerekir */ },
+            title = { Text(stringResource(R.string.ranking_hayalet_uyari_title)) },
+            text = {
+                Text(
+                    stringResource(R.string.ranking_hayalet_uyari_text, uyari.tamamlananMacSayisi)
+                )
+            },
+            confirmButton = {
+                TextButton(
+                    onClick = { viewModel.hayaletUyarisiOnayla() },
+                    colors = ButtonDefaults.textButtonColors(contentColor = MaterialTheme.colorScheme.error)
+                ) {
+                    Text(stringResource(R.string.ranking_hayalet_uyari_devam))
+                }
+            },
+            dismissButton = {
+                TextButton(onClick = {
+                    viewModel.hayaletUyarisiVazgec()
+                    onNavigateBack()
+                }) {
+                    Text(stringResource(R.string.ranking_cancel))
+                }
+            }
+        )
+    }
+
     Box(modifier = Modifier.fillMaxSize()) {
         // Ana içerik - Dialog açıkken gizle
         if (!kriterDialoguGorunur) {

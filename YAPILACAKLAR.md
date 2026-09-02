@@ -39,6 +39,60 @@ Kullanım rehberi (kod değişene dek): n≤200 her motor sorunsuz; n>200'de
   yazılamıyor (eksik puan; ölçüldü 01cdb13, 13.0 doğru kalış). Kalıcı çözüm
   bye'ı maç kaydı/oturum verisi olarak tutmak (şema değişikliği ister)
 
+### 🔴 HAYALET TURNUVA: aynı liste+yöntemle yeni turnuva eskisini SİLİYOR (doğrulandı 2026-09-03)
+İşçi 104.4 keşfetti, koordinatör kodda birebir doğruladı. Kök neden mimari:
+**`tournaments` tablosu turnuva kimliğiyle, veri ise liste+yöntem ikilisiyle
+anahtarlanıyor.** Kanıt satırları:
+- `MatchDao.kt:42` → `DELETE FROM matches WHERE listId=:listId AND rankingMethod=:method`
+- `RankingResultDao.kt:26` → `DELETE FROM ranking_results WHERE listId=:listId AND rankingMethod=:method`
+- `RankingViewModel.kt:178` → `forceNew` (yeni turnuva) dalında `repository.clearMatches(listId, method)`
+  **tournamentId'ye BAKMADAN** çağrılıyor.
+
+Sonuç: kullanıcı bir listeyi İkili Karşılaştırma ile sıralayıp bitirir, sonra
+AYNI listeyi AYNI yöntemle yeniden sıralamaya başlarsa, eski turnuvanın tüm
+maçları ve sonucu sessizce silinir. `tournaments` satırı `isCompleted=true`
+olarak DURUR ama arkasında veri kalmaz — istatistikte ve karşılaştırmada
+"hayalet" olarak görünür. **Kullanıcı uyarılmıyor.**
+
+Etkilenenler:
+- Sıralama Karşılaştırma ekranı: bu yüzden aynı liste+yöntem için aynı anda
+  en fazla 1 "canlı" turnuva olabiliyor; V1 bunu maç sayısı > 0 filtresiyle
+  aşıyor (geçici çözüm, kök neden duruyor).
+- DIRECT_SCORING: hiç `matches` satırı üretmediği için bir sonucun hâlâ ONA mı
+  ait olduğu HİÇ ayırt edilemiyor → karşılaştırmaya alınamadı.
+- İstatistik: "en uzun turnuva"/"son tamamlananlar" sorgularında hayalet
+  turnuvalar 0 maçla görünür.
+
+Kalıcı çözüm (şema değişikliği, kullanıcı kararı): `matches` ve
+`ranking_results` silme/okuma yollarını `tournamentId` ile anahtarlamak.
+Ara önlem (ucuz): yeni turnuva başlatırken aynı liste+yöntemde TAMAMLANMIŞ
+turnuva varsa kullanıcıyı uyarmak ("eski sıralaman silinecek, devam?").
+
+### 🔵 2026-09-03 gecesi eklenen dört ekranın BİLİNEN AÇIKLARI
+Dört yeni ekran bağlandı (Quiz, İstatistiklerim, Sonuç Kartı paylaşımı, Çok
+Hakemli/Sıralama Karşılaştırma). Hepsi JVM'de yeşil ama şu açıklar ÖLÇÜLDÜ ve
+bilinçli olarak açık bırakıldı:
+
+- **İstatistik: eski turnuvalar eksik görünebilir.** `matches.tournamentId`
+  alanı sonradan eklendi; o alan boşken oluşmuş ESKİ turnuvaların maçları
+  "en uzun turnuva" ve "son tamamlanan turnuvalar" sorgularındaki JOIN'e
+  takılmaz → maç sayısı 0 görünür ya da turnuva hiç listelenmez. Geriye dönük
+  veri onarımı (backfill migration) yapılmadı. Kullanıcı "eski turnuvam
+  istatistikte yok" derse kaynağı burasıdır.
+- **Sonuç kartı CİHAZDA DENENMEDİ.** Derleme yeşil ama chooser'ın gerçekten
+  açılması, PNG'nin WhatsApp/Instagram'a iliştirilmesi ve kartın görsel
+  taşma/kontrast durumu yalnız gerçek cihazda görülebilir.
+- **Quiz sayısal ayrıştırma bilinçli olarak "notasyonla tutarlı".**
+  `sayisalDegerCikar` gerçek büyüklüğü değil, sütundaki yazımla tutarlı bir
+  sayı üretir ("8.849 m" → 8.849). Aynı sütundaki tüm değerler aynı yazımla
+  girildiği için kıyas bozulmaz; ama bir sütun KARIŞIK yazımla doldurulursa
+  (kimi satır "1.200", kimi "1200") sıralama yanlışlanır. Yeni liste eklerken
+  sütun içi yazım tutarlılığı korunmalı.
+- **İlk N hedefli mod motorda var, UI'da YOK.** `EmreSiralamaSistemi`
+  hedefN ile %35-62 daha az oyla ilk N'i çıkarabiliyor (ölçüm: commit a68cf88)
+  ama kullanıcı "bana yalnız ilk 10 lazım" diyemiyor; turnuva sihirbazına
+  hedef N seçimi eklenmeli.
+
 ## 🆕 BUGÜN DOĞAN İŞLER VE DURUMLARI (2026-09-01 — iki yeni motor bağlandı)
 
 2026-09-01'de iki sistem daha kullanıcı seçimine açıldı: **HIBRIT** (Hibrit

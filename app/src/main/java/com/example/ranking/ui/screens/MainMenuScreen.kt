@@ -31,6 +31,9 @@ fun MainMenuScreen(
     onNavigateToYouTubeAnalysis: () -> Unit = {},
     onNavigateToHazirListeler: () -> Unit = {},
     onNavigateToSistemRehberi: () -> Unit = {},
+    onNavigateToQuiz: () -> Unit = {},
+    onNavigateToIstatistik: () -> Unit = {},
+    onNavigateToKarsilastirma: () -> Unit = {},
     viewModel: MainMenuViewModel = viewModel()
 ) {
     val activeTournamentsCount by viewModel.activeTournamentsCount.collectAsState()
@@ -175,10 +178,50 @@ fun MainMenuScreen(
                     backgroundColor = MaterialTheme.colorScheme.secondaryContainer
                 )
 
-                Spacer(modifier = Modifier.weight(1f))
+                // QUIZ MODU: sayısal sütunlu hazır listelerden nesnel bilgi
+                // yarışması ("Hangisi daha yüksek: Everest mi K2 mi?").
+                MenuCard(
+                    title = stringResource(R.string.main_menu_quiz),
+                    description = stringResource(R.string.main_menu_quiz_desc),
+                    icon = Icons.Default.PlayArrow,
+                    onClick = onNavigateToQuiz,
+                    modifier = Modifier.weight(1f),
+                    backgroundColor = MaterialTheme.colorScheme.tertiaryContainer
+                )
+            }
+
+            // İSTATİSTİKLERİM: kullanıcının bugüne kadarki turnuva emeğinin
+            // özeti — mevcut Room verisinden okunur, yeni tablo yok.
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(16.dp),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                MenuCard(
+                    title = stringResource(R.string.main_menu_istatistik),
+                    description = stringResource(R.string.main_menu_istatistik_desc),
+                    icon = Icons.Default.ThumbUp,
+                    onClick = onNavigateToIstatistik,
+                    modifier = Modifier.weight(1f)
+                )
+            }
+
+            // ÇOK HAKEMLİ TURNUVA: aynı listenin birden çok tamamlanmış
+            // turnuvasını Borda sayımıyla birleştirir + ayrışma haritası.
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(16.dp),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                MenuCard(
+                    title = stringResource(R.string.main_menu_karsilastirma),
+                    description = stringResource(R.string.main_menu_karsilastirma_desc),
+                    icon = Icons.Default.Person,
+                    onClick = onNavigateToKarsilastirma,
+                    modifier = Modifier.weight(1f),
+                    backgroundColor = MaterialTheme.colorScheme.secondaryContainer
+                )
             }
         }
-        
+
         Spacer(modifier = Modifier.height(24.dp))
 
         // Footer info

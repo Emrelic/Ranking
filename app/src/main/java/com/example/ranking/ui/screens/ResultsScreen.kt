@@ -1,22 +1,26 @@
 package com.example.ranking.ui.screens
 
+import android.widget.Toast
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.filled.Share
 import androidx.compose.material.icons.filled.Star
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.ranking.R
 import com.example.ranking.ui.viewmodel.ResultsViewModel
+import com.example.ranking.utils.SonucKartiUretici
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -28,12 +32,18 @@ fun ResultsScreen(
 ) {
     LaunchedEffect(listId, method) {
         viewModel.loadResults(listId, method)
+        viewModel.loadShareInfo(listId, method)
     }
-    
+
     val results by viewModel.results.collectAsState()
     val isLoading by viewModel.isLoading.collectAsState()
     val archiveStatus by viewModel.archiveStatus.collectAsState()
-    
+    val shareInfo by viewModel.shareInfo.collectAsState()
+    val yontemBasligi = com.example.ranking.ui.screens.ranking.methodTitle(method)
+    val context = LocalContext.current
+    val paylasimHatasi = stringResource(R.string.results_share_error)
+    val uygulamaAdi = stringResource(R.string.about_app_name)
+
     Column(
         modifier = Modifier
             .fillMaxSize()
@@ -41,7 +51,7 @@ fun ResultsScreen(
     ) {
         TopAppBar(
             title = {
-                Text(stringResource(R.string.results_title, com.example.ranking.ui.screens.ranking.methodTitle(method)))
+                Text(stringResource(R.string.results_title, yontemBasligi))
             },
             navigationIcon = {
                 IconButton(onClick = onNavigateBack) {
@@ -49,13 +59,43 @@ fun ResultsScreen(
                 }
             },
             actions = {
+                if (results.isNotEmpty()) {
+                    IconButton(
+                        onClick = {
+                            try {
+                                val satirlar = results.mapIndexed { index, resultWithSong ->
+                                    val song = resultWithSong.second
+                                    SonucKartiUretici.SonucSatiri(
+                                        sira = index + 1,
+                                        ad = song.name,
+                                        altBilgi = song.artist.takeIf { it.isNotBlank() }
+                                    )
+                                }
+                                val veri = SonucKartiUretici.SonucKartiVerisi(
+                                    listeAdi = shareInfo?.listeAdi?.takeIf { it.isNotBlank() } ?: yontemBasligi,
+                                    yontemBasligi = yontemBasligi,
+                                    satirlar = satirlar,
+                                    toplamOge = shareInfo?.toplamOge ?: results.size,
+                                    toplamOy = shareInfo?.toplamOy ?: 0,
+                                    uygulamaAdi = uygulamaAdi
+                                )
+                                SonucKartiUretici.paylas(context, veri)
+                            } catch (e: Exception) {
+                                Toast.makeText(context, paylasimHatasi, Toast.LENGTH_SHORT).show()
+                            }
+                        }
+                    ) {
+                        Icon(Icons.Default.Share, contentDescription = stringResource(R.string.results_share))
+                    }
+                }
+
                 var showArchiveDialog by remember { mutableStateOf(false) }
                 TextButton(
                     onClick = { showArchiveDialog = true }
                 ) {
                     Text(stringResource(R.string.results_archive_save))
                 }
-                
+
                 if (showArchiveDialog) {
                     ArchiveDialog(
                         listId = listId,

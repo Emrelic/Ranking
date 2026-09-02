@@ -84,7 +84,21 @@ class RankingViewModel(application: Application) : AndroidViewModel(application)
         // çelişki sıralamanın öznel dayanağının zayıf olduğunu gösterir.
         val celiskiSayisi: Int = 0,
         // Sonuçlar dialogu: tamamlanmış maçlar + hangileri düzenlenebilir
-        val macSonuclari: List<MacSonucSatiri> = emptyList()
+        val macSonuclari: List<MacSonucSatiri> = emptyList(),
+        // 🔴 HAYALET TURNUVA UYARISI (SONNET 104.4, ölçülen açık: aynı liste+
+        // yöntemle yeni turnuva başlatmak eski TAMAMLANMIŞ maç/sonucu
+        // tournamentId'ye bakmadan koşulsuz siliyor — bkz. initializeRanking).
+        // Bu alan dolu olduğu sürece initializeRankingGovde ÇAĞRILMAZ; ekran
+        // kullanıcıdan onay bekler.
+        val hayaletTurnuvaUyarisi: HayaletTurnuvaUyarisi? = null
+    )
+
+    /** "Bu listeyi bu yöntemle daha önce sıralamışsın, silinsin mi?" dialogu için. */
+    data class HayaletTurnuvaUyarisi(
+        val listId: Long,
+        val method: String,
+        val pairingMethodName: String,
+        val tamamlananMacSayisi: Int
     )
 
     /** Sonuçlar dialogunun bir satırı. */
@@ -160,11 +174,75 @@ class RankingViewModel(application: Application) : AndroidViewModel(application)
         )
     }
     
-    fun initializeRanking(listId: Long, method: String, @Suppress("UNUSED_PARAMETER") pairingMethodName: String = "SEQUENTIAL", forceNew: Boolean = true) {
+    fun initializeRanking(listId: Long, method: String, pairingMethodName: String = "SEQUENTIAL", forceNew: Boolean = true) {
         currentListId = listId
         currentMethod = method
 
         viewModelScope.launch {
+            // 🔴 HAYALET TURNUVA UYARISI — yalnız YENİ turnuva yolunda (forceNew).
+            // initializeRankingGovde'nin forceNew dalı bu listeyi/yöntemi
+            // TAMAMLANMIŞ olsun olmasın koşulsuz siliyor (clearMatches/
+            // clearRankingResults listId+method'a göre çalışıyor, tournamentId'ye
+            // bakmıyor — kalıcı çözüm şema değişikliği ister, YAPILACAKLAR.md'de).
+            // Silmeden ÖNCE eski veri var mı bak; varsa DUR, kullanıcıya sor.
+            // Veri YOKSA (ilk kez sıralama) hiçbir ek adım/gecikme sezilmez —
+            // iki ucuz okuma yapılır, hiçbir şey göstermeden aynı akışa düşülür.
+            if (forceNew) {
+                try {
+                    val (tamamlananMac, _) = repository.getMatchProgress(listId, method)
+                    val eskiSonuclar = repository.getRankingResultsSync(listId, method)
+                    if (tamamlananMac > 0 || eskiSonuclar.isNotEmpty()) {
+                        _uiState.value = _uiState.value.copy(
+                            isLoading = false,
+                            hayaletTurnuvaUyarisi = HayaletTurnuvaUyarisi(
+                                listId = listId,
+                                method = method,
+                                pairingMethodName = pairingMethodName,
+                                tamamlananMacSayisi = tamamlananMac
+                            )
+                        )
+                        return@launch
+                    }
+                } catch (e: Exception) {
+                    // Kontrol başarısız olursa SESSİZCE silme yoluna düşülmez —
+                    // hata gösterilir. Riski üstlenmemek, yanlışlıkla silmekten iyi.
+                    _uiState.value = _uiState.value.copy(
+                        isLoading = false,
+                        error = "Eski veri kontrolü başarısız: ${e.message}"
+                    )
+                    return@launch
+                }
+            }
+            initializeRankingGovde(listId, method, pairingMethodName, forceNew)
+        }
+    }
+
+    /** Kullanıcı "Devam Et, Sil" dedi: eski veri silinip turnuva normal akışta başlar. */
+    fun hayaletUyarisiOnayla() {
+        val uyari = _uiState.value.hayaletTurnuvaUyarisi ?: return
+        _uiState.value = _uiState.value.copy(hayaletTurnuvaUyarisi = null)
+        viewModelScope.launch {
+            initializeRankingGovde(uyari.listId, uyari.method, uyari.pairingMethodName, forceNew = true)
+        }
+    }
+
+    /**
+     * Kullanıcı "Vazgeç" dedi: hiçbir şey silinmez, turnuva BAŞLATILMAZ.
+     * Ekran tarafı bu durumda geri navigasyon yapmalı (bkz. RankingScreen).
+     * Not: NewTournamentViewModel bu ekrana gelmeden ÖNCE zaten bir Tournament
+     * satırı (isCompleted=false) oluşturmuş olabilir; vazgeçilince o satır
+     * boş/etkin kalır — bilinen küçük yan etki, bkz. HAYALET-UYARI-RAPOR.md.
+     */
+    fun hayaletUyarisiVazgec() {
+        _uiState.value = _uiState.value.copy(hayaletTurnuvaUyarisi = null, isLoading = false)
+    }
+
+    private suspend fun initializeRankingGovde(
+        listId: Long,
+        method: String,
+        @Suppress("UNUSED_PARAMETER") pairingMethodName: String,
+        forceNew: Boolean
+    ) {
             try {
                 // YENİ TURNUVA: Eski session'ları temizle
                 if (forceNew) {
@@ -304,9 +382,8 @@ class RankingViewModel(application: Application) : AndroidViewModel(application)
                     error = "Hata: ${e.message}"
                 )
             }
-        }
     }
-    
+
     private fun initializeDirectScoring() {
         viewModelScope.launch {
             directScores.clear()

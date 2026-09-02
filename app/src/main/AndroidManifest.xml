@@ -72,6 +72,23 @@
                 <action android:name="android.service.notification.NotificationListenerService" />
             </intent-filter>
         </service>
+
+        <!--
+            Sonuç kartı paylaşımı (WhatsApp/Instagram vb.) için: PNG'yi cache'e
+            yazıp bu provider üzerinden content:// URI'siyle paylaşıyoruz.
+            Authority ${applicationId} placeholder'ıyla üretiliyor; Kotlin
+            tarafında da context.packageName kullanılıyor (bkz.
+            SonucKartiUretici.kt) — ikisi runtime'da HER ZAMAN eşleşir.
+        -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
     </application>
 
 </manifest>

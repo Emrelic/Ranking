@@ -41,6 +41,16 @@ rm -rf .gradle-kilit
   kilit yeni koşumları sıralıyor ama eski daemon'lar ortak app/build'e
   yazmaya devam ediyordu (6a ölçtü: kilit altındayken bile 81'in xml'i
   test-results'a düştü). Temizlikten sonra bu sorun kapanmış olmalı.
+- TEK SEFERLİK MADDE KAPANDI (2026-09-03, koordinatör ranking-3a): zombi
+  daemon temizliği kilit altında koşturuldu ve `./gradlew --stop` **"No Gradle
+  daemons are running"** dedi — yani temizlenecek zombi YOKTU. 6a'nın ve
+  104.4'ün gördüğü "kilit altındayken bile başkasının XML'i test-results'a
+  düşüyor" olayının kaynağı çalışan bir daemon DEĞİLMİŞ: eski koşumlardan
+  kalan XML dosyaları klasörde duruyordu ve yeni koşum onları silmediği için
+  okuyan "benim testim koştu" sanıyordu. Doğru refleks --stop değil:
+  **kritik doğrulamadan önce `rm -rf app/build/test-results app/build/reports/tests`,
+  sonra sonucu stdout'tan değil XML'in kendisinden ve ZAMAN DAMGASINDAN oku**
+  (104.4 böyle yaptı, doğru sonucu böyle aldı).
 - OneDrive/build sorunu için kalıcı öneri YAPILACAKLAR'a yazıldı
   (build dizinini senkron dışına almak — kullanıcı kararı).
 
