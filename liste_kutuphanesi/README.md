@@ -12,6 +12,28 @@ Bu klasör, Ranking uygulaması için hazırlanmış **eğitici CSV liste kütü
 - Kodlama: UTF-8, ayraç: virgül, satır sonu: LF
 - Değerler yaygın kabul gören yaklaşık değerlerdir; eğitim amaçlıdır.
 
+### 🔴 MÖ tarihleri — sıralanabilir sütunlarda NEGATİF SAYI
+
+**Sıralanabilir tek değerli tarih sütununda** (Yıl, Kuruluş Yılı, Doğum Yılı,
+Kanıt Yılı, Yapım Yılı, Bağımsızlık Yılı…) MÖ tarihleri **negatif sayı** ile
+yazılır: `MÖ 340` DEĞİL, **`-340`**.
+
+Sebep ölçüldü (`oturumlar/SAYISAL-SUTUN-SIRALAMA-RAPOR.md`): `CsvReader` her
+hücreyi metin olarak saklar. Sütun metin olarak sıralanırsa `'-'` karakteri
+rakamlardan küçük olduğu için MÖ tarihleri sayısal sıranın **tam tersine**
+dizilir; `MÖ 250` gibi metin değerler ise sayıya hiç çevrilemeyip sıralamanın
+sonuna düşer (kronolojik olarak başa gitmeleri gerekirken).
+
+**İstisna — aralık ve serbest metin sütunları:** `Yaşadığı Yıllar`
+(`1777-1855`), `Dönem` (`MÖ 3000-MÖ 30`), `Doğuş Dönemi` (`MÖ 1. binyıl`) gibi
+sütunlar okuma içindir, sıralama için değildir; bunlarda serbest metin
+kullanılabilir ve `MÖ` yazılabilir.
+
+**Kesinliği olmayan değer uydurulmaz:** `MÖ 447-432` (aralık),
+`MÖ 1264 civarı`, `MÖ 900 ve öncesi` gibi hücreler tek bir sayıya
+indirgenemez — oldukları gibi bırakılır. Bekçi testi bunları bilinen istisna
+olarak tanır (`SayisalSutunSiralamaTest`).
+
 ## Dosyalar
 
 | # | Dosya | Satır | Sütunlar |
@@ -72,6 +94,7 @@ Bu klasör, Ranking uygulaması için hazırlanmış **eğitici CSV liste kütü
 | 54 | 54_dunya_dinleri.csv | 32 | No, Doğduğu Bölge, Doğuş Dönemi, **Din veya İnanç Sistemi**, Kurucusu ya da Öncüsü, Kutsal Metni, Tahmini İnanan Sayısı, İbadet Yeri, Rakam Kaynağı |
 | 55 | 55_ekonomi_kuramcilari.csv | 36 | No, Ülkesi, Yaşadığı Dönem, **İktisatçı**, Ekolü, Temel Eseri, Anahtar Katkısı, Nobel Yılı |
 | 56 | 56_unlu_psikoloji_deneyleri.csv | 34 | No, Araştırmacısı, Yılı, **Deney**, Yürütüldüğü Kurum, Temel Bulgusu, Etik Tartışma, Alanı |
+| 57 | 57_en_iyi_klasik_muzik_eserleri.csv | 200 | No, Besteci, Dönem, **Eser**, Yıl, Tür, Süre, Ünlü Kayıt/Orkestra, YouTube |
 | 65 | 65_olimpik_spor_dallari.csv | 55 | No, Tür, Olimpiyata Giriş Yılı, **Spor Dalı**, Kategori, Katılım Biçimi, Kazanan Nasıl Belirlenir, Yarışma Ortamı |
 | 66 | 66_efsane_sporcular.csv | 55 | No, Branş, Zirve Dönemi, **Sporcu**, Ülke, Öne Çıkan Başarısı, Başlıca Ünvan Sayısı, Stil veya Mevki |
 | 67 | 67_bilgisayar_oyunlari.csv | 61 | No, Tür, Çıkış Yılı, **Oyun**, Geliştirici, İlk Platform, Geliştirici Ülkesi, Öne Çıkan Özelliği |
@@ -81,7 +104,7 @@ Bu klasör, Ranking uygulaması için hazırlanmış **eğitici CSV liste kütü
 | 71 | 71_icatlar_ve_mucitleri.csv | 58 | No, Alan, Yıl, **İcat**, Mucit, Ülke, Kullanım Alanı, Etkisi |
 | 72 | 72_uzay_gorevleri.csv | 58 | No, Ajans, Fırlatma Yılı, **Görev**, Ülke, Görev Tipi, Hedef, Öne Çıkan Başarısı |
 
-Toplam **64 liste**, **3676 öğe** — bunların **946 tanesi görselli** (🖼 işaretli listeler).
+Toplam **65 liste**, **3876 öğe** — bunların **946 tanesi görselli** (🖼 işaretli listeler).
 
 ## Senkron Kuralı ve Bekçi Testi
 

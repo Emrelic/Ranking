@@ -113,6 +113,7 @@ fun NewTournamentScreen(
                 "EMRE_CORRECT" -> "geliştirilmiş isviçre"
                 "HIBRIT" -> "hibrit isviçre"
                 "EMRE_SIRALAMA" -> "emre sıralama"
+                "DOUBLE_ELIMINATION" -> "çift eleme"
                 "MERGE_SORT" -> "ikili karşılaştırma"
                 "DIRECT_SCORING" -> "direkt puanlama"
                 "ELIMINATION" -> "eleme"
@@ -419,14 +420,12 @@ private fun SystemTypeSelectionStep(
     selectedSystemType: String,
     onSystemTypeSelected: (String) -> Unit
 ) {
-    // Yarım/kırık sistemler tamamlanana kadar listeden çıkarıldı
-    // (yarım özellik kırık deneyim yaratıyordu):
-    // - SINGLE_ELIMINATION, DOUBLE_ELIMINATION: algoritma tamamlanmadı
-    // - ELIMINATION, FULL_ELIMINATION: puanlama ekranı stub; grup dağılımı
-    //   artık deterministik (sortedBy id) AMA grup yapılandırması 93 tek-üs
-    //   kadronun 29'unda bracket kuramıyor (ölçüldü 2026-09-01, ELEME-DENETIM
-    //   raporu: eliminationsPerGroup=2 koşulsuz). Yol: EliminationSystem.kt
-    //   motoru bağlanınca bu ikisi emekliye ayrılıp yeniden açılacak
+    // ELEME ÜÇLÜSÜ 2026-09-02'de GERİ AÇILDI: eski RankingEngine yolu (grup
+    // yapılandırması 93 kadronun 29'unda bracket kuramıyordu — ELEME-DENETIM
+    // raporu, eliminationsPerGroup koşulsuz 2 yazıyordu) emekliye ayrılıp
+    // koddan silindi. Üçü de replay tabanlı EliminationSystem'den besleniyor:
+    // tek eleme, çift eleme (alt kol + bracket reset), gruplu eleme (yılan
+    // dağıtım + çapraz bracket).
     //
     // SWISS 2026-08-28'de GERİ AÇILDI (yeni SwissSystem motoru) — ama 1. tur
     // 2026-09-02'ye dek ESKİ yoldan geliyordu ve tek sayıda bir öğe sessizce
@@ -442,6 +441,9 @@ private fun SystemTypeSelectionStep(
         "EMRE_CORRECT",
         "SWISS",
         "LEAGUE",
+        "ELIMINATION",
+        "DOUBLE_ELIMINATION",
+        "FULL_ELIMINATION",
         "DIRECT_SCORING"
     )
 
@@ -499,6 +501,7 @@ private fun SystemTypeCard(
             "SWISS" -> R.string.new_tournament_system_swiss_title
             "LEAGUE" -> R.string.new_tournament_system_league_title
             "DIRECT_SCORING" -> R.string.new_tournament_system_direct_scoring_title
+            "DOUBLE_ELIMINATION" -> R.string.new_tournament_system_double_elimination_title
             "ELIMINATION" -> R.string.new_tournament_system_elimination_title
             else -> R.string.new_tournament_system_full_elimination_title
         }
@@ -512,6 +515,7 @@ private fun SystemTypeCard(
             "SWISS" -> R.string.new_tournament_system_swiss
             "LEAGUE" -> R.string.new_tournament_system_league
             "DIRECT_SCORING" -> R.string.new_tournament_system_direct_scoring
+            "DOUBLE_ELIMINATION" -> R.string.new_tournament_system_double_elimination
             "ELIMINATION" -> R.string.new_tournament_system_elimination
             else -> R.string.new_tournament_system_full_elimination
         }
@@ -525,6 +529,7 @@ private fun SystemTypeCard(
             "SWISS" -> R.string.new_tournament_system_swiss_detail
             "LEAGUE" -> R.string.new_tournament_system_league_detail
             "DIRECT_SCORING" -> R.string.new_tournament_system_direct_scoring_detail
+            "DOUBLE_ELIMINATION" -> R.string.new_tournament_system_double_elimination_detail
             "ELIMINATION" -> R.string.new_tournament_system_elimination_detail
             else -> R.string.new_tournament_system_full_elimination_detail
         }

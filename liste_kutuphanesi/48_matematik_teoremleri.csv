@@ -1,8 +1,8 @@
 No,Alan,Kanıt Yılı,Teorem,Kanıtlayan,Ne Söyler,Kanıt Zorluğu,Önemi
-1,Geometri,MÖ 500,Pisagor Teoremi,Pythagoras,Dik üçgende a²+b²=c²,Kolay,Geometrinin temel taşı
-2,Sayı teorisi,MÖ 300,Asalların Sonsuzluğu,Öklid,Sonsuz sayıda asal vardır,Kolay,Sayı teorisinin ilk büyük sonucu
-3,Sayı teorisi,MÖ 300,Aritmetiğin Temel Teoremi,Öklid,Her sayı tek biçimde asallara ayrılır,Orta,Sayıların yapı taşı
-4,Geometri,MÖ 300,Thales Teoremi,Thales,Çap gören çevre açısı diktir,Kolay,İlk kanıtlanmış teorem
+1,Geometri,-500,Pisagor Teoremi,Pythagoras,Dik üçgende a²+b²=c²,Kolay,Geometrinin temel taşı
+2,Sayı teorisi,-300,Asalların Sonsuzluğu,Öklid,Sonsuz sayıda asal vardır,Kolay,Sayı teorisinin ilk büyük sonucu
+3,Sayı teorisi,-300,Aritmetiğin Temel Teoremi,Öklid,Her sayı tek biçimde asallara ayrılır,Orta,Sayıların yapı taşı
+4,Geometri,-300,Thales Teoremi,Thales,Çap gören çevre açısı diktir,Kolay,İlk kanıtlanmış teorem
 5,Sayı teorisi,1640,Fermat'nın Küçük Teoremi,Pierre de Fermat,a^p ≡ a (mod p),Orta,Modern şifrelemenin temeli
 6,Analiz,1668,Kalkülüsün Temel Teoremi,Newton ve Leibniz,Türev ve integral birbirinin tersidir,Orta,Analizin birleştirici sonucu
 7,Cebir,1799,Cebirin Temel Teoremi,Carl Friedrich Gauss,Her polinomun karmaşık kökü vardır,Zor,Karmaşık sayıların gerekliliği

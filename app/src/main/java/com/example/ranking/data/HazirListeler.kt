@@ -102,6 +102,7 @@ object HazirListeler {
                 HazirListe("32_sebnem_ferah_sozleriyle.csv", "Şebnem Ferah — Sözleriyle", 80, false, "Şarkı sözleri okunabilir 80 şarkı"),
                 HazirListe("38_klasik_besteciler.csv", "Klasik Besteciler", 52, true, "Dönem, ülke ve ünlü eserleriyle besteciler"),
                 HazirListe("36_nobel_edebiyat_odulleri.csv", "Nobel Edebiyat Ödülleri", 51, true, "1975-2025 arası Nobel Edebiyat ödüllü yazarlar"),
+                HazirListe("57_en_iyi_klasik_muzik_eserleri.csv", "En İyi 200 Klasik Müzik Eseri", 200, false, "YouTube bağlantılı 200 klasik müzik başyapıtı"),
                 HazirListe("68_tv_dizileri.csv", "TV Dizileri", 64, false, "Ülke, yıl ve kanallarıyla dünya ve Türkiye dizileri"),
                 HazirListe("69_animasyon_filmleri.csv", "Animasyon Filmleri", 68, false, "Stüdyo, yönetmen ve tekniğiyle animasyon sineması")
             )

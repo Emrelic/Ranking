@@ -1,8 +1,8 @@
 No,Yıl,Taraflar,Savaş,Kazanan,Yer,Süre,Sonuç/Önemi,Savaş Türü,Komutanlar
-1,MÖ 1274,Mısır - Hitit,Kadeş Savaşı,Berabere,Kadeş - Suriye,1 gün,Tarihin ilk yazılı antlaşması imzalandı,Meydan savaşı,II. Ramses ve Muvattali
-2,MÖ 490,Atina - Pers,Maraton Savaşı,Atina,Maraton - Yunanistan,1 gün,Pers ilerleyişi Avrupa'da durduruldu,Meydan savaşı,Miltiades ve Datis
-3,MÖ 331,Makedonya - Pers,Gaugamela Savaşı,Makedonya,Gaugamela - Irak,1 gün,Pers İmparatorluğu yıkıldı,Meydan savaşı,Büyük İskender ve III. Darius
-4,MÖ 216,Kartaca - Roma,Kannae Savaşı,Kartaca,Kannae - İtalya,1 gün,Sarma taktiğinin klasik örneği oldu,Meydan savaşı,Hannibal ve Varro
+1,-1274,Mısır - Hitit,Kadeş Savaşı,Berabere,Kadeş - Suriye,1 gün,Tarihin ilk yazılı antlaşması imzalandı,Meydan savaşı,II. Ramses ve Muvattali
+2,-490,Atina - Pers,Maraton Savaşı,Atina,Maraton - Yunanistan,1 gün,Pers ilerleyişi Avrupa'da durduruldu,Meydan savaşı,Miltiades ve Datis
+3,-331,Makedonya - Pers,Gaugamela Savaşı,Makedonya,Gaugamela - Irak,1 gün,Pers İmparatorluğu yıkıldı,Meydan savaşı,Büyük İskender ve III. Darius
+4,-216,Kartaca - Roma,Kannae Savaşı,Kartaca,Kannae - İtalya,1 gün,Sarma taktiğinin klasik örneği oldu,Meydan savaşı,Hannibal ve Varro
 5,1040,Selçuklu - Gazneli,Dandanakan Savaşı,Büyük Selçuklu,Dandanakan - Türkmenistan,1 gün,Büyük Selçuklu Devleti kuruldu,Meydan savaşı,Tuğrul Bey ve Sultan Mesud
 6,1071,Selçuklu - Bizans,Malazgirt Savaşı,Büyük Selçuklu,Malazgirt - Muş,1 gün,Anadolu'nun kapıları Türklere açıldı,Meydan savaşı,Alparslan ve Romen Diyojen
 7,1176,Selçuklu - Bizans,Miryokefalon Savaşı,Anadolu Selçuklu,Denizli yöresi,1 gün,Anadolu'nun Türk yurdu olduğu kesinleşti,Pusu-meydan savaşı,II. Kılıç Arslan ve Manuel Komnenos
@@ -37,11 +37,11 @@ No,Yıl,Taraflar,Savaş,Kazanan,Yer,Süre,Sonuç/Önemi,Savaş Türü,Komutanlar
 36,1048,Selçuklu - Bizans,Pasinler Savaşı,Büyük Selçuklu,Pasinler - Erzurum,1 gün,Selçuklu ile Bizans ilk büyük karşılaşması yaşandı,Meydan savaşı,İbrahim Yinal ve Liparites
 37,1243,Anadolu Selçuklu - Moğol,Kösedağ Savaşı,Moğol,Kösedağ - Sivas,1 gün,Anadolu Selçuklu Moğol hakimiyetine girdi,Meydan savaşı,II. Gıyaseddin Keyhüsrev ve Baycu Noyan
 38,1914,Osmanlı - Rusya,Sarıkamış Harekatı,Rusya,Sarıkamış - Kars,20 gün,Ağır kış şartlarında büyük kayıp verildi,Kış harekatı,Enver Paşa ve Vorontsov
-39,MÖ 480,Yunan Şehir Devletleri - Pers,Termopylae Savaşı,Pers,Termopylae - Yunanistan,3 gün,300 Spartalının direnişi destanlaştı,Geçit savunması,Leonidas ve I. Serhas
-40,MÖ 480,Yunan Donanması - Pers,Salamis Deniz Savaşı,Yunanlılar,Salamis - Yunanistan,1 gün,Pers deniz gücü kırıldı,Deniz savaşı,Themistokles ve I. Serhas
-41,MÖ 333,Makedonya - Pers,İssos Savaşı,Makedonya,İssos - Hatay,1 gün,İskender Anadolu'yu Perslerden aldı,Meydan savaşı,Büyük İskender ve III. Darius
-42,MÖ 202,Roma - Kartaca,Zama Savaşı,Roma,Zama - Tunus,1 gün,II. Pön Savaşı Roma zaferiyle bitti,Meydan savaşı,Scipio ve Hannibal
-43,MÖ 31,Octavianus - Antonius ve Kleopatra,Actium Deniz Savaşı,Octavianus,Actium - Yunanistan,1 gün,Roma İmparatorluğu'nun önü açıldı,Deniz savaşı,Agrippa ve Marcus Antonius
+39,-480,Yunan Şehir Devletleri - Pers,Termopylae Savaşı,Pers,Termopylae - Yunanistan,3 gün,300 Spartalının direnişi destanlaştı,Geçit savunması,Leonidas ve I. Serhas
+40,-480,Yunan Donanması - Pers,Salamis Deniz Savaşı,Yunanlılar,Salamis - Yunanistan,1 gün,Pers deniz gücü kırıldı,Deniz savaşı,Themistokles ve I. Serhas
+41,-333,Makedonya - Pers,İssos Savaşı,Makedonya,İssos - Hatay,1 gün,İskender Anadolu'yu Perslerden aldı,Meydan savaşı,Büyük İskender ve III. Darius
+42,-202,Roma - Kartaca,Zama Savaşı,Roma,Zama - Tunus,1 gün,II. Pön Savaşı Roma zaferiyle bitti,Meydan savaşı,Scipio ve Hannibal
+43,-31,Octavianus - Antonius ve Kleopatra,Actium Deniz Savaşı,Octavianus,Actium - Yunanistan,1 gün,Roma İmparatorluğu'nun önü açıldı,Deniz savaşı,Agrippa ve Marcus Antonius
 44,1260,Memlükler - Moğollar,Ayn Calut Savaşı,Memlükler,Ayn Calut - Filistin,1 gün,Moğol ilerleyişi ilk kez durduruldu,Meydan savaşı,Kutuz ve Kitbuka
 45,1709,Rusya - İsveç,Poltava Savaşı,Rusya,Poltava - Ukrayna,1 gün,İsveç'in büyük güç dönemi sona erdi,Meydan savaşı,I. Petro ve XII. Karl
 46,1805,Fransa - Rusya ve Avusturya,Austerlitz Savaşı,Fransa,Austerlitz - Çekya,1 gün,Napolyon'un en büyük zaferi kazanıldı,Meydan savaşı,Napolyon ve I. Aleksandr

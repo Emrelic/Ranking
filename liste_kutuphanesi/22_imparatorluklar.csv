@@ -2,25 +2,25 @@ No,Kuruluş Yılı,Süre (yıl),İmparatorluk,Yıkılış Yılı,Başkent,En Gen
 1,1299,623,Osmanlı İmparatorluğu,1922,İstanbul,5.2,Osman Gazi,Avrupa - Asya - Afrika,Osmanlı Hanedanı,İslam (Sünni),Kanuni Sultan Süleyman
 2,1037,157,Büyük Selçuklu Devleti,1194,İsfahan,3.9,Tuğrul Bey,Orta Doğu - Orta Asya,Selçuklu Hanedanı,İslam (Sünni),Melikşah
 3,1077,231,Anadolu Selçuklu Devleti,1308,Konya,0.8,Süleyman Şah,Anadolu,Selçuklu Hanedanı,İslam (Sünni),I. Alaeddin Keykubad
-4,MÖ 27,503,Roma İmparatorluğu,476,Roma,5.0,Augustus,Avrupa - Akdeniz,Çeşitli hanedanlar,Çok tanrılı sonra Hristiyan,Augustus
+4,-27,503,Roma İmparatorluğu,476,Roma,5.0,Augustus,Avrupa - Akdeniz,Çeşitli hanedanlar,Çok tanrılı sonra Hristiyan,Augustus
 5,395,1058,Bizans İmparatorluğu,1453,Konstantinopolis,2.7,I. Theodosius,Anadolu - Balkanlar,Çeşitli hanedanlar,Ortodoks Hristiyan,I. Justinianos
-6,MÖ 550,220,Pers İmparatorluğu (Ahameniş),MÖ 330,Persepolis,5.5,Büyük Kiros,Orta Doğu - İran,Ahameniş Hanedanı,Zerdüştlük,I. Darius
-7,MÖ 336,13,Makedon İmparatorluğu,MÖ 323,Babil,5.2,Büyük İskender,Balkanlar - Asya,Argead Hanedanı,Çok tanrılı (Yunan),Büyük İskender
+6,-550,220,Pers İmparatorluğu (Ahameniş),-330,Persepolis,5.5,Büyük Kiros,Orta Doğu - İran,Ahameniş Hanedanı,Zerdüştlük,I. Darius
+7,-336,13,Makedon İmparatorluğu,-323,Babil,5.2,Büyük İskender,Balkanlar - Asya,Argead Hanedanı,Çok tanrılı (Yunan),Büyük İskender
 8,1206,162,Moğol İmparatorluğu,1368,Karakurum,24.0,Cengiz Han,Asya - Avrupa,Cengiz Hanedanı,Gök Tanrı inancı,Cengiz Han
 9,1370,137,Timur İmparatorluğu,1507,Semerkant,4.4,Timur,Orta Asya - İran,Timurlu Hanedanı,İslam (Sünni),Timur
 10,661,89,Emevi Devleti,750,Şam,11.1,Muaviye,Orta Doğu - Kuzey Afrika,Emevi Hanedanı,İslam (Sünni),Abdülmelik bin Mervan
 11,750,508,Abbasi Devleti,1258,Bağdat,11.1,Ebul Abbas,Orta Doğu,Abbasi Hanedanı,İslam (Sünni),Harun Reşid
 12,552,192,Göktürk Kağanlığı,744,Ötüken,6.0,Bumin Kağan,Orta Asya,Aşina Hanedanı,Gök Tanrı inancı,Bilge Kağan
-13,MÖ 220,436,Asya Hun İmparatorluğu,216,Ötüken,9.0,Teoman,Orta Asya,Hun Hanedanı,Gök Tanrı inancı,Mete Han
+13,-220,436,Asya Hun İmparatorluğu,216,Ötüken,9.0,Teoman,Orta Asya,Hun Hanedanı,Gök Tanrı inancı,Mete Han
 14,1583,414,Britanya İmparatorluğu,1997,Londra,35.5,I. Elizabeth,Küresel,Çeşitli hanedanlar,Protestan (Anglikan),Kraliçe Victoria
 15,1492,484,İspanya İmparatorluğu,1976,Madrid,20.0,Katolik Krallar,Küresel,Habsburg ve Bourbon,Katolik Hristiyan,II. Felipe
 16,1721,196,Rus İmparatorluğu,1917,Sankt Petersburg,22.8,I. Petro,Avrasya,Romanov Hanedanı,Ortodoks Hristiyan,Büyük Petro
 17,1867,51,Avusturya-Macaristan İmparatorluğu,1918,Viyana,0.7,I. Franz Joseph,Orta Avrupa,Habsburg-Lorraine,Katolik Hristiyan,I. Franz Joseph
-18,MÖ 206,426,Han Hanedanı,220,Chang-an,6.5,Liu Bang,Doğu Asya,Liu Hanedanı,Konfüçyüsçülük ve Taoizm,Han Wudi
-19,MÖ 322,137,Maurya İmparatorluğu,MÖ 185,Pataliputra,5.0,Çandragupta Maurya,Hindistan,Maurya Hanedanı,Budizm ve Hinduizm,Asoka
+18,-206,426,Han Hanedanı,220,Chang-an,6.5,Liu Bang,Doğu Asya,Liu Hanedanı,Konfüçyüsçülük ve Taoizm,Han Wudi
+19,-322,137,Maurya İmparatorluğu,-185,Pataliputra,5.0,Çandragupta Maurya,Hindistan,Maurya Hanedanı,Budizm ve Hinduizm,Asoka
 20,1428,93,Aztek İmparatorluğu,1521,Tenochtitlan,0.2,I. Itzcoatl,Orta Amerika,Aztek yönetimi,Çok tanrılı,II. Montezuma
 21,1438,95,İnka İmparatorluğu,1533,Cusco,2.0,Pachacuti,Güney Amerika,İnka Hanedanı,Güneş kültü,Pachacuti
-22,MÖ 1550,473,Mısır İmparatorluğu (Yeni Krallık),MÖ 1077,Teb,1.0,I. Ahmose,Kuzey Afrika,18.-20. Hanedan,Çok tanrılı,II. Ramses
+22,-1550,473,Mısır İmparatorluğu (Yeni Krallık),-1077,Teb,1.0,I. Ahmose,Kuzey Afrika,18.-20. Hanedan,Çok tanrılı,II. Ramses
 23,1415,584,Portekiz İmparatorluğu,1999,Lizbon,5.5,I. Joao,Küresel,Aviz Hanedanı,Katolik Hristiyan,I. Manuel
 24,1534,446,Fransız Sömürge İmparatorluğu,1980,Paris,13.5,I. Francois,Küresel,Cumhuriyet ve krallık,Katolik Hristiyan,XIV. Louis
 25,962,844,Kutsal Roma Cermen İmparatorluğu,1806,Viyana,1.0,I. Otto,Orta Avrupa,Habsburg Hanedanı,Katolik Hristiyan,V. Karl
@@ -35,16 +35,16 @@ No,Kuruluş Yılı,Süre (yıl),İmparatorluk,Yıkılış Yılı,Başkent,En Gen
 34,744,96,Uygur Kağanlığı,840,Ordu Balık,3.1,Kutluk Bilge Kül Kağan,Orta Asya,Uygur Hanedanı,Maniheizm,Bögü Kağan
 35,618,289,Tang Hanedanı,907,Chang-an,5.4,Li Yuan,Doğu Asya,Tang Hanedanı,Budizm ve Taoizm,Tang Taizong
 36,1636,276,Qing Hanedanı,1912,Pekin,14.7,Huang Taiji,Doğu Asya,Qing Hanedanı,Budizm ve Konfüçyüsçülük,Kangxi
-37,MÖ 814,668,Kartaca İmparatorluğu,MÖ 146,Kartaca,0.5,Kraliçe Dido,Kuzey Afrika - Akdeniz,Fenike yönetimi,Çok tanrılı (Fenike),Hannibal
-38,MÖ 247,471,Part İmparatorluğu,224,Ktesifon,2.8,I. Arsakes,İran - Mezopotamya,Arsak Hanedanı,Zerdüştlük,II. Mithridates
-39,MÖ 2334,180,Akad İmparatorluğu,MÖ 2154,Akad,0.8,Sargon,Mezopotamya,Akad Hanedanı,Çok tanrılı,Büyük Sargon
-40,MÖ 1894,1355,Babil İmparatorluğu,MÖ 539,Babil,0.5,Sumuabum,Mezopotamya,Amurru ve Keldani,Çok tanrılı,Hammurabi
-41,MÖ 911,302,Asur İmparatorluğu,MÖ 609,Ninova,1.4,II. Adad-nirari,Mezopotamya,Asur Hanedanı,Çok tanrılı,Asurbanipal
-42,MÖ 1650,470,Hitit İmparatorluğu,MÖ 1180,Hattuşa,0.5,Labarna,Anadolu,Hitit Hanedanı,Çok tanrılı,II. Muvatalli
-43,MÖ 860,270,Urartu Krallığı,MÖ 590,Tuşpa,0.2,I. Sarduri,Doğu Anadolu,Urartu Hanedanı,Çok tanrılı (Haldi),II. Sarduri
-44,MÖ 1200,500,Frig Krallığı,MÖ 700,Gordion,0.1,Gordias,Anadolu,Frig Hanedanı,Çok tanrılı (Kibele),Kral Midas
-45,MÖ 680,133,Lidya Krallığı,MÖ 547,Sardes,0.1,Gyges,Batı Anadolu,Mermnad Hanedanı,Çok tanrılı,Kral Krezüs
-46,MÖ 30,405,Kuşan İmparatorluğu,375,Purushapura,3.8,Kujula Kadphises,Orta Asya - Hindistan,Kuşan Hanedanı,Budizm,I. Kanişka
+37,-814,668,Kartaca İmparatorluğu,-146,Kartaca,0.5,Kraliçe Dido,Kuzey Afrika - Akdeniz,Fenike yönetimi,Çok tanrılı (Fenike),Hannibal
+38,-247,471,Part İmparatorluğu,224,Ktesifon,2.8,I. Arsakes,İran - Mezopotamya,Arsak Hanedanı,Zerdüştlük,II. Mithridates
+39,-2334,180,Akad İmparatorluğu,-2154,Akad,0.8,Sargon,Mezopotamya,Akad Hanedanı,Çok tanrılı,Büyük Sargon
+40,-1894,1355,Babil İmparatorluğu,-539,Babil,0.5,Sumuabum,Mezopotamya,Amurru ve Keldani,Çok tanrılı,Hammurabi
+41,-911,302,Asur İmparatorluğu,-609,Ninova,1.4,II. Adad-nirari,Mezopotamya,Asur Hanedanı,Çok tanrılı,Asurbanipal
+42,-1650,470,Hitit İmparatorluğu,-1180,Hattuşa,0.5,Labarna,Anadolu,Hitit Hanedanı,Çok tanrılı,II. Muvatalli
+43,-860,270,Urartu Krallığı,-590,Tuşpa,0.2,I. Sarduri,Doğu Anadolu,Urartu Hanedanı,Çok tanrılı (Haldi),II. Sarduri
+44,-1200,500,Frig Krallığı,-700,Gordion,0.1,Gordias,Anadolu,Frig Hanedanı,Çok tanrılı (Kibele),Kral Midas
+45,-680,133,Lidya Krallığı,-547,Sardes,0.1,Gyges,Batı Anadolu,Mermnad Hanedanı,Çok tanrılı,Kral Krezüs
+46,-30,405,Kuşan İmparatorluğu,375,Purushapura,3.8,Kujula Kadphises,Orta Asya - Hindistan,Kuşan Hanedanı,Budizm,I. Kanişka
 47,320,230,Gupta İmparatorluğu,550,Pataliputra,3.5,I. Çandragupta,Hindistan,Gupta Hanedanı,Hinduizm,II. Çandragupta
 48,1501,235,Safevi Devleti,1736,Tebriz - İsfahan,2.9,Şah İsmail,İran,Safevi Hanedanı,İslam (Şii),I. Abbas
 49,1736,60,Afşar Devleti,1796,Meşhed,4.5,Nadir Şah,İran,Afşar Hanedanı,İslam (Şii),Nadir Şah

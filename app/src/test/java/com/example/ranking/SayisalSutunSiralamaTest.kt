@@ -200,25 +200,22 @@ class SayisalSutunSiralamaTest {
      * Burada da ayrışma var ama sebebi farklı: "MÖ 250" gibi metin değerler
      * ve basamak sayısı.
      */
+    /**
+     * SÖZLEŞME BEKÇİSİ (koordinatör kararı 2026-09-02): sıralanabilir tek
+     * değerli tarih sütunlarında "MÖ 250" gibi METİN kullanılmaz, negatif
+     * sayı yazılır (-250). Bu test eskiden metnin VARLIĞINI ölçüyordu; metin
+     * negatife çevrildikten sonra beklenti tersine döndü: artık sayıya
+     * çevrilemeyen değer KALMAMALI.
+     */
     @Test
-    fun metinSiralamasi_MOmetniIcerenSutundaDaAyrisiyor_olculuyor() {
+    fun sozlesme_43teTumBulunusYillariSayisal() {
         val veri = sutun("43_fizik_yasalari.csv", "Bulunuş Yılı")
-            .filter { it.second.isNotBlank() }
-
+            .filter { it.second.isNotBlank() && it.second != "-" }
         val sayiyaCevrilemeyen = veri.filter { it.second.toDoubleOrNull() == null }
-        println("[SAYISAL SÜTUN] 43 — sayıya çevrilemeyen değerler: ${sayiyaCevrilemeyen.map { it.second }.distinct()}")
-
         assertTrue(
-            "43'te 'MÖ 250' gibi sayıya çevrilemeyen en az bir değer olmalı (ölçüm bunun üzerine kurulu)",
-            sayiyaCevrilemeyen.isNotEmpty()
-        )
-        // Bu değerler sayısal sıralamada MAX_VALUE'ya düşer -> en SONA gider,
-        // oysa kronolojik olarak en BAŞA gitmeleri gerekir.
-        val sayisalSirali = veri.sortedBy { it.second.toDoubleOrNull() ?: Double.MAX_VALUE }
-        assertEquals(
-            "BULGU DEĞİŞMİŞ: 'MÖ 250' artık sona düşmüyor — raporu güncelle",
-            sayiyaCevrilemeyen.map { it.first }.toSet(),
-            sayisalSirali.takeLast(sayiyaCevrilemeyen.size).map { it.first }.toSet()
+            "MÖ sözleşmesi ihlali — sayıya çevrilemeyen değer(ler): " +
+                sayiyaCevrilemeyen.map { it.second }.distinct(),
+            sayiyaCevrilemeyen.isEmpty()
         )
     }
 
@@ -249,6 +246,106 @@ class SayisalSutunSiralamaTest {
         println("[SAYISAL SÜTUN] 53 — 'MÖ' metni içeren sütunlar   : $moMetniIcerenSutunlar")
 
         assertTrue("Ölçüm üretilemedi", basliklar.isNotEmpty())
+    }
+
+    // ==========================================================
+    // ④ SÖZLEŞME BEKÇİSİ — MÖ tarihleri negatif sayı olarak yazılır
+    // ==========================================================
+
+    /**
+     * Okuma içindir, sıralama için değildir: bu sütunlarda `MÖ` metni SERBEST.
+     * (README "MÖ tarihleri" bölümündeki istisna listesiyle aynı.)
+     */
+    private val serbestMetinSutunlari = setOf(
+        "Yaşadığı Yıllar", "Yaşadığı Dönem", "Dönem", "Doğuş Dönemi"
+    )
+
+    /**
+     * 🔴 SÖZLEŞME BEKÇİSİ (README § "MÖ tarihleri — sıralanabilir sütunlarda
+     * NEGATİF SAYI").
+     *
+     * Sıralanabilir bir sütunda `MÖ 340` biçiminde bir hücre KALMAMALI; bunun
+     * yerine `-340` yazılır. Sebep ölçüldü: metin sıralaması sayısal sıralamanın
+     * tam tersini veriyor, `MÖ 250` gibi değerler ise sayıya hiç çevrilemiyor.
+     *
+     * Bekçi yalnız TAM `MÖ <sayı>` biçimini yakalar — çünkü tek sayıya
+     * indirgenebilecek olan biçim budur. `MÖ 447-432` (aralık) ya da
+     * `MÖ 1264 civarı` gibi hücreler kesinlik uydurmadan çevrilemeyeceği için
+     * bilerek dışarıda bırakıldı; onları bir sonraki test GÖRÜNÜR tutuyor.
+     */
+    @Test
+    fun sozlesmeBekcisi_siralanabilirSutundaMOmetniKalmamali() {
+        val dizin = File(projeKoku(), "liste_kutuphanesi")
+        assertTrue("liste_kutuphanesi bulunamadı", dizin.isDirectory)
+
+        val moBicimi = Regex("^MÖ\\s+\\d+$")
+        val ihlaller = mutableListOf<String>()
+
+        dizin.listFiles { f -> f.name.endsWith(".csv") }?.sortedBy { it.name }?.forEach { dosya ->
+            val songs = try {
+                reader.parseText(dosya.readText(Charsets.UTF_8))
+            } catch (e: Exception) {
+                return@forEach
+            }
+            if (songs.isEmpty() || songs.first().csvData == null) return@forEach
+
+            val basliklar = JSONObject(songs.first().csvData!!)
+                .keys().asSequence().toList().filter { !it.startsWith("_") }
+
+            basliklar.filterNot { it in serbestMetinSutunlari }.forEach { baslik ->
+                songs.forEach { s ->
+                    val v = JSONObject(s.csvData ?: "{}").optString(baslik, "")
+                    if (moBicimi.matches(v.trim())) {
+                        ihlaller.add("${dosya.name} [$baslik] = \"$v\" (öğe: ${s.name})")
+                    }
+                }
+            }
+        }
+
+        assertTrue(
+            "Sıralanabilir sütunda 'MÖ <sayı>' biçimi kaldı — negatif sayıya çevrilmeli " +
+                "(README § MÖ tarihleri):\n" + ihlaller.joinToString("\n"),
+            ihlaller.isEmpty()
+        )
+    }
+
+    /**
+     * Sözleşmeye ÇEVRİLEMEYEN hücreler görünür kalsın. Bunlar tek bir sayıya
+     * indirgenirse veri UYDURULMUŞ olur (aralığın hangi ucu? "civarı" ne kadar?),
+     * o yüzden dönüştürülmediler. Sayıları artarsa haberdar olalım diye ölçülüyor.
+     */
+    @Test
+    fun sozlesmeDisiKalanHucreler_gorunurTutuluyor() {
+        val dizin = File(projeKoku(), "liste_kutuphanesi")
+        val moBicimi = Regex("^MÖ\\s+\\d+$")
+        val disKalanlar = mutableListOf<String>()
+
+        dizin.listFiles { f -> f.name.endsWith(".csv") }?.sortedBy { it.name }?.forEach { dosya ->
+            val songs = try {
+                reader.parseText(dosya.readText(Charsets.UTF_8))
+            } catch (e: Exception) {
+                return@forEach
+            }
+            if (songs.isEmpty() || songs.first().csvData == null) return@forEach
+
+            val basliklar = JSONObject(songs.first().csvData!!)
+                .keys().asSequence().toList().filter { !it.startsWith("_") }
+
+            basliklar.filterNot { it in serbestMetinSutunlari }.forEach { baslik ->
+                songs.forEach { s ->
+                    val v = JSONObject(s.csvData ?: "{}").optString(baslik, "").trim()
+                    if (v.contains("MÖ") && !moBicimi.matches(v)) {
+                        disKalanlar.add("${dosya.name} [$baslik] = \"$v\"")
+                    }
+                }
+            }
+        }
+
+        println("[SÖZLEŞME DIŞI] tek sayıya indirgenemeyen ${disKalanlar.size} hücre:")
+        disKalanlar.forEach { println("  $it") }
+
+        // Sayı iddiası YOK — kütüphane büyüdükçe değişir. Ölçüm görünür kalsın diye var.
+        assertTrue("Tarama çalışmadı", dizin.listFiles()?.isNotEmpty() == true)
     }
 
     /**

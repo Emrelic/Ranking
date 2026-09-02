@@ -7,6 +7,7 @@ import android.util.Log
 import com.example.ranking.data.*
 import com.example.ranking.data.RankingDatabase
 import com.example.ranking.ranking.RankingEngine
+import com.example.ranking.ranking.EliminationSystem
 import com.example.ranking.ranking.EmreSiralamaSistemi
 import com.example.ranking.ranking.EmreSystemCorrect
 import com.example.ranking.ranking.HibritKanitSistemi
@@ -254,11 +255,8 @@ class RankingViewModel(application: Application) : AndroidViewModel(application)
                                 "LEAGUE" -> {
                                     initializeLeague()
                                 }
-                                "ELIMINATION" -> {
-                                    initializeElimination()
-                                }
-                                "FULL_ELIMINATION" -> {
-                                    initializeFullElimination()
+                                "ELIMINATION", "FULL_ELIMINATION", "DOUBLE_ELIMINATION" -> {
+                                    initializeEleme()
                                 }
                                 "SWISS" -> {
                                     initializeSwiss()
@@ -557,19 +555,63 @@ class RankingViewModel(application: Application) : AndroidViewModel(application)
         }
     }
     
-    private fun initializeElimination() {
+    /**
+     * Eleme yöntemlerinin motor kipi.
+     *
+     * Üç eleme yöntemi de artık TEK motordan (`EliminationSystem`, replay
+     * tabanlı) beslenir. Eski `RankingEngine.createElimination*` yolu 2026-09-02
+     * denetim dalgasında ölçülüp emekliye ayrıldı: grup yapılandırması 3..100
+     * arasındaki 93 kadronun 29'unda bracket kuramıyordu (elenecek sayı tek
+     * olduğunda `eliminationsPerGroup` koşulsuz 2 yazılıyordu) ve "grup boyutu
+     * 3-6" niyeti tutulmuyordu (n=9 → tek grup, 36 maç).
+     */
+    private fun elemeKipi(method: String): EliminationSystem.Mode? = when (method) {
+        "ELIMINATION" -> EliminationSystem.Mode.SINGLE
+        "FULL_ELIMINATION" -> EliminationSystem.Mode.GROUP_THEN_KNOCKOUT
+        "DOUBLE_ELIMINATION" -> EliminationSystem.Mode.DOUBLE
+        else -> null
+    }
+
+    private fun initializeEleme() {
         viewModelScope.launch {
-            val matches = RankingEngine.createEliminationMatches(songs)
-            repository.createMatches(matches)
-            loadNextMatch()
+            createOrUpdateSession()
+            createNextElemeRound()
         }
     }
-    
-    private fun initializeFullElimination() {
-        viewModelScope.launch {
-            val matches = RankingEngine.createFullEliminationMatches(songs)
-            repository.createMatches(matches)
+
+    /**
+     * Eleme turnuvasında sıradaki turu üretir (motor: EliminationSystem).
+     * Açık tur varken yeni tur üretilmez; boş tur = turnuva tamamlandı.
+     */
+    private suspend fun createNextElemeRound() {
+        try {
+            val kip = elemeKipi(currentMethod) ?: return
+            val allMatches = repository.getMatchesByListAndMethodSync(currentListId, currentMethod)
+            if (allMatches.any { !it.isCompleted }) {
+                loadNextMatch()
+                return
+            }
+            val sonuc = withContext(Dispatchers.Default) {
+                EliminationSystem.createNextRound(songs, allMatches.filter { it.isCompleted }, kip)
+            }
+            if (!sonuc.canContinue || sonuc.matches.isEmpty()) {
+                completeRanking()
+                return
+            }
+            undoYigini.clear()
+            val kayitliMaclar = createMatchesForTournament(
+                sonuc.matches.map { it.copy(rankingMethod = currentMethod) }
+            )
+            _uiState.value = _uiState.value.copy(
+                currentRound = sonuc.matches.first().round,
+                matchingsList = kayitliMaclar.sortedBy { it.matchNumber },
+                canUndo = false
+            )
             loadNextMatch()
+        } catch (e: Exception) {
+            _uiState.value = _uiState.value.copy(
+                error = "Eleme turu oluşturulamadı: ${e.message}"
+            )
         }
     }
     
@@ -632,20 +674,8 @@ class RankingViewModel(application: Application) : AndroidViewModel(application)
                     createNextEmreSiralamaRound()
                     return
                 }
-                "ELIMINATION" -> {
-                    // Check if we need to start knockout rounds after group stage
-                    val allMatches = repository.getMatchesByListAndMethodSync(currentListId, currentMethod)
-                    createNextEliminationRound(allMatches)
-                    return
-                }
-                "FULL_ELIMINATION" -> {
-                    // Check if we need to create final bracket
-                    val allMatches = repository.getMatchesByListAndMethodSync(currentListId, currentMethod)
-                    val created = createNextFullEliminationRound(allMatches)
-                    if (created) {
-                        // Yeni maçlar yaratıldı, tekrar kontrol et
-                        loadNextMatch()
-                    }
+                "ELIMINATION", "FULL_ELIMINATION", "DOUBLE_ELIMINATION" -> {
+                    createNextElemeRound()
                     return
                 }
             }
@@ -969,8 +999,12 @@ class RankingViewModel(application: Application) : AndroidViewModel(application)
                         RankingEngine.calculateCorrectEmreResults(state)
                     }
                 }
-                "ELIMINATION" -> RankingEngine.calculateEliminationResults(songs, allMatches)
-                "FULL_ELIMINATION" -> RankingEngine.calculateFullEliminationResults(songs, allMatches)
+                "ELIMINATION", "FULL_ELIMINATION", "DOUBLE_ELIMINATION" ->
+                    elemeKipi(currentMethod)?.let { kip ->
+                        EliminationSystem.calculateResults(
+                            songs, allMatches.filter { it.isCompleted }, kip
+                        )
+                    } ?: emptyList()
                 "MERGE_SORT" -> PairwiseComparisonSort.calculateResults(songs, allMatches.filter { it.isCompleted })
                 "HIBRIT" -> HibritKanitSistemi.calculateResults(songs, allMatches.filter { it.isCompleted })
                 "EMRE_SIRALAMA" -> EmreSiralamaSistemi.calculateResults(songs, allMatches.filter { it.isCompleted })
@@ -1311,142 +1345,13 @@ class RankingViewModel(application: Application) : AndroidViewModel(application)
         return (completedMatches / matchesPerRound) + 1
     }
     
-    private suspend fun createNextEliminationRound(allMatches: List<Match>) {
-        try {
-            val songCount = songs.size
-            val targetSize = 2.0.pow(kotlin.math.floor(log2(songCount.toDouble()))).toInt()
-            
-            // If already a power of 2, all matches are already created in direct elimination
-            if (songCount == targetSize) {
-                // All matches should be created, just complete ranking
-                completeRanking()
-                return
-            }
-            
-            // Check if group stage is complete
-            val groupMatches = allMatches.filter { it.round == 0 }
-            val groupsComplete = groupMatches.all { it.isCompleted }
-            
-            if (groupsComplete && allMatches.none { it.round > 0 }) {
-                // Group stage done, need to create knockout rounds
-                val teamsToEliminate = songCount - targetSize
-                val groupConfig = RankingEngine.calculateOptimalGroupConfig(songCount, teamsToEliminate)
-                val qualifiers = RankingEngine.getGroupQualifiers(songs, groupMatches, groupConfig)
-                
-                // Create knockout matches
-                val knockoutMatches = RankingEngine.createEliminationKnockoutMatches(qualifiers, 1)
-                repository.createMatches(knockoutMatches)
-                loadNextMatch()
-            } else {
-                // All rounds complete
-                completeRanking()
-            }
-        } catch (e: Exception) {
-            _uiState.value = _uiState.value.copy(
-                error = "Eleme turu oluşturma hatası: ${e.message}"
-            )
-        }
-    }
-    
-    private suspend fun createNextFullEliminationRound(allMatches: List<Match>): Boolean {
-        try {
-            val songCount = songs.size
-            val targetSize = RankingEngine.getPreviousPowerOfTwo(songCount) // X'den küçük en büyük 2'nin üssü
-            val teamsToEliminate = songCount - targetSize
-            
-            // İlk kontrol: Direkt eleme başlatılmalı mı?
-            if (teamsToEliminate == 0) {
-                // Zaten 2'nin kuvveti, tüm maçlar yaratılmış olmalı
-                completeRanking()
-                return false
-            }
-            
-            // Ön eleme aşamasındayız
-            val maxRound = allMatches.maxOfOrNull { it.round } ?: 0
-            val currentRoundMatches = allMatches.filter { it.round == maxRound }
-            val currentRoundComplete = currentRoundMatches.isNotEmpty() && currentRoundMatches.all { it.isCompleted }
-            
-            if (!currentRoundComplete) {
-                // Mevcut tur henüz tamamlanmamış
-                return false
-            }
-            
-            // Bu turdan sonra kalan takımları hesapla
-            val remainingTeams = RankingEngine.getRemainingTeamsAfterRound(songs, allMatches, maxRound)
-            val eliminatedSoFar = songCount - remainingTeams.size
-            
-            if (eliminatedSoFar >= teamsToEliminate) {
-                // Yeterince takım elendi, final bracket başlat
-                if (remainingTeams.size == targetSize) {
-                    val finalMatches = RankingEngine.createDirectEliminationMatches(remainingTeams, 101, "FULL_ELIMINATION")
-                    repository.createMatches(finalMatches)
-                    return true
-                } else {
-                    // Hedef sayıya ulaştık
-                    completeRanking()
-                    return false
-                }
-            }
-            
-            // Bu turda kim kazandı kim kaybetti?
-            val (winners, losers) = RankingEngine.getWinnersAndLosers(songs, currentRoundMatches)
-            val stillNeedToEliminate = teamsToEliminate - eliminatedSoFar
-            
-            // Güvenlik kontrolü
-            if (losers.isEmpty() && winners.isEmpty()) {
-                _uiState.value = _uiState.value.copy(
-                    error = "Hata: Hiç kazanan/kaybeden bulunamadı"
-                )
-                return false
-            }
-            
-            // Prompt kurallarına göre karar ver
-            if (losers.size > stillNeedToEliminate) {
-                // Kaybeden sayısı Z'den büyük ise, eleme devam eder
-                val nextRoundMatches = RankingEngine.createFullEliminationRoundMatches(losers, maxRound + 1)
-                repository.createMatches(nextRoundMatches)
-                return true
+    // ÖLÜ KOD KALDIRILDI (2026-09-02): createNextEliminationRound ve
+    // createNextFullEliminationRound buradaydı. Eski RankingEngine eleme
+    // yolunu sürüyorlardı; grup yapılandırması 93 kadronun 29'unda bracket
+    // kuramıyordu (ELEME-DENETIM-RAPOR.md). Üç eleme yöntemi de artık
+    // EliminationSystem'den besleniyor (bkz. createNextElemeRound); bu iki
+    // fonksiyonun çağıranı kalmadı ve kaldırıldı.
 
-            } else if (losers.size == stillNeedToEliminate) {
-                // Kaybeden sayısı Z'ye eşit - bu takımlar kesin elenir, final bracket başlar
-                val finalMatches = RankingEngine.createDirectEliminationMatches(remainingTeams, 101, "FULL_ELIMINATION")
-                repository.createMatches(finalMatches)
-                return true
-                
-            } else {
-                // Kaybeden sayısı Z'den küçük - eksik kalan takımlar kazananlardan belirlenir
-                val need = stillNeedToEliminate - losers.size
-                val take = need * 2 // Python kodundaki mantık: 2 katı aday çek
-                
-                // Son tur kazananlarından 2*need kişi al
-                val candidates = if (winners.size >= take) {
-                    winners.take(take)
-                } else {
-                    // Yetmezse tüm kazananları al
-                    winners
-                }
-                
-                if (candidates.size >= 2) {
-                    // Bu adayları eşleştir ve need kadar kaybeden üret
-                    val nextRoundMatches = RankingEngine.createFullEliminationRoundMatches(candidates, maxRound + 1)
-                    repository.createMatches(nextRoundMatches)
-                    return true
-                } else {
-                    // Yeterli aday yoksa direkt finale geç
-                    val finalMatches = RankingEngine.createDirectEliminationMatches(remainingTeams, 101, "FULL_ELIMINATION")
-                    repository.createMatches(finalMatches)
-                    return true
-                }
-            }
-            
-        } catch (e: Exception) {
-            _uiState.value = _uiState.value.copy(
-                error = "Tam eleme turu oluşturma hatası: ${e.message}"
-            )
-            return false
-        }
-    }
-    
     private suspend fun resumeSession(session: VotingSession) {
         when (session.rankingMethod) {
             "DIRECT_SCORING" -> {

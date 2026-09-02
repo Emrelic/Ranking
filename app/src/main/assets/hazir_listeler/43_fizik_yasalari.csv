@@ -19,7 +19,7 @@ No,Alan,Bulunuş Yılı,Yasa/Denklem,Bulan,Formül,Ölçek,Günlük Hayattaki Ka
 18,Optik,1621,Snell Kırılma Yasası,Willebrord Snellius,n1·sinθ1 = n2·sinθ2,Makroskopik,Suya batan kaşığın kırık görünmesi
 19,Optik,1801,Girişim İlkesi,Thomas Young,Çift yarıkta saçak deseni,Mikroskopik,Sabun köpüğündeki renkler
 20,Dalgalar,1842,Doppler Etkisi,Christian Doppler,f' = f·(v±vo)/(v∓vs),Makroskopik,Yaklaşan ambulans sireninin tizleşmesi
-21,Akışkanlar,MÖ 250,Arşimet İlkesi,Arşimet,Fk = ρ·g·V,Makroskopik,Geminin yüzmesi
+21,Akışkanlar,-250,Arşimet İlkesi,Arşimet,Fk = ρ·g·V,Makroskopik,Geminin yüzmesi
 22,Akışkanlar,1738,Bernoulli İlkesi,Daniel Bernoulli,P + ½ρv² + ρgh = sabit,Makroskopik,Uçak kanadının kaldırma kuvveti
 23,Akışkanlar,1653,Pascal İlkesi,Blaise Pascal,Basınç her yöne eşit iletilir,Makroskopik,Hidrolik fren
 24,Mekanik,1660,Hooke Yasası,Robert Hooke,F = -k·x,Makroskopik,Yayın gerilip toplanması

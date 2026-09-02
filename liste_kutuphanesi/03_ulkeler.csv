@@ -9,13 +9,13 @@ No,Kıta,Nüfus (milyon),Ülke,Yüzölçümü (bin km²),GSYH (milyar $),Kişi B
 8,Asya,171,Bangladeş,148,460,2700,1971,1972,Dakka,Taka,Bengalce,https://flagcdn.com/w320/bd.png
 9,Avrupa,144,Rusya,17098,2200,15300,1991,1991,Moskova,Ruble,Rusça,https://flagcdn.com/w320/ru.png
 10,Kuzey Amerika,128,Meksika,1964,1800,14000,1821,1968,Meksiko,Peso,İspanyolca,https://flagcdn.com/w320/mx.png
-11,Afrika,126,Etiyopya,1104,160,1400,MÖ 980,1996,Addis Ababa,Birr,Amharca,https://flagcdn.com/w320/et.png
-12,Asya,125,Japonya,378,4200,33500,MÖ 660,1870,Tokyo,Yen,Japonca,https://flagcdn.com/w320/jp.png
+11,Afrika,126,Etiyopya,1104,160,1400,-980,1996,Addis Ababa,Birr,Amharca,https://flagcdn.com/w320/et.png
+12,Asya,125,Japonya,378,4200,33500,-660,1870,Tokyo,Yen,Japonca,https://flagcdn.com/w320/jp.png
 13,Afrika,117,Mısır,1001,395,3600,1922,1984,Kahire,Mısır Lirası,Arapça,https://flagcdn.com/w320/eg.png
 14,Asya,117,Filipinler,300,440,3800,1898,1898,Manila,Peso,Filipince ve İngilizce,https://flagcdn.com/w320/ph.png
 15,Afrika,105,Kongo Demokratik Cumhuriyeti,2345,70,650,1960,2006,Kinşasa,Kongo Frangı,Fransızca,https://flagcdn.com/w320/cd.png
 16,Asya,98,Vietnam,331,430,4350,1945,1955,Hanoi,Dong,Vietnamca,https://flagcdn.com/w320/vn.png
-17,Asya,89,İran,1648,400,4500,MÖ 550,1980,Tahran,Riyal,Farsça,https://flagcdn.com/w320/ir.png
+17,Asya,89,İran,1648,400,4500,-550,1980,Tahran,Riyal,Farsça,https://flagcdn.com/w320/ir.png
 18,Asya,85,Türkiye,784,1100,13000,1923,1936,Ankara,Türk Lirası,Türkçe,https://flagcdn.com/w320/tr.png
 19,Avrupa,84,Almanya,357,4450,53000,1871,1949,Berlin,Euro,Almanca,https://flagcdn.com/w320/de.png
 20,Asya,73,Tayland,513,515,7300,1238,1917,Bangkok,Baht,Tayca,https://flagcdn.com/w320/th.png

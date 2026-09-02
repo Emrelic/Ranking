@@ -28,7 +28,7 @@ No,Besteci,Dönem,Eser,Yıl,Tür,Süre,Ünlü Kayıt/Orkestra,YouTube
 27,Joseph Haydn,Klasik,Sürpriz Senfonisi (No. 94),1791,Senfoni,~25 dk,Leonard Bernstein,gbf1LVE4UKM
 28,Joseph Haydn,Klasik,Yaratılış,1798,Oratoryo,~105 dk,Herbert von Karajan,EuIs7R2BpvQ
 29,Joseph Haydn,Klasik,Trompet Konçertosu,1796,Konçerto,~15 dk,Wynton Marsalis,elhUUPt0UfY
-30,Wolfgang Amadeus Mozart,Klasik,Requiem,1791,Requiem,~55 dk,Karl Böhm,tNHGV90riGM
+30,Wolfgang Amadeus Mozart,Klasik,Requiem (Mozart),1791,Requiem,~55 dk,Karl Böhm,tNHGV90riGM
 31,Wolfgang Amadeus Mozart,Klasik,Sihirli Flüt,1791,Opera,~160 dk,Otto Klemperer,84_3WV-4p5o
 32,Wolfgang Amadeus Mozart,Klasik,Figaro'nun Düğünü,1786,Opera,~180 dk,Carlo Maria Giulini,Xg6F26Q21b4
 33,Wolfgang Amadeus Mozart,Klasik,Don Giovanni,1787,Opera,~175 dk,Carlo Maria Giulini,DIvTXv65hyo
@@ -87,7 +87,7 @@ No,Besteci,Dönem,Eser,Yıl,Tür,Süre,Ünlü Kayıt/Orkestra,YouTube
 86,Frederic Chopin,Romantik,1. Piyano Konçertosu mi minör,1830,Konçerto,~40 dk,Krystian Zimerman,dr0I8FvoIhc
 87,Frederic Chopin,Romantik,24 Prelüd Op. 28,1839,Piyano,~40 dk,Martha Argerich,G3blftg9TMA
 88,Robert Schumann,Romantik,Çocuk Sahneleri (Kinderszenen),1838,Piyano,~18 dk,Martha Argerich,NdqBfMb3pX0
-89,Robert Schumann,Romantik,Piyano Konçertosu la minör,1845,Konçerto,~31 dk,Clara Haskil,Ynky7qoPnUU
+89,Robert Schumann,Romantik,Piyano Konçertosu la minör (Schumann),1845,Konçerto,~31 dk,Clara Haskil,Ynky7qoPnUU
 90,Robert Schumann,Romantik,Dichterliebe,1840,Lied,~28 dk,Dietrich Fischer-Dieskau,Ka5x167wNt8
 91,Franz Liszt,Romantik,2. Macar Rapsodisi,1847,Piyano,~10 dk,Georges Cziffra,fnChH3cFPnY
 92,Franz Liszt,Romantik,Aşk Rüyaları No. 3,1850,Piyano,~5 dk,Lang Lang,MBOa-2b4uQQ
@@ -98,7 +98,7 @@ No,Besteci,Dönem,Eser,Yıl,Tür,Süre,Ünlü Kayıt/Orkestra,YouTube
 97,Richard Wagner,Romantik,Tristan ve Isolde — Prelüd ve Liebestod,1865,Opera,~18 dk,Wilhelm Furtwängler,n4bqRlNSQQE
 98,Richard Wagner,Romantik,Nürnberg'in Usta Şarkıcıları Uvertürü,1868,Uvertür,~10 dk,Herbert von Karajan,mc5CIGs4MIQ
 99,Richard Wagner,Romantik,Lohengrin — 3. Perde Prelüdü ve Düğün Korosu,1850,Opera,~9 dk,Rudolf Kempe,J2lX86w-pT4
-100,Giuseppe Verdi,Romantik,Requiem,1874,Requiem,~90 dk,Carlo Maria Giulini,VC5Fsau2yak
+100,Giuseppe Verdi,Romantik,Requiem (Verdi),1874,Requiem,~90 dk,Carlo Maria Giulini,VC5Fsau2yak
 101,Giuseppe Verdi,Romantik,La Traviata,1853,Opera,~135 dk,Carlos Kleiber,Y7aGgDy_KaE
 102,Giuseppe Verdi,Romantik,Aida,1871,Opera,~150 dk,Herbert von Karajan,PrcaGOTqL4A
 103,Giuseppe Verdi,Romantik,Rigoletto,1851,Opera,~120 dk,Richard Bonynge,PklOpfYfP38
@@ -108,11 +108,11 @@ No,Besteci,Dönem,Eser,Yıl,Tür,Süre,Ünlü Kayıt/Orkestra,YouTube
 107,Camille Saint-Saens,Romantik,Hayvanlar Karnavalı,1886,Süit,~25 dk,Charles Dutoit,k2RPKMJmSp0
 108,Camille Saint-Saens,Romantik,3. Senfoni (Org),1886,Senfoni,~37 dk,Charles Munch,nDxGQ5t4lvI
 109,Camille Saint-Saens,Romantik,Danse macabre,1874,Senfonik şiir,~7 dk,Charles Dutoit,ZnTXH3gcfuY
-110,Gabriel Faure,Romantik,Requiem,1888,Requiem,~35 dk,John Rutter,nYC2uyxSC60
+110,Gabriel Faure,Romantik,Requiem (Faure),1888,Requiem,~35 dk,John Rutter,nYC2uyxSC60
 111,Johannes Brahms,Romantik,1. Senfoni do minör,1876,Senfoni,~45 dk,Carlo Maria Giulini,W_xjkPKi_eI
 112,Johannes Brahms,Romantik,4. Senfoni mi minör,1885,Senfoni,~40 dk,Carlos Kleiber,NlxlGd5QfRU
 113,Johannes Brahms,Romantik,Alman Requiemi,1868,Requiem,~70 dk,Otto Klemperer,8VF1UsVDSQc
-114,Johannes Brahms,Romantik,Keman Konçertosu re majör,1878,Konçerto,~40 dk,Jascha Heifetz,uyr2pBVyqvU
+114,Johannes Brahms,Romantik,Keman Konçertosu re majör (Brahms),1878,Konçerto,~40 dk,Jascha Heifetz,uyr2pBVyqvU
 115,Johannes Brahms,Romantik,2. Piyano Konçertosu,1881,Konçerto,~50 dk,Emil Gilels,EtbdSX6G_BM
 116,Johannes Brahms,Romantik,Macar Dansları,1869,Orkestra,~50 dk,Claudio Abbado,vFO0p1AaltY
 117,Bedrich Smetana,Milliyetçi Romantik,Vltava (Ma vlast),1874,Senfonik şiir,~12 dk,Rafael Kubelik,0-vZIoAGpqU
@@ -125,7 +125,7 @@ No,Besteci,Dönem,Eser,Yıl,Tür,Süre,Ünlü Kayıt/Orkestra,YouTube
 124,Piyotr İlyiç Çaykovski,Romantik,Fındıkkıran,1892,Bale,~85 dk,Valery Gergiev,GjfLpm6jUgs
 125,Piyotr İlyiç Çaykovski,Romantik,1812 Uvertürü,1880,Uvertür,~15 dk,Antal Dorati,qPlsru5luwQ
 126,Piyotr İlyiç Çaykovski,Romantik,1. Piyano Konçertosu,1875,Konçerto,~35 dk,Martha Argerich,ItSJ_woWnmk
-127,Piyotr İlyiç Çaykovski,Romantik,Keman Konçertosu re majör,1878,Konçerto,~35 dk,Jascha Heifetz,1aWwCbF1II4
+127,Piyotr İlyiç Çaykovski,Romantik,Keman Konçertosu re majör (Çaykovski),1878,Konçerto,~35 dk,Jascha Heifetz,1aWwCbF1II4
 128,Piyotr İlyiç Çaykovski,Romantik,6. Senfoni (Pathetique),1893,Senfoni,~45 dk,Yevgeny Mravinsky,kSOgrz2jYQI
 129,Piyotr İlyiç Çaykovski,Romantik,5. Senfoni mi minör,1888,Senfoni,~48 dk,Yevgeny Mravinsky,_X-agnluvaI
 130,Piyotr İlyiç Çaykovski,Romantik,Romeo ve Juliet Uvertürü,1880,Uvertür,~20 dk,Claudio Abbado,_Od7gx3Dc-U
@@ -133,7 +133,7 @@ No,Besteci,Dönem,Eser,Yıl,Tür,Süre,Ünlü Kayıt/Orkestra,YouTube
 132,Antonin Dvorak,Milliyetçi Romantik,Çello Konçertosu si minör,1895,Konçerto,~40 dk,Mstislav Rostropovich,XNZqy3FxvhQ
 133,Antonin Dvorak,Milliyetçi Romantik,Slav Dansları,1878,Orkestra,~40 dk,George Szell,0vttDCXmfIE
 134,Edvard Grieg,Milliyetçi Romantik,Peer Gynt Süiti,1875,Süit,~35 dk,Herbert von Karajan,xaj_RHZ-_hU
-135,Edvard Grieg,Milliyetçi Romantik,Piyano Konçertosu la minör,1868,Konçerto,~30 dk,Leif Ove Andsnes,fKfGDqXEFkE
+135,Edvard Grieg,Milliyetçi Romantik,Piyano Konçertosu la minör (Grieg),1868,Konçerto,~30 dk,Leif Ove Andsnes,fKfGDqXEFkE
 136,Anton Bruckner,Geç Romantik,7. Senfoni mi majör,1883,Senfoni,~65 dk,Herbert von Karajan,4JBmDJfBWhU
 137,Anton Bruckner,Geç Romantik,8. Senfoni do minör,1887,Senfoni,~80 dk,Günter Wand,tw9HnXIV_V8
 138,Anton Bruckner,Geç Romantik,4. Senfoni (Romantik),1874,Senfoni,~68 dk,Karl Böhm,JCxdHIEHELE

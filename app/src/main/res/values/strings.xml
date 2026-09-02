@@ -76,6 +76,9 @@
     <string name="new_tournament_system_emre_siralama_title">Emre Sıralama Sistemi</string>
     <string name="new_tournament_system_emre_siralama">Üstünlük ağacı: a>b ve b>c ise a>c sorulmaz. Her tur en çok bilgi garantileyen eşleşmeler seçilir. En az maçla tam sıralama.</string>
     <string name="new_tournament_system_emre_siralama_detail">Her sonuç geçişli üstünlük ağacına işlenir; mantıken çıkarılabilen eşleşme bir daha sorulmaz. Her turda "iki sonucun da garantilediği öğrenme" en yüksek ayrık eşleşmeler oynatılır. Ölçüldü: 200 öğe 18 turda ~1.400 maçla sıfır hatayla sıralandı — teorik en aza en yakın turnuva formatı.</string>
+    <string name="new_tournament_system_double_elimination_title">Çift Eleme</string>
+    <string name="new_tournament_system_double_elimination">Kaybeden alt kolda devam eder; şampiyon olmak için iki kez yenilmemek gerekir.</string>
+    <string name="new_tournament_system_double_elimination_detail">Üst kol (kaybetmeyenler) ve alt kol (bir kez kaybedenler) paralel ilerler. Alt kol galibi finalde üst kol galibini yenerse ikisi de birer yenilgiyle eşitlenir ve bracket reset finali oynanır. Tek elemeye göre daha adil, lig usulünden çok daha kısa.</string>
     <string name="new_tournament_system_elimination_title">Eleme Usulü</string>
     <string name="new_tournament_system_elimination">Çift eleme: kaybeden alt klasmanda devam eder. Kaybedenler arasındaki sıralama hakkında da fikir verir.</string>
     <string name="new_tournament_system_elimination_detail">Kaybedenlerin alt klasmanda devam ettiği sistem. Elenenler arasındaki sıralama da görülür.</string>
