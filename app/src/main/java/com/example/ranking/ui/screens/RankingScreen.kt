@@ -119,11 +119,23 @@ fun RankingScreen(
                 } else if (uiState.kesinlikYuzde != null) {
                     // HIBRIT / EMRE_SIRALAMA: motor replay'inden gelen ölçü
                     val ilkN = uiState.kesinlesenIlkN ?: 0
+                    val hedefN = uiState.hedefN
                     // İLK N MODU: kesinleşen ön ek varsa kullanıcıya söylenir —
                     // "en iyi 10" arayan biri turnuvanın tamamını oynamak zorunda
                     // değil (ölçüldü: 100 öğede tam sıralama 605 oy, ilk 10'un
-                    // kesinleşmesi çok daha erken)
-                    val ilkNSatiri = if (ilkN >= 3) {
+                    // kesinleşmesi çok daha erken). hedefN>0 ise (kullanıcı
+                    // sihirbazda "yalnız ilk N" seçtiyse) mesaj KENDİ hedefine
+                    // göre konuşur — jenerik "ilk N kesinleşti" yerine "hedeflediğin
+                    // N'den şu kadarı kesinleşti" (SONNET 104.4, İlk N UI görevi).
+                    val ilkNSatiri = if (hedefN > 0) {
+                        if (ilkN >= hedefN) {
+                            "\n\nHEDEFİN TAMAMLANDI: seçtiğin ilk $hedefN sıra kesinleşti. " +
+                                "Şimdi bitirebilirsiniz."
+                        } else if (ilkN >= 1) {
+                            "\n\nHedeflediğin ilk $hedefN sıradan $ilkN tanesi kesinleşti; " +
+                                "kalanı için soru sormaya devam ediyoruz."
+                        } else ""
+                    } else if (ilkN >= 3) {
                         "\n\nİLK " + ilkN + " SIRA KESİNLEŞTİ: bu sıralar artık " +
                             "değişmez; kalan oylar yalnız aşağısını netleştirir. " +
                             "En iyi " + ilkN + " listesi arıyorsanız şimdi bitirebilirsiniz."

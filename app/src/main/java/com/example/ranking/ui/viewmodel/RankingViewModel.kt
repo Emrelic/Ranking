@@ -79,6 +79,10 @@ class RankingViewModel(application: Application) : AndroidViewModel(application)
         // onu değiştiremez). Kullanıcı "ilk 10 bana yeter" diyerek erken
         // bitirebilsin diye BİTİR dialogunda gösterilir.
         val kesinlesenIlkN: Int? = null,
+        // İLK N HEDEFLİ MOD: bu turnuvanın hedefi (0 = tam sıralama). BİTİR
+        // dialogunda "kesinlesenIlkN" ile birlikte gösterilir ki kullanıcı
+        // "ilk 10 kesinleşti" derken 10'un KENDİ hedefi olduğunu görsün.
+        val hedefN: Int = 0,
         // ÇELİŞKİ SAYACI: kullanıcı A>B derken sonra B>A dediyse (doğrudan
         // ya da geçişli çıkarımla) sayılır. Turnuvayı bozmaz, ama çok sayıda
         // çelişki sıralamanın öznel dayanağının zayıf olduğunu gösterir.
@@ -116,6 +120,10 @@ class RankingViewModel(application: Application) : AndroidViewModel(application)
     private var songs: List<Song> = emptyList()
     private var currentMethod: String = ""
     private var currentListId: Long = 0L
+    // İLK N HEDEFLİ MOD (yalnız EMRE_SIRALAMA): aktif turnuvanın Tournament.hedefN
+    // alanından okunur (initializeRankingGovde), tur üretiminde motora geçirilir.
+    // 0 = tam sıralama — motorun kendi varsayılanıyla aynı, davranış değişmez.
+    private var currentHedefN: Int = 0
     
     // Thread-safe song access
     private fun getSafeSongs(): List<Song> {
@@ -272,6 +280,11 @@ class RankingViewModel(application: Application) : AndroidViewModel(application)
                 // burada; maçlar tournamentId taşımadığından ayrıca çözülür)
                 val activeTournament = database.tournamentDao()
                     .getActiveTournamentForList(listId, method)
+                // İLK N HEDEFLİ MOD: bu turnuvanın kalıcı hedefi. Devam eden
+                // turnuvada (forceNew=false) da doğru değer okunur çünkü
+                // activeTournament sorgusu her initializeRanking çağrısında
+                // yeniden çalışır — tur tur elden düşmez.
+                currentHedefN = activeTournament?.hedefN ?: 0
 
                 // 🔴 TEK SEFERLİK okuma. Eskiden sonsuz bir collect'ti ve
                 // gövdesinde initializeEmre/initializeLeague/... çağrılıyordu —
@@ -299,7 +312,8 @@ class RankingViewModel(application: Application) : AndroidViewModel(application)
                             completedScores = completedScores,
                             allSongs = songList,
                             method = method,
-                            activeTournamentId = activeTournament?.id
+                            activeTournamentId = activeTournament?.id,
+                            hedefN = currentHedefN
                         )
                         
                         // 🔴 KURTARMA: oturum kaydı yok AMA maçlar duruyorsa
@@ -531,7 +545,7 @@ class RankingViewModel(application: Application) : AndroidViewModel(application)
             }
             val yeniMaclar = withContext(Dispatchers.Default) {
                 EmreSiralamaSistemi.createNextRoundMatches(
-                    songs, allMatches.filter { it.isCompleted }
+                    songs, allMatches.filter { it.isCompleted }, currentHedefN
                 )
             }
             if (yeniMaclar.isEmpty()) {

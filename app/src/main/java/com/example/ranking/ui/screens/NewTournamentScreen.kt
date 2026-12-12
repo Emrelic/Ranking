@@ -55,6 +55,10 @@ fun NewTournamentScreen(
     var selectedSongList by remember { mutableStateOf<com.example.ranking.data.SongList?>(null) }
     var tournamentName by rememberSaveable { mutableStateOf("") }
     var selectedSystemType by rememberSaveable { mutableStateOf("MERGE_SORT") }
+    // İLK N HEDEFLİ MOD (yalnız EMRE_SIRALAMA): kapalıyken davranış aynen
+    // tam sıralama — motor hedefN=0 alır (bkz. createTournament çağrısı).
+    var hedefNAktif by rememberSaveable { mutableStateOf(false) }
+    var hedefNMetni by rememberSaveable { mutableStateOf("") }
     var selectedCriterionList by remember { mutableStateOf<com.example.ranking.data.CriterionList?>(null) }
 
     // Seçim nesneleri Saveable değil; kısayola gidip dönünce veya ekran
@@ -195,7 +199,11 @@ fun NewTournamentScreen(
                         )
                         2 -> SystemTypeSelectionStep(
                             selectedSystemType = selectedSystemType,
-                            onSystemTypeSelected = { selectedSystemType = it }
+                            onSystemTypeSelected = { selectedSystemType = it },
+                            hedefNAktif = hedefNAktif,
+                            onHedefNAktifChanged = { hedefNAktif = it },
+                            hedefNMetni = hedefNMetni,
+                            onHedefNMetniChanged = { hedefNMetni = it }
                         )
                         3 -> CriteriaSelectionStep(
                             criterionLists = criterionLists,
@@ -272,7 +280,9 @@ fun NewTournamentScreen(
                         onClick = { currentStep++ },
                         enabled = when (currentStep) {
                             1 -> selectedSongList != null
-                            2 -> true
+                            // İlk N hedefli mod açıksa geçerli bir sayı girilmiş olmalı
+                            2 -> !(selectedSystemType == "EMRE_SIRALAMA" && hedefNAktif &&
+                                (hedefNMetni.toIntOrNull() ?: 0) <= 0)
                             3 -> !useCriteria || selectedCriterionList != null
                             4 -> true
                             else -> false
@@ -303,6 +313,9 @@ fun NewTournamentScreen(
                                             "mandatoryCriteria" to mandatoryCriteria
                                         )
                                     } else null,
+                                    hedefN = if (selectedSystemType == "EMRE_SIRALAMA" && hedefNAktif) {
+                                        hedefNMetni.toIntOrNull()?.takeIf { it > 0 } ?: 0
+                                    } else 0,
                                     onSuccess = { tournamentId ->
                                         isLoading = false
                                         onTournamentCreated(tournamentId)
@@ -436,7 +449,11 @@ private fun TournamentNameStep(
 private fun SystemTypeSelectionStep(
     selectedSystemType: String,
     onSystemTypeSelected: (String) -> Unit,
-    onRehberiAc: () -> Unit = {}
+    onRehberiAc: () -> Unit = {},
+    hedefNAktif: Boolean = false,
+    onHedefNAktifChanged: (Boolean) -> Unit = {},
+    hedefNMetni: String = "",
+    onHedefNMetniChanged: (String) -> Unit = {}
 ) {
     // ELEME ÜÇLÜSÜ 2026-09-02'de GERİ AÇILDI: eski RankingEngine yolu (grup
     // yapılandırması 93 kadronun 29'unda bracket kuramıyordu — ELEME-DENETIM
@@ -507,6 +524,67 @@ private fun SystemTypeSelectionStep(
                     isSelected = selectedSystemType == type,
                     onClick = { onSystemTypeSelected(type) }
                 )
+            }
+        }
+
+        // İLK N HEDEFLİ MOD — yalnız Emre Sıralama Sistemi seçiliyken.
+        // Motor zaten destekliyor ve testli (IlkNHedefliModTest, n=100):
+        // ilk 3 → %62 daha az oy, ilk 10 → %47, ilk 20 → %35 — dördünde de
+        // sonuç DOĞRU. Varsayılan "Tümünü Sırala": davranış değişmez.
+        if (selectedSystemType == "EMRE_SIRALAMA") {
+            Spacer(modifier = Modifier.height(12.dp))
+            Card(
+                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)
+            ) {
+                Column(Modifier.padding(16.dp)) {
+                    Text(
+                        text = stringResource(R.string.new_tournament_hedef_n_baslik),
+                        style = MaterialTheme.typography.titleSmall,
+                        fontWeight = FontWeight.Bold
+                    )
+                    Spacer(modifier = Modifier.height(8.dp))
+
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .selectable(selected = !hedefNAktif, onClick = { onHedefNAktifChanged(false) })
+                    ) {
+                        RadioButton(selected = !hedefNAktif, onClick = { onHedefNAktifChanged(false) })
+                        Spacer(modifier = Modifier.width(4.dp))
+                        Text(stringResource(R.string.new_tournament_hedef_n_tumu))
+                    }
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .selectable(selected = hedefNAktif, onClick = { onHedefNAktifChanged(true) })
+                    ) {
+                        RadioButton(selected = hedefNAktif, onClick = { onHedefNAktifChanged(true) })
+                        Spacer(modifier = Modifier.width(4.dp))
+                        Text(stringResource(R.string.new_tournament_hedef_n_ilkn))
+                    }
+
+                    AnimatedVisibility(visible = hedefNAktif) {
+                        OutlinedTextField(
+                            value = hedefNMetni,
+                            onValueChange = { yeni -> if (yeni.all { it.isDigit() } && yeni.length <= 4) onHedefNMetniChanged(yeni) },
+                            label = { Text(stringResource(R.string.new_tournament_hedef_n_label)) },
+                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
+                            singleLine = true,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(top = 8.dp)
+                        )
+                    }
+
+                    Spacer(modifier = Modifier.height(4.dp))
+                    Text(
+                        text = stringResource(R.string.new_tournament_hedef_n_aciklama),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                }
             }
         }
     }

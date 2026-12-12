@@ -34,6 +34,14 @@ data class QuizSoru(
     val dogruCevapA: Boolean get() = a.sayisalDeger > b.sayisalDeger
 }
 
+/**
+ * Bir sütundaki NOKTA'nın anlamı — bkz. `QuizVeri.sutunBicimiBelirle`.
+ * DUZ: sütunda nokta hiç yok (belirsizlik yok). BINLIK: nokta binlik ayracı
+ * ("12.731" → 12731). ONDALIK: nokta ondalık ayracı ("6.94" → 6,94).
+ * BELIRSIZ: veriden kanıt çıkarılamıyor — sütun quiz'den ÇIKARILIR.
+ */
+internal enum class SutunSayiBicimi { DUZ, BINLIK, ONDALIK, BELIRSIZ }
+
 object QuizVeri {
 
     /**
@@ -49,8 +57,16 @@ object QuizVeri {
         "34_sayilar_1_200_test.csv"
     )
 
-    // HazirListelerIcerikBekcisiTest.SAYI_DESENI ile aynı desen.
+    // HazirListelerIcerikBekcisiTest.SAYI_DESENI ile aynı desen (yalnız İLK nokta grubunu
+    // yakalar — bu yüzden "3.000.000" gibi ÇOK GRUPLU binlik değerlerde SÜTUN BİÇİMİ
+    // tespiti için kullanılmaz, bkz. BINLIK_TOKEN_DESENI ve sutunBicimiBelirle).
     private val SAYI_DESENI = Regex("-?\\d+(?:[.,]\\d+)?")
+
+    // Çok gruplu binlik değer: "3.000.000" gibi İKİ+ nokta grubu — nokta binlik ayracı
+    // olduğuna dair TEK BAŞINA yeterli kanıttır (ondalık sayı asla iki nokta içermez).
+    private val BINLIK_TOKEN_DESENI = Regex("-?\\d{1,3}(?:\\.\\d{3}){2,}(?:,\\d+)?")
+    // Tek gruplu binlik (yalnız BİLİNEN bir BINLIK sütununda kullanılır): "12.731" → 12731.
+    private val BINLIK_TEK_GRUP_DESENI = Regex("-?\\d{1,3}(?:\\.\\d{3})+(?:,\\d+)?")
 
     // "MÖ 776" gibi ifadeleri negatif yıla çevirmek için: sayıdan ÖNCE geçen "MÖ"/"M.Ö." öneki.
     // ⚠️ \b KULLANILMADI: Java regex'inde \w varsayılan olarak ASCII'dir, 'Ö' kelime
@@ -58,26 +74,113 @@ object QuizVeri {
     // sessizce başarısız olurdu (ölçüldü). Onun yerine harf komşuluğu elle kontrol edilir.
     private val MO_DESENI = Regex("(?i)m\\.?[öÖ]\\.?")
 
+    private fun moOnekiVarMi(oncesi: String): Boolean =
+        MO_DESENI.findAll(oncesi).any { esl ->
+            val ardindaHarf = oncesi.getOrNull(esl.range.last + 1)?.isLetter() == true
+            val oncesindeHarf = esl.range.first > 0 && oncesi[esl.range.first - 1].isLetter()
+            !ardindaHarf && !oncesindeHarf
+        }
+
     /**
-     * Metindeki İLK sayıyı çıkarır (MÖ öneki varsa negatifler). Bulunamazsa null.
+     * Bir sütunun NOKTA biçimi: aynı "12.731" görünümü listeye göre BİNLİK
+     * ayracı (12731) ya da ONDALIK nokta (12.731) olabilir — DEĞER bazında
+     * ayırt edilemez, SÜTUN bazında ayırt edilmeli (bkz. oturumlar/QUIZ-AYRAC-RAPOR.md).
      *
-     * ⚠️ Bilinçli sınırlama: bu, GERÇEK büyüklüğü değil, listedeki notasyonla
-     * TUTARLI bir sayı üretir (ör. "8.849 m" → 8.849, binlik ayracı mı ondalık
-     * mı ayırt edilmez). Kıyas için yeterlidir çünkü aynı sütundaki tüm
-     * değerler aynı notasyonla yazılmıştır — SIRALAMA bozulmaz. Ekranda HER
-     * ZAMAN ham metin gösterilir, hesaplanan sayı asla kullanıcıya sunulmaz.
+     * Kanıt kuralları (veriden ölçüldü, varsayılmadı):
+     * - ÇOK gruplu nokta ("1.234.567") → kesin BİNLİK (ondalık sayı asla 2 nokta içermez).
+     * - TEK nokta ama kesir hanesi 3 DEĞİL (ör. "6.94", "10.81") → kesin ONDALIK
+     *   (binlik ayracı her zaman TAM 3 haneli gruplar üretir).
+     * - Sütunda nokta hiç yoksa → DUZ (belirsizlik yok, doğrudan ayrıştırılır).
+     * - ÜÇÜNCÜ (dolaylı) kanıt — EŞİK TUTARLILIĞI: yukarıdakilerin hiçbiri
+     *   yokken sütunda hem NOKTASIZ (ör. "744") hem tek-nokta-3-hane (ör.
+     *   "12.731") değerler BİR ARADA varsa VE noktasızların TÜMÜ, noktalıları
+     *   binlik varsayarak (nokta silinmiş) elde edilen değerlerin TÜMÜNDEN
+     *   küçükse → BİNLİK. Gerekçe: bu tam olarak binlik ayracının DOĞAL
+     *   davranışı — sayı 1000'i geçtiği an ayraç belirir, altındakiler
+     *   ayraçsız kalır. Gerçek kütüphanede 4/4 doğrulandı (91/92/94/95
+     *   "Üretim Adedi", bkz. QUIZ-AYRAC-RAPOR.md). Bu eşik hiçbir noktasız
+     *   değeri AŞMIYORSA (ya da noktasız/noktalı değerlerden biri hiç yoksa)
+     *   kanıt sayılmaz, BELİRSİZ kalır.
+     * - Yukarıdakilerin HİÇBİRİ yoksa YA DA hem binlik hem ondalık kanıtı BİR
+     *   ARADA varsa (çelişkili/kirli veri) → BELİRSİZ: tahmin ETME.
+     */
+    internal fun sutunBicimiBelirle(degerler: List<String>): SutunSayiBicimi {
+        var binlikKaniti = false
+        var ondalikKaniti = false
+        var noktaVarMi = false
+        val noktasizDegerler = mutableListOf<Double>()
+        val tekNoktaUcHaneBinlikYorumlu = mutableListOf<Double>()
+
+        for (deger in degerler) {
+            val eslesme = SAYI_DESENI.find(deger) ?: continue
+            // SAYI_DESENI ilk nokta grubunda durur; çok gruplu değeri ayrıca ara.
+            if (BINLIK_TOKEN_DESENI.containsMatchIn(deger)) {
+                binlikKaniti = true
+                noktaVarMi = true
+                continue
+            }
+            val token = eslesme.value
+            val noktaIdx = token.indexOf('.')
+            if (noktaIdx < 0) {
+                token.toDoubleOrNull()?.let { noktasizDegerler.add(it) }
+                continue
+            }
+            noktaVarMi = true
+            val kesirHanesi = token.length - noktaIdx - 1
+            if (kesirHanesi != 3) {
+                ondalikKaniti = true
+            } else {
+                token.replace(".", "").toDoubleOrNull()?.let { tekNoktaUcHaneBinlikYorumlu.add(it) }
+            }
+        }
+        if (!noktaVarMi) return SutunSayiBicimi.DUZ
+        if (binlikKaniti && ondalikKaniti) return SutunSayiBicimi.BELIRSIZ // çelişkili
+        if (binlikKaniti) return SutunSayiBicimi.BINLIK
+        if (ondalikKaniti) return SutunSayiBicimi.ONDALIK
+
+        // Doğrudan kanıt yok — eşik tutarlılığını dene.
+        if (noktasizDegerler.isNotEmpty() && tekNoktaUcHaneBinlikYorumlu.isNotEmpty() &&
+            tekNoktaUcHaneBinlikYorumlu.min() > noktasizDegerler.max()
+        ) {
+            return SutunSayiBicimi.BINLIK
+        }
+        return SutunSayiBicimi.BELIRSIZ
+    }
+
+    /**
+     * Metindeki İLK sayıyı ONDALIK/DÜZ varsayımıyla çıkarır (MÖ öneki varsa
+     * negatifler). Bulunamazsa null. BİNLİK sütunlarında KULLANILMAZ — onun
+     * yerine [sayisalDegerCikarSutun] ile [sutunBicimiBelirle] sonucu geçilmeli.
+     *
+     * ⚠️ Bilinçli sınırlama: ONDALIK/DÜZ için bile bu, GERÇEK büyüklüğü değil,
+     * notasyonla TUTARLI bir sayı üretir. Kıyas için yeterlidir çünkü aynı
+     * sütundaki tüm değerler aynı notasyonla yazılmıştır — SIRALAMA bozulmaz.
+     * Ekranda HER ZAMAN ham metin gösterilir, hesaplanan sayı asla kullanıcıya
+     * sunulmaz.
      */
     fun sayisalDegerCikar(metin: String): Double? {
         if (metin.isBlank() || metin == "-") return null
         val eslesme = SAYI_DESENI.find(metin) ?: return null
         val ham = eslesme.value.replace(',', '.').toDoubleOrNull() ?: return null
         val oncesi = metin.substring(0, eslesme.range.first)
-        val moOnekiVar = MO_DESENI.findAll(oncesi).any { esl ->
-            val ardindaHarf = oncesi.getOrNull(esl.range.last + 1)?.isLetter() == true
-            val oncesindeHarf = esl.range.first > 0 && oncesi[esl.range.first - 1].isLetter()
-            !ardindaHarf && !oncesindeHarf
-        }
-        return if (moOnekiVar) -ham else ham
+        return if (moOnekiVarMi(oncesi)) -ham else ham
+    }
+
+    /** BİNLİK biçimli sütun için: noktalar binlik ayracı (silinir), virgül (varsa) ondalık. */
+    internal fun sayisalDegerCikarBinlik(metin: String): Double? {
+        if (metin.isBlank() || metin == "-") return null
+        val eslesme = BINLIK_TEK_GRUP_DESENI.find(metin)
+            ?: return sayisalDegerCikar(metin) // nokta yoksa (ör. "744") düz sayı
+        val ham = eslesme.value.replace(".", "").replace(',', '.').toDoubleOrNull() ?: return null
+        val oncesi = metin.substring(0, eslesme.range.first)
+        return if (moOnekiVarMi(oncesi)) -ham else ham
+    }
+
+    /** Sütunun önceden belirlenmiş biçimine göre doğru ayrıştırıcıyı seçer. BELİRSİZ ise HER ZAMAN null (tahmin etmez). */
+    private fun sayisalDegerCikarSutun(metin: String, bicim: SutunSayiBicimi): Double? = when (bicim) {
+        SutunSayiBicimi.BELIRSIZ -> null
+        SutunSayiBicimi.BINLIK -> sayisalDegerCikarBinlik(metin)
+        SutunSayiBicimi.DUZ, SutunSayiBicimi.ONDALIK -> sayisalDegerCikar(metin)
     }
 
     /** dosya adı bazında hafif önbellek — aynı liste birden çok kez taranmasın (100+ liste var). */
@@ -87,9 +190,21 @@ object QuizVeri {
      * Ham CSV metnini (headers, satır->değer haritaları) çevirir. Android'e
      * BAĞIMSIZ — CsvReader.parseText zaten Context istemiyor — bu yüzden JVM
      * birim testinden doğrudan çağrılabilir (bkz. QuizVeriTest).
+     *
+     * ⚠️ Başlık SIRASI `CsvReader.parseTextWithHeaders`'ın döndürdüğü GERÇEK
+     * sıradan alınır — `csvData` JSON'unu geri okuyup `JSONObject.keys()` ile
+     * sıra kurmaya ÇALIŞILMAZ. Bu bir ÜRÜN hatası değil (cihazda Android
+     * çerçevesinin `JSONObject`'i LinkedHashMap tabanlı, sıra korunuyor —
+     * ListViewScreen/ListEditScreen aylardır buna dayanıyor, sorunsuz) ama
+     * bir TEST↔ÜRETİM AYRIŞMASI: JVM birim testinde `org.json:json` Maven
+     * jar'ı (HashMap tabanlı) kullanılıyor, orada `.keys()` sırası eklenme
+     * sırasını KORUMUYOR (ör. "Model" 4. sütunken `.keys()` çıktısında 6.
+     * sıraya düşüyordu — standalone javac testiyle doğrulandı). "4. sütun =
+     * öğe adı" gibi SIRAYA dayalı kararları iki ortamda da AYNI (ve doğru)
+     * tutmak için `.keys()`e hiç güvenilmiyor (bkz. oturumlar/QUIZ-AYRAC-RAPOR.md).
      */
     fun satirlariOkuMetinden(rawText: String): Pair<List<String>, List<Map<String, String>>> {
-        val csvSongs = CsvReader().parseText(rawText)
+        val (headers, csvSongs) = CsvReader().parseTextWithHeaders(rawText)
         val satirlar = csvSongs.mapNotNull { song ->
             song.csvData?.let { json ->
                 val obj = JSONObject(json)
@@ -98,11 +213,7 @@ object QuizVeri {
                 harita
             }
         }
-        // Başlık sırası: tüm satırlardaki anahtarların İLK GÖRÜLDÜKLERİ sıra (CsvReader her
-        // satırda aynı sırayla yazar, ama garanti altına almak için birleştiriyoruz).
-        val basliklarSirali = LinkedHashSet<String>()
-        satirlar.forEach { basliklarSirali.addAll(it.keys) }
-        return basliklarSirali.toList() to satirlar
+        return (headers ?: emptyList()) to satirlar
     }
 
     /** Bir hazır listeyi assets'ten okuyup (başlıklar, satır->değer haritaları) döner. IO thread'de çağrılmalı. */
@@ -117,6 +228,56 @@ object QuizVeri {
     }
 
     /**
+     * Sütun ADI bazında EVRENSEL dışlama: bu adlarda bir sütun HİÇBİR listede
+     * kıyas sütunu OLAMAZ — içeriği referans/kimlik değeridir, rakam
+     * TAŞIYABİLİR ama karşılaştırılabilir bir NİCELİK DEĞİLDİR. Ölçülerek
+     * bulundu (oturumlar/QUIZ-AYRAC-RAPOR.md): "Görsel" (resim URL'i — bazısı
+     * 100+ karakter Wikimedia adresi, bazısı "flagcdn.com/w320/tr.png" gibi
+     * kısa ama yine anlamsız bayrak URL'i), "YouTube" (11 haneli video
+     * kimliği, ör. "BRfF7W4El60" — rastgele rakam içerir), "YouTube Music
+     * Arama" (arama URL'i). ⚠️ "Görsel" TAM EŞLEŞME değil ÖNEK kontrolüyle
+     * yakalanır — kütüphanede "Görsel" VE "Görsel 🖼" (emoji'li) iki farklı
+     * başlık VARYANTI ölçüldü (108_turk_yemekleri.csv); tam eşleşme ikinciyi
+     * kaçırırdı.
+     */
+    private val EVRENSEL_SUTUN_DISI_TAM: Set<String> = setOf("YouTube", "YouTube Music Arama")
+    private const val EVRENSEL_SUTUN_DISI_ONEKI = "Görsel"
+
+    // Serbest metin ama İÇİNDE rastgele bir sayıyla BAŞLAYAN sütunlar (ör.
+    // "1.5 su bardağı mercimek; ...") görünüş eşiğini geçebiliyor — ölçülerek
+    // bulundu: 108_turk_yemekleri.csv "Malzemeler" (tarif metni, ort. 123
+    // karakter). Gerçek sayısal DEĞER hücreleri ("8849 m", "45 dk", "6.94")
+    // hep KISADIR; bu yüzden ortalama hücre uzunluğu bir GÜVENLİK ağı olarak
+    // kullanılır. Eşik, ölçülen en uzun MEŞRU sütunun (17 karakter, "Gol
+    // Kralı") çok üstünde, en kısa SPÜRYÖZ sütunün (99 karakter, film
+    // "Görsel") altında seçildi — geniş bir boşlukta, keyfi değil.
+    private const val ORTALAMA_HUCRE_UZUNLUK_SINIRI = 60.0
+
+    /**
+     * Bir sütunun quiz'e UYGUN olup olmadığına ve (uygunsa) sayı BİÇİMİNE
+     * karar veren TEK yer — hem `sayisalSutunlariBulFromRows` hem
+     * `soruUretFromRows` BURAYA yönlenir, böylece iki fonksiyon arasında
+     * ASLA tutarsız karar (biri "sütun var" derken öbürü farklı biçim
+     * kullanması) oluşmaz. Uygun değilse null.
+     */
+    private fun sutunGecerliBicimi(sutunAdi: String, degerler: List<String>): SutunSayiBicimi? {
+        if (sutunAdi in EVRENSEL_SUTUN_DISI_TAM || sutunAdi.startsWith(EVRENSEL_SUTUN_DISI_ONEKI)) return null
+        if (degerler.isEmpty()) return null
+        // ① görünüş eşiği: değerlerin en az %80'i sayı İÇERİYOR mu
+        // (HazirListelerIcerikBekcisiTest ile aynı ölçüt; nokta binlik/ondalık
+        // ayrımından BAĞIMSIZ — yalnız "bu bir sayı gibi görünüyor mu").
+        val gorunusOrani = degerler.count { SAYI_DESENI.containsMatchIn(it) }.toDouble() / degerler.size
+        if (gorunusOrani < 0.8) return null
+        // ② uzunluk eşiği: serbest metin sütunlarını ele (bkz. yorum).
+        val ortalamaUzunluk = degerler.sumOf { it.length }.toDouble() / degerler.size
+        if (ortalamaUzunluk > ORTALAMA_HUCRE_UZUNLUK_SINIRI) return null
+        // ③ biçim eşiği: nokta biçimi BELİRSİZse (bkz. sutunBicimiBelirle)
+        // tahmin etmeden ÇIKAR — yanlış cevap vermektense soru sormamak iyidir.
+        val bicim = sutunBicimiBelirle(degerler)
+        return if (bicim == SutunSayiBicimi.BELIRSIZ) null else bicim
+    }
+
+    /**
      * (basliklar, satirlar) çiftinden sayısal kıyas sütunlarını bulur — ÇEKİRDEK,
      * Context'siz, test edilebilir mantık. "No" (1. sütun) ve öğe adı sütunu
      * (proje kuralı gereği 4. sütun) hariç tutulur.
@@ -128,8 +289,7 @@ object QuizVeri {
         return basliklar.filterIndexed { idx, baslik -> idx != 0 && baslik != adSutunu && baslik.isNotBlank() }
             .filter { sutun ->
                 val degerler = satirlar.mapNotNull { it[sutun] }.filter { it.isNotBlank() && it != "-" }
-                degerler.isNotEmpty() &&
-                    degerler.count { sayisalDegerCikar(it) != null }.toDouble() / degerler.size >= 0.8
+                sutunGecerliBicimi(sutun, degerler) != null
             }
     }
 
@@ -161,10 +321,15 @@ object QuizVeri {
     fun soruUretFromRows(liste: HazirListe, basliklar: List<String>, satirlar: List<Map<String, String>>, sutunAdi: String): QuizSoru? {
         val adSutunu = basliklar.getOrNull(3) ?: return null
 
+        // Uygunluk + biçim, `sayisalSutunlariBulFromRows` ile AYNI tek yerden
+        // (sutunGecerliBicimi) belirlenir — uygun değilse tahmin etmeden vazgeç.
+        val tumHamDegerler = satirlar.mapNotNull { it[sutunAdi]?.trim() }.filter { it.isNotBlank() && it != "-" }
+        val bicim = sutunGecerliBicimi(sutunAdi, tumHamDegerler) ?: return null
+
         val ogeler = satirlar.mapNotNull { satir ->
             val ad = satir[adSutunu]?.trim().orEmpty()
             val ham = satir[sutunAdi]?.trim().orEmpty()
-            val sayisal = sayisalDegerCikar(ham)
+            val sayisal = sayisalDegerCikarSutun(ham, bicim)
             if (ad.isBlank() || sayisal == null) null else QuizOge(ad, ham, sayisal)
         }.distinctBy { it.ad }
 

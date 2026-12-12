@@ -49,6 +49,10 @@ class NewTournamentViewModel(application: Application) : AndroidViewModel(applic
         systemType: String,
         criterionList: CriterionList?,
         criteriaSettings: Map<String, Any>?,
+        // İLK N HEDEFLİ MOD: 0 = tam sıralama (varsayılan, davranış aynı).
+        // Yalnız EMRE_SIRALAMA'da anlamlı; diğer yöntemlerde motor tarafından
+        // yok sayılır ama yine de kayıtta durur (turnuva geçmişinde görünür).
+        hedefN: Int = 0,
         onSuccess: (Long) -> Unit,
         onError: (String) -> Unit
     ) {
@@ -64,6 +68,7 @@ class NewTournamentViewModel(application: Application) : AndroidViewModel(applic
                     systemType = systemType,
                     criterionListId = criterionList?.id,
                     criteriaSettings = criteriaSettings?.let { gson.toJson(it) },
+                    hedefN = hedefN,
                     isCompleted = false
                 )
 

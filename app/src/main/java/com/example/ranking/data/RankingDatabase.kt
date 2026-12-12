@@ -10,7 +10,7 @@ import com.example.ranking.data.dao.*
 
 @Database(
     entities = [Song::class, SongList::class, RankingResult::class, Match::class, LeagueSettings::class, Archive::class, VotingSession::class, VotingScore::class, SwissState::class, SwissMatchState::class, SwissFixture::class, Tournament::class, CriterionList::class, CriterionScore::class, YouTubeTrack::class, YouTubePlaylist::class, PlaylistTrack::class],
-    version = 18,
+    version = 19,
     exportSchema = true
 )
 abstract class RankingDatabase : RoomDatabase() {
@@ -481,6 +481,18 @@ abstract class RankingDatabase : RoomDatabase() {
             }
         }
 
+        /**
+         * İLK N HEDEFLİ MOD: `tournaments`e `hedefN` kolonu (SONNET 104.4).
+         * 0 = tam sıralama (mevcut turnuvalar bu varsayılanla yükseltilir,
+         * davranış değişmez). Motor zaten testli (IlkNHedefliModTest); bu
+         * geçiş yalnız değeri KALICI kılıyor.
+         */
+        private val MIGRATION_18_19 = object : Migration(18, 19) {
+            override fun migrate(db: SupportSQLiteDatabase) {
+                db.execSQL("ALTER TABLE tournaments ADD COLUMN hedefN INTEGER NOT NULL DEFAULT 0")
+            }
+        }
+
         fun getDatabase(context: Context): RankingDatabase {
             return INSTANCE ?: synchronized(this) {
                 val instance = Room.databaseBuilder(
@@ -488,7 +500,7 @@ abstract class RankingDatabase : RoomDatabase() {
                     RankingDatabase::class.java,
                     "ranking_database"
                 )
-                .addMigrations(MIGRATION_1_2, MIGRATION_2_3, MIGRATION_3_4, MIGRATION_4_5, MIGRATION_5_6, MIGRATION_6_7, MIGRATION_7_8, MIGRATION_8_9, MIGRATION_9_10, MIGRATION_10_11, MIGRATION_11_12, MIGRATION_12_13, MIGRATION_13_14, MIGRATION_14_15, MIGRATION_15_16, MIGRATION_16_17, MIGRATION_17_18)
+                .addMigrations(MIGRATION_1_2, MIGRATION_2_3, MIGRATION_3_4, MIGRATION_4_5, MIGRATION_5_6, MIGRATION_6_7, MIGRATION_7_8, MIGRATION_8_9, MIGRATION_9_10, MIGRATION_10_11, MIGRATION_11_12, MIGRATION_12_13, MIGRATION_13_14, MIGRATION_14_15, MIGRATION_15_16, MIGRATION_16_17, MIGRATION_17_18, MIGRATION_18_19)
                 // fallbackToDestructiveMigration KALDIRILDI:
                 // Kapsanmayan bir sürüm geçişinde tüm kullanıcı verisini sessizce
                 // siliyordu. Artık tüm geçişler explicit migration ile yapılır;

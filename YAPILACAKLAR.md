@@ -68,6 +68,34 @@ Kalıcı çözüm (şema değişikliği, kullanıcı kararı): `matches` ve
 Ara önlem (ucuz): yeni turnuva başlatırken aynı liste+yöntemde TAMAMLANMIŞ
 turnuva varsa kullanıcıyı uyarmak ("eski sıralaman silinecek, devam?").
 
+### 🟠 TEST ORTAMI ≠ ÜRETİM: org.json anahtar sırası (ölçüldü 2026-09-03)
+İşçi 104.7 quiz çalışırken buldu, koordinatör çerçeveyi düzeltti.
+
+`app/build.gradle.kts:70` → `implementation("org.json:json:20240303")`. Bu jar
+**HashMap** tabanlıdır, `JSONObject.keys()` ekleme sırasını KORUMAZ. Cihazda
+ise aynı sınıf adı Android çerçevesinin bootclasspath'inden çözülür ve o
+**LinkedHashMap** tabanlıdır, sıra korunur. Yani:
+- **JVM birim testi**: sütun sırası bozuk → yanlış sütun "öğe adı" sanılabilir
+- **Cihaz**: sıra doğru
+
+⚠️ Bu bir ürün hatası DEĞİL, test ortamı/üretim ayrışmasıdır. Ürün etkisi
+ölçülmedi ve sahadaki davranış aksini gösteriyor: `ListViewScreen.kt:221`,
+`ListViewScreen.kt:373` ve `ListEditScreen.kt:131` tablo başlıklarını ZATEN
+`.keys()` sırasından kuruyor ve cihazda aylardır doğru çalışıyor (Tablo
+Rötuşu işi bunun üstüne yapıldı).
+
+Tehlike şu: bu ayrışma her İKİ yönde de bizi kör eder — testte yeşil olan
+cihazda kırık, testte kırmızı olan cihazda sağlam olabilir.
+
+Yapıldı: `QuizVeri` artık `.keys()` sırasına güvenmiyor
+(`CsvReader.parseTextWithHeaders` gerçek CSV başlık sırasını veriyor;
+`parseText` ona delege ediyor, mevcut çağıranlar etkilenmedi).
+
+AÇIK KALAN: aynı kırılganlık `ListViewScreen` ve `ListEditScreen`'de duruyor.
+Bugün zararsız (cihazda LinkedHashMap), ama org.json davranışı ya da sınıf
+çözümleme sırası değişirse İKİSİ BİRDEN kırılır. Bilinçli erteleme: o ekranlar
+cihazda çalışıyor, görev dışı müdahale edilmedi.
+
 ### 🔵 2026-09-03 gecesi eklenen dört ekranın BİLİNEN AÇIKLARI
 Dört yeni ekran bağlandı (Quiz, İstatistiklerim, Sonuç Kartı paylaşımı, Çok
 Hakemli/Sıralama Karşılaştırma). Hepsi JVM'de yeşil ama şu açıklar ÖLÇÜLDÜ ve

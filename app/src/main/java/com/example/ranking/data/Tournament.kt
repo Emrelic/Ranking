@@ -32,6 +32,12 @@ data class Tournament(
     val systemType: String, // "SWISS", "EMRE_CORRECT"
     val criterionListId: Long? = null,
     val criteriaSettings: String? = null, // JSON: {"scoringType":"comparative","scoreScale":10,"drawThresholdPercent":[40,60],"autoWinnerFromCriteria":false,"autoOpenCriteriaPanel":false,"mandatoryCriteria":false}
+    // İLK N HEDEFLİ MOD (yalnız EMRE_SIRALAMA'da anlamlı): 0 = tam sıralama
+    // (varsayılan, davranış değişmez). >0 ise motor yalnız ilk N+1 bandını
+    // ayırt edecek çiftleri sorar (EmreSiralamaSistemi.turEslesmeleri hedefN).
+    // Turnuva kaydında saklanır çünkü replay motoru HER TUR bu değeri yeniden
+    // bilmek zorunda — bkz. RankingViewModel.createNextEmreSiralamaRound.
+    val hedefN: Int = 0,
     val isCompleted: Boolean = false,
     val createdAt: Long = System.currentTimeMillis(),
     val completedAt: Long? = null

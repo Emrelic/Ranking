@@ -71,3 +71,28 @@ Kural:
   ortak kaynaktır, derleme hatası ayıklamak için kullanılmaz.
 - Derleme hatası SENİN dosyandan gelmiyorsa: kilidi bırak, sahibine haber ver,
   kuyruğu tıkama.
+
+## 🔴 Ek kural — "UP-TO-DATE" DERLEME YANLIŞ KIRMIZI ÜRETİR (2026-09-03, ölçüldü)
+
+Bir gecede ÜÇ kez yanlış kırmızı yaşandı ve üçünün de sebebi aynıydı:
+`compileDebugKotlin UP-TO-DATE` yazan bir koşumun test sonucu, o an ağaçta
+duran kodu DEĞİL, **en son derlenmiş kodu** ölçer.
+
+Ölçülen üç olay:
+1. İşçi 104.4'ün 3 şema testi (RoomMigrationZinciriTest) kırmızıydı — kod
+   yanlış değildi, Tournament.kt değişikliği henüz DERLENMEMİŞTİ, bu yüzden
+   19.json üretilmemişti. Taze derlemeden sonra üçü de yeşil.
+2. İşçi 104.7'nin QuizVeriTest kırmızısı — düzeltilmiş bir hatanın kalıntısı;
+   bayat sınıflarla koşulmuştu. Taze derlemede 26/26 yeşil.
+3. Koordinatörün "647 test, 4 kırmızı" raporu — yukarıdaki ikisinin toplamı;
+   hiçbiri gerçek hata değildi.
+
+Kural:
+- KRİTİK doğrulamada derlemenin GERÇEKTEN çalıştığını teyit et: çıktıda
+  "N tasks executed" ve compileDebugKotlin'in UP-TO-DATE OLMADIĞINI gör.
+  Sonucu raporlarken bunu yaz ("14 task executed, UP-TO-DATE değil").
+- Bu, "eski test-results XML'i klasörde kalıyor" tuzağının KARDEŞİDİR: ikisi
+  de "ölçtüğünü sandığın şey ile gerçekte ölçtüğün şeyin farklı olması"dır.
+  Biri bayat ÇIKTI, öteki bayat GİRDİ.
+- Başka bir oturum uçuşta dosya yazarken alınan ölçüm, o dosyalar hakkında
+  HİÇBİR ŞEY söylemez. Ağaç oynarken alınan yeşil de kırmızı da güvenilmez.

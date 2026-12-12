@@ -43,8 +43,29 @@ class CsvReader {
     }
 
     /** Test edilebilirlik için ayrık: tam metni CsvSong listesine çevirir. */
-    fun parseText(rawText: String): List<CsvSong> {
-        if (rawText.isBlank()) return emptyList()
+    fun parseText(rawText: String): List<CsvSong> = parseTextWithHeaders(rawText).second
+
+    /**
+     * `parseText` ile AYNI ayrıştırma, ek olarak GERÇEK başlık SIRASINI da
+     * döner (bulunamazsa null). `parseText` bunun üzerine kurulu — davranış
+     * BİREBİR aynı, ekstra olarak yalnız başlık listesi de erişilebilir.
+     *
+     * Neden gerekli: `CsvSong.csvData`'daki başlık->değer eşlemesi bir JSON
+     * metnine yazılıyor; onu geri okuyup `JSONObject.keys()` ile sütun SIRASINI
+     * yeniden kurmak İKİ ORTAMDA FARKLI davranır — cihazda `org.json.JSONObject`
+     * Android ÇERÇEVESİNİN (bootclasspath öncelikli) LinkedHashMap tabanlı
+     * sınıfı çözülür (eklenme sırası KORUNUR — ölçüldü: ListViewScreen/
+     * ListEditScreen aylardır buna dayanıyor, sorunsuz), ama JVM birim
+     * testinde `org.json:json` Maven jar'ı (build.gradle.kts) HashMap
+     * tabanlıdır, sıra KORUNMAZ (standalone javac testiyle doğrulandı: "Model"
+     * 4. sütunken `.keys()` çıktısında 6. sıraya düşüyordu). Yani `.keys()`e
+     * dayanmak ÜRÜNDE bir hata değil ama TEST↔ÜRETİM AYRIŞMASI riski taşıyor.
+     * "4. sütun = öğe adı" gibi SIRAYA dayalı kararlar bu yüzden `csvData`
+     * üzerinden değil, buradan (gerçek satır ayrıştırmasından, iki ortamda da
+     * AYNI) gelen başlık listesiyle verilmeli — bkz. `QuizVeri.satirlariOkuMetinden`.
+     */
+    fun parseTextWithHeaders(rawText: String): Pair<List<String>?, List<CsvSong>> {
+        if (rawText.isBlank()) return null to emptyList()
 
         // Baştaki BOM'u burada temizle. readCsvFromUri BOM'u BAYT düzeyinde
         // siliyor, ama gömülü hazır listeler RankingRepository içinde
@@ -58,7 +79,7 @@ class CsvReader {
             .map { row -> row.map { it.trim().normalize() } }
             .filter { row -> row.any { it.isNotBlank() } }
 
-        if (rows.isEmpty()) return emptyList()
+        if (rows.isEmpty()) return null to emptyList()
 
         // Baslik tespiti.
         //
@@ -76,10 +97,11 @@ class CsvReader {
         val headers = if (hasHeader) rows.first() else null
         val dataRows = if (hasHeader) rows.drop(1) else rows
 
-        return dataRows.mapNotNull { row ->
+        val songs = dataRows.mapNotNull { row ->
             val song = mapRowToSong(row, headers)
             if (song.name.isNotBlank()) song else null
         }
+        return headers to songs
     }
 
     /** Tırnak dışı ayraç sayımına göre ayraç tespiti (ilk satır üzerinden). */
